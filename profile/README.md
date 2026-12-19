@@ -2,6 +2,12 @@
 
 ## Engineering ideas into reality
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../brand/assets/svg/hasiornik-labs-primary-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../brand/assets/svg/hasiornik-labs-primary-light.svg">
+  <img alt="HASIORNIK LABS" src="../brand/assets/svg/hasiornik-labs-primary-light.svg">
+</picture>
+
 HASIORNIK LABS is an independent technology laboratory focused on electronics, embedded systems, software engineering, robotics, automation, IoT and IT infrastructure. We turn engineering ideas into practical technology through experimentation, development and continuous learning.
 
 ## Engineering Domains

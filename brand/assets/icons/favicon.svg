@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img">
+<title>GitHub avatar</title>
+<desc>Orbital Engineering symbol on solid graphite background.</desc>
+<rect width="512" height="512" fill="#20252D"/><g transform="translate(20 100) scale(1.13)"><path fill="#247BD3" d="M 117,115 C 171,58 245,22 316,14 L 317,23 C 239,32 172,69 117,115 Z"/><path fill="#247BD3" d="M 356,14 C 380,18 398,30 397,49 C 396,71 379,96 357,118 L 348,119 C 368,95 387,69 387,49 C 387,35 377,28 354,24 Z"/><path fill="#247BD3" d="M 348,124 C 295,187 210,249 132,268 C 87,281 48,282 48,256 C 48,241 60,227 80,212 C 65,231 60,244 62,251 C 67,269 100,266 130,258 C 206,237 289,179 339,126 Z"/><circle fill="#247BD3" cx="337" cy="19" r="15"/><path fill="#FFFFFF" d="M 5,224 L 109,120 L 361,115 L 350,123 L 146,152 L 113,185 Z"/><path fill="#FFFFFF" d="M 98,206 L 160,188 L 418,115 L 309,171 L 98,244 Z"/><path fill="#247BD3" d="M 137,184 L 156,166 L 232,151 L 208,171 Z"/></g>
+</svg>
