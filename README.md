@@ -12,6 +12,7 @@ This public `.github` repository is the central home for organization-wide docum
 
 - `main` is the default branch and represents the stable organization baseline.
 - `devel` is the working branch for integration and preparation of changes before promotion to `main`.
+- Changes are integrated from `devel` into `main` exclusively through a Pull Request; direct commits to `main` are not permitted.
 
 ## Directory documentation
 
@@ -20,4 +21,4 @@ This public `.github` repository is the central home for organization-wide docum
 
 ## Resource status
 
-The resources currently implemented in this stage are the repository documentation and the directory-level README files linked above. Other organization resources, including brand artwork and future standards, are planned for later stages and are labeled as such in their respective documentation.
+Refer to the directory documentation above for the status of each resource. The [Naming Convention](docs/standards/naming_convention.md) is the accepted Stage 4.4 naming baseline; its approval status is recorded in the standards index.
