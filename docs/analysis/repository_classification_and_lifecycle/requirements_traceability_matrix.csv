@@ -1,0 +1,35 @@
+requirement_id,allocated_design_area,design_element_id,design_disposition,verification_criterion,downstream_interface_or_limitation,dependencies
+REQ-GOV-0001,governance boundary,RULE-BOUNDARY-001,CONSTRAINING INPUT,report identifies organization repository and shared-resource boundary,HL-STD-003 remains proposed and unimplemented,D-GOV-006
+REQ-GOV-0002,standards interfaces,RULE-BOUNDARY-002,SHARED INTERFACE,HL-STD-004 and later stages are named without duplicated detailed rules,Stages 4.3.3-4.3.10 remain downstream,DEP-GOV-003
+REQ-GOV-0003,inventory and initialization,RULE-INIT-001;RULE-INIT-002;RULE-INIT-003,PARTIALLY DESIGNED,existing repositories and archival variants require inventory before or at direct initial lifecycle assignment,inventory implementation is downstream; no historical replay,REQ-GOV-0004;REQ-GOV-0005
+REQ-GOV-0004,classification applicability,RULE-CLS-001;CLS-001;CLS-002;CLS-003;CLS-004;CLS-005;CLS-006;CLS-007,DESIGNED,all seven names and exact IDs match HL-STD-004 §11,approved exception process remains future detail,HL-STD-004
+REQ-GOV-0005,accountability,RULE-AUTH-001,PARTIALLY DESIGNED,owner is accountable in initialization and ordinary transitions,organizational role assignment remains downstream,D-GOV-017
+REQ-GOV-0006,visibility,RULE-BOUNDARY-003,SHARED INTERFACE,visibility is retained as a conditional input to later controls,Stage 4.3.5 owns detailed visibility evidence,REQ-GOV-0005
+REQ-GOV-0007,lifecycle states,LC-STATE-001;LC-STATE-002;LC-STATE-003;LC-STATE-004;LC-STATE-005;LC-STATE-006;LC-STATE-007,DESIGNED,each state has definition purpose entry exit class applicability and restrictions,formal policy wording remains future,REQ-GOV-0004
+REQ-GOV-0008,transition authority,RULE-AUTH-002,DESIGNED,matrix distinguishes owner accountability from governance approval,permission assignment and procedures remain downstream,REQ-GOV-0005;REQ-GOV-0007
+REQ-GOV-0009,core resources,RULE-BOUNDARY-004,OUT OF SCOPE,report excludes core resource definition,Stage 4.3.3,REQ-GOV-0003;D-GOV-016
+REQ-GOV-0010,conditional resources,RULE-BOUNDARY-005,OUT OF SCOPE,report uses class conditions only as interfaces,Stage 4.3.3,REQ-GOV-0004;REQ-GOV-0009
+REQ-GOV-0011,exceptions,RULE-ARCHIVE-002,PARTIALLY DESIGNED,reactivation exception and approval are modeled,full exception register is Stage 4.3.7,REQ-GOV-0005;REQ-GOV-0019
+REQ-GOV-0012,branch applicability,RULE-BOUNDARY-006,CONSTRAINING INPUT,D-GOV-019 Option B is preserved without branch implementation,branch exceptions remain unapproved,D-GOV-019
+REQ-GOV-0013,change review,RULE-EVIDENCE-001,SHARED INTERFACE,activation requires review evidence,operational review procedure is Stage 4.3.4,REQ-GOV-0019
+REQ-GOV-0014,release ownership,RULE-CLASS-002,SHARED INTERFACE,release relevance is conditional for actual release-producing classes,SHOULD strength preserved; Stage 4.3.4 detail,REQ-GOV-0005
+REQ-GOV-0015,security reporting,RULE-BOUNDARY-007,OUT OF SCOPE,security responsibility is retained as later interface,Stage 4.3.5,REQ-GOV-0005
+REQ-GOV-0016,secret handling,RULE-BOUNDARY-008,OUT OF SCOPE,visibility dependency is retained without controls,Stage 4.3.5/4.3.7,D-GOV-018
+REQ-GOV-0017,maintenance ownership,RULE-AUTH-001;RULE-EVIDENCE-002,PARTIALLY DESIGNED,maintenance owner and limitation evidence are identified,operational maintenance process is Stage 4.3.6,REQ-GOV-0005;REQ-GOV-0007
+REQ-GOV-0018,retirement criteria,RULE-ARCHIVE-001;LC-STATE-006,DESIGNED,retirement requires rationale criteria disposition and approval before archive,criteria vocabulary may be refined later,REQ-GOV-0007;HL-STD-004
+REQ-GOV-0019,compliance evidence,RULE-EVIDENCE-001,SHARED INTERFACE,every applicable transition names evidence owner interface,retention detail remains downstream,REQ-GOV-0005;REQ-GOV-0020
+REQ-GOV-0020,control tiers,RULE-BOUNDARY-009,OUT OF SCOPE,no control tier implementation in this stage,Stage 4.3.7,D-GOV-018
+REQ-GOV-0021,protected resources,RULE-BOUNDARY-010,SHARED INTERFACE,protected ownership is preserved in report boundaries,Stage 4.2 evidence limitation remains,D-GOV-012
+REQ-GOV-0022,naming interface,RULE-CLS-003,CONSTRAINING INPUT,HL-STD-004 naming remains authoritative,no naming action,HL-STD-004
+REQ-GOV-0023,classification protection,RULE-CLS-001;RULE-CLS-005,DESIGNED,no competing taxonomy and no archival-copy reactivation are modeled,HL-STD-003 remains proposed,HL-STD-004
+REQ-GOV-0024,platform neutrality,RULE-BOUNDARY-011,CONSTRAINING INPUT,roles and evidence are platform-neutral,platform controls excluded,D-GOV-018
+REQ-GOV-0025,documentation interface,RULE-BOUNDARY-012,OUT OF SCOPE,only ownership interface is stated,Stage 4.5 and 4.6 detail,Stage-4.5;Stage-4.6
+REQ-GOV-0026,lifecycle transitions,LC-TRANS-001;LC-TRANS-002;LC-TRANS-003;LC-TRANS-004;LC-TRANS-005;LC-TRANS-006;LC-TRANS-007;LC-TRANS-008;LC-TRANS-009;LC-TRANS-010;LC-TRANS-011;LC-TRANS-012;LC-TRANS-013;LC-TRANS-014;LC-TRANS-015;LC-TRANS-016;LC-TRANS-017;LC-TRANS-018,DESIGNED,transition graph lists allowed conditionally allowed and prohibited paths,unlisted transitions are prohibited by model rule,REQ-GOV-0007
+REQ-GOV-0027,transition evidence,RULE-EVIDENCE-001;RULE-EVIDENCE-002;RULE-EVIDENCE-003,DESIGNED,every matrix row has evidence role authority and restrictions,retention periods excluded,REQ-GOV-0008;REQ-GOV-0019
+REQ-GOV-0028,release evidence,RULE-CLASS-002,SHARED INTERFACE,release evidence is conditional on actual release activity and class,SHOULD strength preserved; Stage 4.3.4/4.3.7,REQ-GOV-0014;REQ-GOV-0019
+REQ-GOV-0029,compatibility,RULE-CLASS-002,SHARED INTERFACE,consumer-relevant classes identify compatibility interface without prescribing scheme,versioning owner remains downstream,HL-STD-004
+REQ-GOV-0030,authentication,RULE-BOUNDARY-013,OUT OF SCOPE,authentication remains later visibility control,Stage 4.3.5/4.3.7,REQ-GOV-0005;D-GOV-018
+REQ-GOV-0031,retirement approval,RULE-AUTH-002;LC-TRANS-011;LC-TRANS-012;LC-TRANS-013;LC-TRANS-014;LC-TRANS-015,DESIGNED,retirement and archive rows require governance authority approval,operational authorization procedure remains downstream,REQ-GOV-0008;REQ-GOV-0018
+REQ-GOV-0032,successor and retained evidence,RULE-ARCHIVE-001;RULE-ARCHIVE-002,DESIGNED,retirement/archive/reactivation evidence requires disposition provenance and retained history,class-specific successor procedure remains downstream,REQ-GOV-0018;REQ-GOV-0019
+REQ-GOV-0033,naming protection,RULE-CLS-003;RULE-CLS-005,CONSTRAINING INPUT,no conflicting naming convention or archival-copy reinterpretation is proposed,HL-STD-004 remains authoritative,HL-STD-004
+REQ-GOV-0034,dependency ownership,RULE-AUTH-001;RULE-EVIDENCE-002,SHARED INTERFACE,dependency ownership is assigned through maintenance accountability,Stage 4.3.6 detail,REQ-GOV-0005;REQ-GOV-0017
