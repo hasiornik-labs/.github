@@ -1,0 +1,35 @@
+requirement_id,allocated_design_area,design_element_id,design_rule_id,applicability_rule_id,design_disposition,verification_criterion,downstream_interface_or_limitation,dependencies
+REQ-GOV-0001,governance scope,SAO-ELEM-001,RULE-SAO-201,NONE,SHARED INTERFACE,verify the security access ownership boundary is explicit,HL-STD-003 remains proposed,Stage 4.3.1 baseline
+REQ-GOV-0002,standards interfaces,SAO-ELEM-013,RULE-SAO-201,NONE,SHARED INTERFACE,verify owning stages are named without duplication,Stages 4.3.6–4.3.8 and 4.5–4.8,approved stage decomposition
+REQ-GOV-0003,repository inventory,SAO-ELEM-001,RULE-SAO-101,GOV-SAO-001,DESIGNED,verify existing repositories have inventory and existence evidence,inventory evidence may be incomplete locally,Stage 4.3.0 inventory
+REQ-GOV-0004,repository applicability,SAO-ELEM-001,RULE-SAO-213,NONE,SHARED INTERFACE,verify class and lifecycle applicability is consumed without inventing classes,Stage 4.3.2 classification,Stage 4.3.2 baseline
+REQ-GOV-0005,accountable ownership,SAO-ELEM-002,RULE-SAO-102,GOV-SAO-001,DESIGNED,verify owner evidence is distinct from permission authorship or maintenance,ownership assignment remains operational,Stage 4.3.2 and D-GOV-017
+REQ-GOV-0006,repository visibility,SAO-ELEM-004,RULE-SAO-109,GOV-SAO-003,DESIGNED,verify visibility decisions include purpose risk owner and authority,platform plan and legal evidence are not locally verified,D-GOV-036
+REQ-GOV-0007,lifecycle applicability,SAO-ELEM-013,RULE-SAO-213,NONE,SHARED INTERFACE,verify archived and suspended responsibilities remain represented,retirement/archive operations Stage 4.3.6,Stage 4.3.2
+REQ-GOV-0008,lifecycle transition authority,SAO-ELEM-003,RULE-SAO-107,GOV-SAO-009;GOV-SAO-016,SHARED INTERFACE,verify transition authority and transfer continuity are required,transition execution Stage 4.3.6,Stage 4.3.2
+REQ-GOV-0009,mandatory resources,SAO-ELEM-009,RULE-SAO-211,NONE,SHARED INTERFACE,verify approved reporting outcome can be local or central,resource representation remains Stage 4.3.3,Stage 4.3.3
+REQ-GOV-0010,conditional resources,SAO-ELEM-009,RULE-SAO-201,NONE,SHARED INTERFACE,verify applicability is predicate-driven,resource conditions remain downstream,Stage 4.3.3
+REQ-GOV-0011,exception governance,SAO-ELEM-012,RULE-SAO-204,GOV-SAO-018,DESIGNED,verify exception scope authority precedence and conflict semantics,policy exception approval remains governance-controlled,D-GOV-035–039
+REQ-GOV-0012,branch governance,SAO-ELEM-013,RULE-SAO-212,NONE,SHARED INTERFACE,verify security changes consume the approved branch model,Stage 4.3.4 observations require Stage 4.3.8 reconciliation,Stage 4.3.4
+REQ-GOV-0013,stable baseline review,SAO-ELEM-011,RULE-SAO-212,GOV-SAO-015,SHARED INTERFACE,verify security changes route to review approval verification and authorization,Stage 4.3.4 is consumed without reopening,Stage 4.3.4 and D-GOV-034
+REQ-GOV-0014,release ownership,SAO-ELEM-013,NONE,NONE,OUT OF SCOPE,verify no release policy is invented here,release governance Stage 4.3.4 and 4.6,Stage 4.3.4 contextual interface only
+REQ-GOV-0015,security reporting,SAO-ELEM-009,RULE-SAO-211,GOV-SAO-013,DESIGNED,verify route is discoverable scoped assigned and valid,actual route verification requires operational evidence,RES-GOV-0006
+REQ-GOV-0016,secret handling,SAO-ELEM-008,RULE-SAO-210,GOV-SAO-012,DESIGNED,verify custody exposure and revocation responsibilities are defined without values,secret operations and storage remain unimplemented,Stage 4.3.3 resource interface
+REQ-GOV-0017,maintenance ownership,SAO-ELEM-002,RULE-SAO-103,NONE,SHARED INTERFACE,verify maintenance scope has an accountable owner,maintenance operations Stage 4.3.6,Stage 4.3.2
+REQ-GOV-0018,maintenance evidence,SAO-ELEM-013,RULE-SAO-213,NONE,SHARED INTERFACE,verify retirement and archival evidence is preserved,criteria and execution Stage 4.3.6,Stage 4.3.2
+REQ-GOV-0019,evidence and retention,SAO-ELEM-012,RULE-SAO-206,GOV-SAO-017,DESIGNED,verify authority and non-secret evidence are retained without arbitrary period,retention administration remains downstream,Stage 4.3.3 and 4.3.6
+REQ-GOV-0020,control tiers,SAO-ELEM-013,RULE-SAO-214,GOV-SAO-021,CONSTRAINING INPUT,verify manual checklist automated and technical tiers remain distinct,implementation Stage 4.3.7,D-GOV-018
+REQ-GOV-0021,protected resource interfaces,SAO-ELEM-011,RULE-SAO-212,NONE,SHARED INTERFACE,verify protected Stage 4.1 assets public Stage 4.2 resources and standards ownership interfaces remain explicit,platform enforcement unavailable locally,Stages 4.1 4.2 4.3.4 and D-GOV-017
+REQ-GOV-0022,naming and Topics interface,SAO-ELEM-013,RULE-SAO-214,NONE,SHARED INTERFACE,verify names identifiers and Topics defer to HL-STD-004 without redefinition,HL-STD-004 owns naming,Stage 4.4
+REQ-GOV-0023,repository class protection,SAO-ELEM-001,RULE-SAO-204,NONE,SHARED INTERFACE,verify no conflicting repository class is created,Stage 4.3.2 remains authoritative,Stage 4.3.2
+REQ-GOV-0024,platform neutrality,SAO-ELEM-013,RULE-SAO-214,GOV-SAO-021,CONSTRAINING INPUT,verify no platform feature is the sole compliance mechanism,GitHub capabilities are NOT VERIFIED,D-GOV-018
+REQ-GOV-0025,documentation interface,SAO-ELEM-012,RULE-SAO-206,NONE,SHARED INTERFACE,verify local or central evidence references are allowed,documentation and metadata Stage 4.5 and 4.6,Stage 4.3.3
+REQ-GOV-0026,lifecycle transitions,SAO-ELEM-013,RULE-SAO-213,NONE,SHARED INTERFACE,verify archival copies cannot reactivate in place,archive operation Stage 4.3.6,Stage 4.3.2
+REQ-GOV-0027,transition evidence,SAO-ELEM-003,RULE-SAO-107,GOV-SAO-016,SHARED INTERFACE,verify each lifecycle transition has authority and retained evidence,transition execution Stage 4.3.6,Stage 4.3.2
+REQ-GOV-0028,release evidence,SAO-ELEM-013,NONE,NONE,OUT OF SCOPE,verify release rules are not duplicated,release evidence Stage 4.3.4 and 4.6,Stage 4.3.4 contextual interface only
+REQ-GOV-0029,compatibility interface,SAO-ELEM-013,NONE,NONE,OUT OF SCOPE,verify no versioning scheme is prescribed,compatibility Stage 4.6,Stage 4.3.4 contextual interface only
+REQ-GOV-0030,authentication responsibility,SAO-ELEM-006,RULE-SAO-208,GOV-SAO-010,DESIGNED,verify responsible role is identified without mechanism mandate,actual authentication configuration unavailable,D-GOV-037
+REQ-GOV-0031,retirement approval,SAO-ELEM-003,RULE-SAO-107,GOV-SAO-016,SHARED INTERFACE,verify retirement approval remains with accountable authority,retirement operation Stage 4.3.6,Stage 4.3.2
+REQ-GOV-0032,archival evidence,SAO-ELEM-013,RULE-SAO-213,NONE,SHARED INTERFACE,verify retirement successor or maintenance disposition and retained evidence for traceability,archive administration Stage 4.3.6,Stage 4.3.3
+REQ-GOV-0033,naming protection,SAO-ELEM-013,RULE-SAO-214,GOV-SAO-021,CONSTRAINING INPUT,verify security design does not redefine HL-STD-004,HL-STD-004 remains approved baseline,Stage 4.4
+REQ-GOV-0034,dependency ownership,SAO-ELEM-002,RULE-SAO-103,NONE,SHARED INTERFACE,verify applicable dependency responsibility is named,dependency operations Stage 4.3.6,Stage 4.3.3
