@@ -1,10 +1,10 @@
-# Standards Interface Model ? Stage 4.3.8 Revision 01
+# Standards Interface Model — Stage 4.3.8 Revision 02
 
-Status: DESIGN IN PROGRESS ? ANALYSIS & DESIGN ONLY.
+Status: DESIGN REVISION 02 — DRAFT — ANALYSIS & DESIGN ONLY.
 
 ## Ownership rule
 
-HL-STD-003 is the proposed organization-level repository governance standard. It references authoritative domain sources and specifies responsibility and required outcomes. It does not absorb detailed rules owned by HL-STD-004 or planned Stage 4.5?4.8 standards. An interface reference does not make an unapproved future provision effective.
+HL-STD-003 is the proposed organization-level repository governance standard. It references authoritative domain sources and specifies responsibility and required outcomes. It does not absorb detailed rules owned by HL-STD-004 or planned Stage 4.5–4.8 standards. An interface reference does not make an unapproved future provision effective.
 
 | Owner | Owns | Interface to HL-STD-003 | Excluded from this stage | Evidence/status |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ HL-STD-003 is the proposed organization-level repository governance standard. It
 | Stage 4.7 | Detailed documentation review, maintenance and publication | Coexists with BCR review/release and MAR repository maintenance | Repository access/lifecycle approval, duplicated review authority | PLANNED; no approved detailed text verified |
 | Stage 4.8 | Organization-resource consistency | Consumes applicable resource/compliance outcomes | Duplicate CE predicates, per-repository enforcement mechanics | PLANNED; no approved detailed text verified |
 | Stage 4.1 / HL-BRAND-GUIDE v1.0.0 | Brand identity custody, provenance, approved assets | HL-STD-003 references approved identity provenance where relevant | Redesign, renaming or registration/certification claim | Accepted baseline blob pinned |
-| Stage 4.2 / public profile | Declared org context and public profile | Public resource scope and evidence interface | Reopening D-ORG-006 or asserting complete local evidence | Declared CLOSED ? APPROVED; local PARTIALLY VERIFIED; acceptance record unavailable in clone |
+| Stage 4.2 / public profile | Declared org context and public profile | Public resource scope and evidence interface | Reopening D-ORG-006 or asserting complete local evidence | Declared CLOSED — APPROVED; local PARTIALLY VERIFIED; acceptance record unavailable in clone |
 
 ## Interface invariants
 
