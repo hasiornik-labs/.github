@@ -4,13 +4,13 @@
 | Field | Audit record |
 |---|---|
 | Stage | 4.3.10 — Final Acceptance Audit |
-| Audit status | COMPLETE — recommendation prepared |
+| Audit status | COMPLETE — pre-acceptance audit record; formal acceptance recorded below |
 | Standard | HL-STD-003, *Repository Governance Standard* |
 | Target version | 1.0.0 |
 | Draft baseline | Revision 02 |
-| Standard status | DRAFT — NOT APPROVED — NOT EFFECTIVE |
-| Recommendation | **GO — READY FOR FORMAL STANDARD ACCEPTANCE** |
-| Formal standard approval | NOT GRANTED by this audit |
+| Standard status | APPROVED — EFFECTIVE UPON AUTHORIZED PUBLICATION ON MAIN |
+| Recommendation | **GO — READY FOR FORMAL STANDARD ACCEPTANCE; OWNER ACCEPTANCE RECORDED BELOW** |
+| Formal standard approval | GRANTED by HASIORNIK LABS Organization Owner on 2026-12-23; publication pending |
 | Enforcement | DISABLED |
 
 ## 1. Audit scope and acceptance boundary
@@ -100,6 +100,8 @@ REV-4.3.9-001–006 remain `RESOLVED — VERIFIED` in the accepted Stage 4.3.9 r
 
 ## 10. Final Acceptance Quality Gates
 
+Historical pre-acceptance qualification: Sections 10–14 preserve the final audit's evidence and state as recorded before the Organization Owner's formal acceptance. Their references to NOT APPROVED, NOT EFFECTIVE, AWAITING OWNER ACCEPTANCE, and publication readiness are historical audit-state records and are superseded for current status by Section 15 below. They do not represent a new finding or a reopened audit.
+
 | Gate | Acceptance criterion | Verification method and actual evidence | Actual result | Status and disposition |
 |---|---|---|---|---|
 | QG-GOV-ACC-01 — Approved Baseline Integrity | Accepted artifacts and provenance match approved Git baseline. | Expected SHA-256 matched working bytes; HEAD blob IDs match the accepted objects; 59/59 source pins match; closure commit scope is report-only; signatures verify. | No integrity discrepancy found. | PASS — non-blocking |
@@ -136,6 +138,8 @@ Formal approval, effective publication, and operational enforcement activation a
 
 This report is the final acceptance audit artifact for Stage 4.3.10. It does not record formal standard approval, does not update the standards index, and does not authorize implementation, exception activation, enforcement, push, merge, or another organizational stage. Await the Organization Owner's separate formal acceptance decision before any publication metadata or index change.
 
+**Historical pre-acceptance execution result:**
+
 **STAGE 4.3.10 — FINAL ACCEPTANCE AUDIT COMPLETE**
 
 **HL-STD-003 — TARGET VERSION 1.0.0**
@@ -147,3 +151,41 @@ This report is the final acceptance audit artifact for Stage 4.3.10. It does not
 **STAGE 4.3 — FORMAL CLOSURE PENDING**
 
 **ENFORCING MODE — DISABLED**
+
+## 15. Formal Standard Acceptance and Stage Closure
+
+### 15.1 Organization Owner acceptance
+
+The approving authority is the HASIORNIK LABS Organization Owner. On 2026-12-23 (Europe/Warsaw), the Organization Owner formally accepted the Stage 4.3.10 Final Acceptance Audit, HL-STD-003 Draft Revision 02, all 34 approved requirements, decisions D-GOV-001–050 and their conditions, inherited risks and evidence limitations, and the final acceptance recommendation. The Organization Owner formally adopted **HL-STD-003 — Repository Governance Standard v1.0.0**, subject to the verified local identifier-availability condition recorded below.
+
+The approval scope authorizes formal standard acceptance, publication metadata preparation, standards-index registration, and formal closure of Stage 4.3.10 and Stage 4.3. It does not authorize push, merge, actual publication on main, implementation, enforcement activation, operational exception approval, or commencement of another stage.
+
+### 15.2 Identifier verification and accepted artifacts
+
+The authoritative local standards register is `docs/standards/README.md`. Before registration it contained one approved standard entry for HL-STD-004 and no HL-STD-003 entry. The existing standard documents likewise assigned HL-STD-004 to Naming Convention and contained no different HL-STD-003 assignment. No additional authoritative standards register is present in this repository; no external or unavailable register is claimed as verified. Therefore HL-STD-003 is available for Repository Governance Standard in the authoritative local register, HL-STD-004 remains assigned to Naming Convention, and the local registration introduces no duplicate document identifier. References to HL-STD-003 in analytical artifacts are not duplicate assignments.
+
+The accepted document is `docs/standards/repository_governance.md`, HL-STD-003, Repository Governance Standard, version 1.0.0, based on approved Draft Revision 02. The approved RTM, standard development report, HL-STD-004, and Stage 4.3.0–4.3.8 analytical baselines remain unchanged. The D-ORG-006 limitation remains visible: Stage 4.2 is declared CLOSED — APPROVED and local evidence is PARTIALLY VERIFIED.
+
+### 15.3 Effectiveness and authorized changes
+
+Approval date: **2026-12-23**. The standard becomes effective upon its first authorized publication on main; no calendar publication or effective date is invented here. Formal approval does not constitute operational implementation, repository compliance acceptance, or enforcement activation. Implementation remains NOT STARTED and Enforcing Mode remains DISABLED.
+
+The authorized local changes are limited to the approval metadata and necessary non-normative acceptance text in `docs/standards/repository_governance.md`, one HL-STD-003 registration in `docs/standards/README.md`, and this formal acceptance/closure record. The normative body, approved requirements, decisions, risks, source pins, and RTM are preserved.
+
+### 15.4 Formal closure and outstanding integration actions
+
+**STAGE 4.3.10 — CLOSED — FORMAL STANDARD ACCEPTANCE COMPLETE**
+
+**STAGE 4.3 — CLOSED — APPROVED REPOSITORY GOVERNANCE STANDARD BASELINE**
+
+**HL-STD-003 — VERSION 1.0.0 — APPROVED**
+
+**PUBLICATION ON MAIN — PENDING**
+
+**EFFECTIVENESS — UPON AUTHORIZED PUBLICATION ON MAIN**
+
+**IMPLEMENTATION — NOT STARTED**
+
+**ENFORCING MODE — DISABLED**
+
+The closure records completion of standard development and formal approval work. Outstanding actions are the separately authorized Git integration path—push this local branch, merge into `devel`, and open/complete the authorized pull request into `main`—followed by authorized publication on `main`. Those actions were not performed by this commit. Stage 4.5 and all other subsequent organizational stages remain not started.

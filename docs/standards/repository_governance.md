@@ -7,15 +7,18 @@
 | Document ID | HL-STD-003 |
 | Target version | 1.0.0 |
 | Draft revision | 02 |
-| Document status | DRAFT — AWAITING REVIEW AND FORMAL ACCEPTANCE |
+| Approved source baseline | Draft Revision 02 |
+| Document status | APPROVED |
 | Owner / governing authority | HASIORNIK LABS Organization Owner |
 | Prepared | 2026-12-22 |
-| Approval status | NOT APPROVED |
-| Effective date | NOT EFFECTIVE — PENDING APPROVAL |
+| Approval status | APPROVED |
+| Approval authority | HASIORNIK LABS Organization Owner |
+| Approval date | 2026-12-23 |
+| Effective date | Upon first authorized publication on main |
 | Enforcement status | DISABLED |
 | Primary language | English |
 
-This document is a draft based on the approved Stage 4.3 design baseline. The baseline approves the design inputs; it does not approve or make this standard effective. Operational compliance has not been assessed by preparing this draft.
+This document is HL-STD-003, Repository Governance Standard v1.0.0, formally approved by the HASIORNIK LABS Organization Owner on 2026-12-23 from the approved Draft Revision 02 baseline. It becomes effective upon its first authorized publication on main. Formal approval does not constitute operational implementation, repository compliance acceptance, or enforcement activation. Operational compliance has not been assessed.
 
 ## 1. Purpose and scope
 
@@ -25,7 +28,7 @@ This standard defines organization-level governance outcomes and responsibilitie
 
 ### 1.2 Governed population
 
-When approved and effective, this standard applies to repositories created, owned, maintained, or formally governed by HASIORNIK LABS, including repositories that use shared organization resources. Repository existence, organizational control, owner, class, lifecycle, visibility, and applicable resource conditions must be established from evidence. A proposed repository intent is not treated as an existing repository.
+When effective, this standard applies to repositories created, owned, maintained, or formally governed by HASIORNIK LABS, including repositories that use shared organization resources. Repository existence, organizational control, owner, class, lifecycle, visibility, and applicable resource conditions must be established from evidence. A proposed repository intent is not treated as an existing repository.
 
 The Organization Owner may define a bounded scope or an approved exception through the applicable authority process. No repository is declared compliant merely because it is present in an organization account or platform inventory.
 
@@ -379,7 +382,7 @@ The standard distinguishes manual review, checklist review, automated pull-reque
 
 The canonical maturity states are DESIGN_ONLY_DISABLED, OBSERVATION, ADVISORY, PILOT, MANDATORY_AUTHORIZED and SUSPENDED. Forward progression is sequential through approved source-to-target edges; each change has scope-bound readiness assessment, explicit approval and authorization, and separate execution and post-verification. The MANDATORY_AUTHORIZED target is eligible only on the approved PILOT → MANDATORY_AUTHORIZED edge with recorded current maturity PILOT; verified, current pilot evidence matching the exact scope and control set; resolved applicable pilot-failure disposition; verified readiness and compatible baseline; and fresh explicit approval and authorization for that target. Direct SUSPENDED → MANDATORY_AUTHORIZED is prohibited. Recovery follows an allowed, authorized path and is not automatic enforcement activation. See the [approved enforcement model](../analysis/repository_compliance_and_enforcement/enforcement_and_exception_model.md).
 
-**ENFORCING MODE IS DISABLED.** This draft does not authorize a maturity transition, platform setting, workflow, branch rule, required check, or enforcement activation. Formal standard approval alone would not prove implementation or activate enforcement.
+**ENFORCING MODE IS DISABLED.** This standard does not authorize a maturity transition, platform setting, workflow, branch rule, required check, or enforcement activation. Formal standard approval alone would not prove implementation or activate enforcement.
 
 ### 14.3 Exception lifecycle
 
@@ -395,7 +398,7 @@ Remediation records the authorized corrective action, owner, scope, evidence, an
 
 Recovery from a suspended enforcement state uses an allowed canonical transition and valid authority. Recovery is not activation: subsequent readiness, assessment, approval, and authorization are evaluated separately. The global mode remains DISABLED unless a later authorized process changes it.
 
-### 14.6 No operational exception or implementation by this draft
+### 14.6 No operational exception or implementation by this standard
 
 This standard approves no actual repository exception, mechanism, target, pilot, platform configuration, or control implementation. Enforcing Mode remains DISABLED. Operational compliance requires separate evidence and assessment.
 
@@ -421,7 +424,7 @@ The Organization Owner governs this standard and its approval process. Changes t
 
 ### 16.2 Review, approval, and effective publication
 
-This document remains a draft until the formal acceptance process is completed. Stage 4.3.10 is reserved for that acceptance audit and any authorized publication decision. The standards index is not updated by this draft stage. No review interval, tooling, publication mechanism, or effective date is created here. Until formal approval and effective publication are recorded, HL-STD-003 is NOT APPROVED and NOT EFFECTIVE.
+This document was prepared as Draft Revision 02 and formally accepted on 2026-12-23. Stage 4.3.10 formal acceptance and Stage 4.3 closure are recorded separately from remote integration and publication. The standard becomes effective upon its first authorized publication on main. Formal approval does not constitute operational implementation, repository compliance acceptance, or enforcement activation. No review interval, tooling, or publication mechanism is created here.
 
 ## References
 
