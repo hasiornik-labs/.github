@@ -1,0 +1,35 @@
+requirement_id,allocated_design_area,design_element_id,applicability_rule_id,design_disposition,verification_criterion,downstream_interface_or_limitation,dependencies
+REQ-GOV-0001,governance boundary,RULE-RES-012,,CONSTRAINING INPUT,resource model states organization-wide governance boundary,HL-STD-003 remains proposed,D-GOV-006
+REQ-GOV-0002,standards interfaces,INTERFACE-RES-004,,SHARED INTERFACE,resource model names owning standards without duplicating detail,Stages 4.5-4.8 remain downstream,DEP-GOV-003
+REQ-GOV-0003,inventory identity,RES-GOV-0001,APPL-RES-001,DESIGNED,core identity outcome requires one inventory linkage for existing repositories,inventory implementation remains downstream,REQ-GOV-0004;REQ-GOV-0005
+REQ-GOV-0004,classification applicability,RES-GOV-0004;RULE-RES-012,APPL-RES-001,DESIGNED,class/lifecycle outcome uses exact approved classes and states,no competing taxonomy,HL-STD-004
+REQ-GOV-0005,accountability,RES-GOV-0003;RULE-RES-001,APPL-RES-001,DESIGNED,core owner outcome is distinguishable from optional reviewer,role assignment detail Stage 4.3.5,D-GOV-017
+REQ-GOV-0006,visibility evidence,RES-GOV-0007,APPL-RES-003,DESIGNED,visibility predicate requires purpose risk authority and owner record,operational access controls Stage 4.3.5,REQ-GOV-0005
+REQ-GOV-0007,lifecycle interface,RES-GOV-0004;RULE-RES-006,APPL-RES-001;APPL-RES-009,SHARED INTERFACE,resource obligations map to approved lifecycle states,Stage 4.3.2 remains protected,REQ-GOV-0004
+REQ-GOV-0008,transition authority,RES-GOV-0005,APPL-RES-001,SHARED INTERFACE,resource evidence preserves transition authority reference,transition operations remain Stage 4.3.2/4.3.6,REQ-GOV-0005;REQ-GOV-0007
+REQ-GOV-0009,mandatory core,RES-GOV-0001;RES-GOV-0002;RES-GOV-0003;RES-GOV-0004;RES-GOV-0005;RES-GOV-0006,APPL-RES-001,DESIGNED,six universal outcomes are named and verified without universal files,Stage 4.3.7 owns enforcement,REQ-GOV-0003;D-GOV-016
+REQ-GOV-0010,conditional resources,RULE-RES-005;APPL-RES-003;APPL-RES-004;APPL-RES-005;APPL-RES-006;APPL-RES-007;APPL-RES-008;APPL-RES-009;APPL-RES-010;APPL-RES-011;APPL-RES-012;APPL-RES-013;APPL-RES-014;APPL-RES-015;APPL-RES-016,APPL-RES-003;APPL-RES-004;APPL-RES-005;APPL-RES-006;APPL-RES-007;APPL-RES-008;APPL-RES-009;APPL-RES-010;APPL-RES-011;APPL-RES-012;APPL-RES-013;APPL-RES-014;APPL-RES-015;APPL-RES-016,DESIGNED,each conditional resource has explicit three-valued predicate and verification,unknown and conflict outcomes are not waivers,REQ-GOV-0004;REQ-GOV-0009
+REQ-GOV-0011,exceptions,RULE-RES-010,APPL-RES-005;APPL-RES-010,PARTIALLY DESIGNED,exception fields and distinction from N/A are defined,administration and approval procedure Stage 4.3.7,REQ-GOV-0005;REQ-GOV-0019
+REQ-GOV-0012,branch model,INTERFACE-RES-001,,OUT OF SCOPE,resource design preserves branch interface without defining branch controls,Stage 4.3.4,D-GOV-019
+REQ-GOV-0013,reviewed change,RES-GOV-0008;INTERFACE-RES-001,APPL-RES-006,SHARED INTERFACE,collaboration outcome references review without mandating CODEOWNERS,Stage 4.3.4 procedure,REQ-GOV-0019
+REQ-GOV-0014,release ownership,RES-GOV-0010,APPL-RES-007;APPL-RES-014,SHARED INTERFACE,release owner remains SHOULD and conditional on current or historical release activity,release ownership Stage 4.3.4,REQ-GOV-0005
+REQ-GOV-0015,security reporting,RES-GOV-0006,APPL-RES-001,DESIGNED,all existing repositories have reporting route and responsible role outcome,detailed security policy Stage 4.3.5,REQ-GOV-0005
+REQ-GOV-0016,secret handling,INTERFACE-RES-002,,OUT OF SCOPE,resource model retains security interface without access controls,Stage 4.3.5/4.3.7,D-GOV-018
+REQ-GOV-0017,maintenance ownership,RES-GOV-0011,APPL-RES-009;APPL-RES-016,SHARED INTERFACE,maintenance owner and state-specific evidence are required wherever maintenance applies,operations Stage 4.3.6,REQ-GOV-0005;REQ-GOV-0007
+REQ-GOV-0018,retirement criteria,RES-GOV-0011,APPL-RES-016,SHARED INTERFACE,retirement resource requires rationale disposition and retained evidence,retirement procedure Stage 4.3.6,REQ-GOV-0007
+REQ-GOV-0019,compliance evidence,RES-GOV-0005;RULE-RES-010,APPL-RES-001,DESIGNED,core evidence pointer and exception distinction are verifiable,retention detail downstream,REQ-GOV-0005;REQ-GOV-0020
+REQ-GOV-0020,control tiers,INTERFACE-RES-004,,OUT OF SCOPE,resource design does not implement compliance tiers,Stage 4.3.7,D-GOV-018
+REQ-GOV-0021,protected resources,RES-GOV-0014;RULE-RES-007,APPL-RES-011,SHARED INTERFACE,central resource references require provenance and ownership,protected resource ownership preserved,D-GOV-012
+REQ-GOV-0022,naming interface,RULE-RES-012,,CONSTRAINING INPUT,resource identifiers and placement do not redefine HL-STD-004 naming,HL-STD-004 remains authoritative,HL-STD-004
+REQ-GOV-0023,classification protection,RULE-RES-012,,CONSTRAINING INPUT,no resource taxonomy conflicts with HL-STD-004,HL-STD-004 remains authoritative,HL-STD-004
+REQ-GOV-0024,platform neutrality,RULE-RES-007,,CONSTRAINING INPUT,platform is one placement option and unverified inheritance is not assumed,enforcement approaches remain distinct,D-GOV-018
+REQ-GOV-0025,documentation interface,INTERFACE-RES-005,,SHARED INTERFACE,resource model states ownership without authoring or metadata schema,Stages 4.5-4.6 detail deferred,Stage-4.5;Stage-4.6
+REQ-GOV-0026,lifecycle transitions,INTERFACE-RES-003,,OUT OF SCOPE,resource design consumes but does not modify transitions,Stage 4.3.2 protected,REQ-GOV-0007
+REQ-GOV-0027,transition evidence,RES-GOV-0005;RES-GOV-0011,,SHARED INTERFACE,resource outcomes expose evidence and disposition references,retention detail downstream,REQ-GOV-0008;REQ-GOV-0019
+REQ-GOV-0028,release evidence,RES-GOV-0010,APPL-RES-007;APPL-RES-014,SHARED INTERFACE,release evidence remains SHOULD for current or historical activity,release/compliance procedures downstream,REQ-GOV-0014;REQ-GOV-0019
+REQ-GOV-0029,compatibility,RES-GOV-0010,APPL-RES-007;APPL-RES-014,SHARED INTERFACE,compatibility interface is identified without prescribing version syntax,Stage 4.6 owns versioning,HL-STD-004
+REQ-GOV-0030,authentication,INTERFACE-RES-002,,OUT OF SCOPE,authentication remains a later security/access control,Stage 4.3.5/4.3.7,REQ-GOV-0005;D-GOV-018
+REQ-GOV-0031,retirement approval,RES-GOV-0011,APPL-RES-009,SHARED INTERFACE,resource evidence references authority approval without operational permissions,Stage 4.3.6,REQ-GOV-0008;REQ-GOV-0018
+REQ-GOV-0032,successor and retained evidence,RES-GOV-0011,APPL-RES-012;APPL-RES-016,DESIGNED,retirement and archive outcomes require disposition and retained evidence,archival operations downstream,REQ-GOV-0018;REQ-GOV-0019
+REQ-GOV-0033,naming protection,RULE-RES-012,,CONSTRAINING INPUT,no resource rule creates conflicting naming or class rules,HL-STD-004 remains authoritative,HL-STD-004
+REQ-GOV-0034,dependency ownership,RES-GOV-0012,APPL-RES-010,DESIGNED,dependency use has observable owner and update trigger,dependency operation Stage 4.3.6,REQ-GOV-0005;REQ-GOV-0017
