@@ -1,6 +1,6 @@
 # Standards Interface Model — Stage 4.3.8 Revision 02
 
-Status: DESIGN REVISION 02 — DRAFT — ANALYSIS & DESIGN ONLY.
+Status: CLOSED — APPROVED DESIGN BASELINE — REVISION 02. Analysis and design only; no implementation or enforcement activation.
 
 ## Ownership rule
 

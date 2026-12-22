@@ -1,6 +1,6 @@
 # Integrated Risk Register — Stage 4.3.8 Revision 02
 
-All inherited source records retain their owning-stage identifiers and actual statuses. `canonical_id@owner_stage` disambiguates reused IDs. This register does not approve, close, mitigate or implement risks. Source record text is retained for audit.
+All inherited source records retain their owning-stage identifiers and actual statuses. `canonical_id@owner_stage` disambiguates reused IDs. This register does not approve, close, mitigate or implement risks. Source record text is retained for audit. For Stage 4.3.8 formal design closure, inherited risks are accepted as non-blocking; this stage-level acceptance does not alter any source status, record mitigation effectiveness, or close a risk.
 
 | Qualified ID | Canonical ID | Owner stage | Source status | Exact requirement refs | Exact decision refs | Authoritative source record | Source document |
 |---|---|---|---|---|---|---|---|

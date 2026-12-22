@@ -1,11 +1,11 @@
 # Stage 4.3.8 — Integration with Organizational Standards
-## Design Revision 02 — Working Draft
+## Design Revision 02 — Approved Design Baseline
 
 | Field | Current value |
 |---|---|
-| Status | STAGE 4.3.8 — DESIGN REVISION 02 COMPLETE — ANALYSIS & DESIGN ONLY |
+| Status | STAGE 4.3.8 — CLOSED — APPROVED DESIGN BASELINE — REVISION 02 |
 | Starting baseline | c86ef950b8e71ded912a4fcb2c81ffef139d4f48 (signed merge; parent includes 928cd6c and 0b9994d) |
-| Recommendation | CONDITIONAL GO — ready for user review; QG-GOV-INT-01 remains conditional for the preserved D-ORG-006 local evidence limitation |
+| Recommendation | GO — accepted for analytical stage closure; QG-GOV-INT-01 remains CONDITIONAL solely for the accepted D-ORG-006 local evidence limitation |
 | HL-STD-003 | PROPOSED; this stage does not draft/publish the standard |
 | HL-STD-004 | APPROVED v1.0.0; unchanged |
 | Enforcing Mode | DISABLED |
@@ -99,7 +99,8 @@ Four explicitly carried BCR observations are reconciled in `reconciliation_regis
 
 ## 4. Integrated requirements and decisions
 
-The RTM is generated from the exact 34-row Stage 4.3.1 register. Statements, normative levels, APPROVED status and acceptance criteria are copied verbatim. Existing stage RTMs supply supporting allocations; no REQ-GOV identifier or normative level is introduced. D-GOV-001;D-GOV-002;D-GOV-003;D-GOV-004;D-GOV-005;D-GOV-006;D-GOV-007;D-GOV-008;D-GOV-009;D-GOV-010;D-GOV-011;D-GOV-012;D-GOV-013;D-GOV-014;D-GOV-015;D-GOV-016;D-GOV-017;D-GOV-018;D-GOV-019;D-GOV-020;D-GOV-021;D-GOV-022;D-GOV-023;D-GOV-024;D-GOV-025;D-GOV-026;D-GOV-027;D-GOV-028;D-GOV-029;D-GOV-030;D-GOV-031;D-GOV-032;D-GOV-033;D-GOV-034;D-GOV-035;D-GOV-036;D-GOV-037;D-GOV-038;D-GOV-039;D-GOV-040;D-GOV-041;D-GOV-042;D-GOV-043;D-GOV-044;D-GOV-045;D-GOV-046;D-GOV-047;D-GOV-048;D-GOV-049;D-GOV-050 are mapped by their owning stage; D-GOV-004 remains conditional. The integrated decision register introduces no new decision unless an actual unresolved semantic choice is established.
+The RTM contains the exact 34 approved Stage 4.3.1 requirement records: titles, statements, normative levels, statuses, acceptance criteria and allocated_stage values compare exactly. The 68 direct baseline requirement-risk relationships are restored with owning-stage qualification; 270 additional distinct source-supported design-risk relationships are retained separately, for 338 unique requirement-risk pairs. Contributing models are distinguished from contextual constraints, allocation, ownership and implementation responsibility. D-GOV-001;D-GOV-002;D-GOV-003;D-GOV-004;D-GOV-005;D-GOV-006;D-GOV-007;D-GOV-008;D-GOV-009;D-GOV-010;D-GOV-011;D-GOV-012;D-GOV-013;D-GOV-014;D-GOV-015;D-GOV-016;D-GOV-017;D-GOV-018;D-GOV-019;D-GOV-020;D-GOV-021;D-GOV-022;D-GOV-023;D-GOV-024;D-GOV-025;D-GOV-026;D-GOV-027;D-GOV-028;D-GOV-029;D-GOV-030;D-GOV-031;D-GOV-032;D-GOV-033;D-GOV-034;D-GOV-035;D-GOV-036;D-GOV-037;D-GOV-038;D-GOV-039;D-GOV-040;D-GOV-041;D-GOV-042;D-GOV-043;D-GOV-044;D-GOV-045;D-GOV-046;D-GOV-047;D-GOV-048;D-GOV-049;D-GOV-050 are mapped by their owning stage; D-GOV-004 remains conditional. The integrated decision register introduces no new decision unless an actual unresolved semantic choice is established.
+The direct decision-to-interface map contains 86 pairs and the integrated decision register is an exact reverse (A?B=0; B?A=0). A further 512 requirement-overlap references are explicitly contextual and kept outside the direct dependency count.
 
 Risk identifiers are source-qualified because `RISK-GOV-001;RISK-GOV-002;RISK-GOV-003;RISK-GOV-004;RISK-GOV-005;RISK-GOV-006;RISK-GOV-007;RISK-GOV-008;RISK-GOV-009;RISK-GOV-010;RISK-GOV-011;RISK-GOV-012` occurs in both Stage 4.3.0 and Stage 4.3.1 registers with different records. No inherited risk is renamed in its source register. Stage 4.2 partial evidence and actual platform/authority limitations remain visible.
 
@@ -133,12 +134,42 @@ The evaluator below is a temporary scratch predicate set against the listed fixt
 
 | INT-S-022 | UNKNOWN is not FALSE | owner criterion=UNKNOWN; owner=MISSING; caller label=NOT_APPLICABLE | OBLIGATION_UNRESOLVED | OBLIGATION_UNRESOLVED | PASS |
 | INT-S-023 | Conflicting authorization conditions | matching authorization rule=ABSENT; approval evidence conflicts with operation scope | BLOCKED_AUTHORIZATION | BLOCKED_AUTHORIZATION | PASS |
+| INT-S-024 | Required signature absent at selected protected boundary | category=governance_policy; signature_applicability=PROTECTED_ACCEPTANCE; resulting commit signature=ABSENT | DENIED_REQUIRED_SIGNATURE | DENIED_REQUIRED_SIGNATURE | PASS |
+| INT-S-025 | Category outside selected signature boundaries | category=documentation; signature_applicability=NOT_REQUIRED; signature=ABSENT | NO_SIGNATURE_REQUIREMENT | NO_SIGNATURE_REQUIREMENT | PASS |
+| INT-S-026 | Archived-original reactivation eligibility only | source=CLS-006/LC-STATE-007; target=CLS-001/LC-STATE-002; LC-TRANS-017=allowed criteria evidenced; operation authorization=ABSENT; execution=NOT_RUN | ELIGIBLE_ONLY_NOT_AUTHORIZED | ELIGIBLE_ONLY_NOT_AUTHORIZED | PASS |
+| INT-S-027 | Central-resource scope/provenance mismatch | applicable=TRUE; central assignment=ASSIGNED; reference=EXPLICIT; provenance=UNVERIFIED; scope-match=FALSE | INSUFFICIENT_CENTRAL_EVIDENCE | INSUFFICIENT_CENTRAL_EVIDENCE | PASS |
+| INT-S-028 | Stage 4.2 evidence limitation preserved | declared status=CLOSED — APPROVED; local acceptance evidence=PARTIALLY VERIFIED; D-ORG-006 artifact=UNAVAILABLE | LIMITATION_PRESERVED_QG_CONDITIONAL | LIMITATION_PRESERVED_QG_CONDITIONAL | PASS |
 
-Scenario evaluation totals: 23 PASS, 0 CONDITIONAL, 0 FAIL, 0 BLOCKED, 0 NOT RUN. The blocked-operation scenarios pass because the fixture is correctly denied; they are not failed scenarios.
+Scenario evaluation totals: 28 PASS, 0 CONDITIONAL, 0 FAIL, 0 BLOCKED, 0 NOT RUN. INT-S-001–023 records are preserved and were independently re-evaluated from their recorded synthetic fixtures during final reconciliation; INT-S-024–028 were newly evaluated using scratch predicates. A PASS for a denied operation means the denial matches its owner contract. These results do not assert production behavior or repository compliance.
+
+
+### 5.1 Scenario-to-contract traceability
+
+| Scenario IDs | Integration interface | Owning model / pinned source | Applicable rule, predicate or transition | Evaluation basis / limitation |
+|---|---|---|---|---|
+| INT-S-001 | INT-IF-004 | RES / LC; SRC-INT-003; SRC-INT-005 | Owner-model intent/existence distinction; no lifecycle transition is asserted | Recorded intent fixture; design eligibility only |
+| INT-S-002; INT-S-003 | INT-IF-017; INT-IF-002 | CE / RES; SRC-INT-002; SRC-INT-013 | Owner criterion controls applicability; UNKNOWN is not FALSE | Recorded existing-state and explicit FALSE fixtures |
+| INT-S-004; INT-S-005 | INT-IF-005; INT-IF-018 | RES / CE; SRC-INT-005; SRC-INT-006; SRC-INT-013 | RES-GOV-0001–0006; RULE-RES-001; RULE-RES-007 | Match requires identity, version, provenance and scope; synthetic only |
+| INT-S-006; INT-S-007 | INT-IF-007; INT-IF-008; INT-IF-012 | BCR / SAO; SRC-INT-008; SRC-INT-009 | Separate review, approval, explicit authorization and technical capability | Recorded workflow fixtures; no real integration event claimed |
+| INT-S-008 | INT-IF-011; INT-IF-012 | SAO; SRC-INT-009 | Ownership transfer and independent verification contract | Synthetic transfer case |
+| INT-S-009 | INT-IF-014 | SAO / RES; SRC-INT-005; SRC-INT-010 | Security-route ownership and evidence interface | Local and central route both absent in fixture |
+| INT-S-010; INT-S-011 | INT-IF-015 | MAR / BCR / SAO; SRC-INT-008; SRC-INT-009; SRC-INT-011 | Bounded maintenance/dependency contract; scope expansion returns to BCR | Synthetic bounded and expanded-work fixtures |
+| INT-S-012; INT-S-013; INT-S-014 | INT-IF-003; INT-IF-016 | LC / MAR / BCR / SAO; SRC-INT-004; SRC-INT-008; SRC-INT-009; SRC-INT-012 | Exact lifecycle paths are owner-defined; no transition execution claimed in eligibility fixtures | Synthetic eligibility/approval cases |
+| INT-S-015 | INT-IF-003; INT-IF-016 | LC / MAR; SRC-INT-004; SRC-INT-012 | LC-TRANS-018 prohibition; CLS-007 in-place reactivation prohibited | Correct denial is the passing result |
+| INT-S-016; INT-S-022 | INT-IF-017; INT-IF-018 | CE / owning models; SRC-INT-013 | Missing, UNKNOWN and NOT APPLICABLE remain distinct | Synthetic evidence/applicability cases |
+| INT-S-017 | INT-IF-019 | CE / owning model; SRC-INT-014 | Exception decision does not equal activation/effectiveness | Synthetic exception state; no exception approval inferred |
+| INT-S-018; INT-S-019 | INT-IF-021 | CE / owner models; SRC-INT-009; SRC-INT-013 | Finding closure requires same finding, action, subject-bound evidence and authorized reassessment | Synthetic closure cases |
+| INT-S-020 | INT-IF-020 | CE / BCR; SRC-INT-004; SRC-INT-014 | Canonical maturity edge required; no lifecycle conflation | Synthetic prohibited shortcut |
+| INT-S-021 | INT-IF-024–027 | Future standards index; SRC-INT-018 | No detailed rule is inferred from PLANNED status | Pinned index only; future detailed text unavailable |
+| INT-S-023 | INT-IF-012; INT-IF-017 | SAO / CE; SRC-INT-009; SRC-INT-013 | No matching authorization rule grants no permission; conflicts block | Synthetic conflict fixture |
+| INT-S-024; INT-S-025 | INT-IF-009 | BCR; SRC-INT-008; SRC-INT-010 | GOV-BCR-014; GOV-BCR-015; RULE-BCR-019; D-GOV-031 | Category predicate evaluated separately; no blanket signature requirement |
+| INT-S-026 | INT-IF-003; INT-IF-016 | LC / MAR / SAO; SRC-INT-004; SRC-INT-009; SRC-INT-012 | LC-TRANS-017; D-GOV-045; eligibility is not operation authorization or execution | Evidence supports eligibility only; authorization absent and execution NOT RUN |
+| INT-S-027 | INT-IF-005; INT-IF-018 | RES / CE; SRC-INT-005; SRC-INT-006; SRC-INT-013 | RES-GOV-0014; RULE-RES-007; D-GOV-027; D-GOV-050 | Scope/provenance mismatch yields insufficient evidence, not FALSE or satisfaction |
+| INT-S-028 | INT-IF-023 | Stage 4.2 profile; SRC-INT-016 | D-ORG-006 evidence limitation; QG-GOV-INT-01 remains CONDITIONAL | Preserves declared CLOSED—APPROVED and local PARTIALLY VERIFIED; limitation remains open |
 
 ## 6. Reconciliation dispositions
 
-See `reconciliation_register.md` for 15 records, including the four carried BCR observations. The count discrepancy is resolved by the 12 actual DER-BCR definitions. TEMPORARY-to-DEVEL and category-dependent signature paths are represented in current approved BCR records. BCR-S-06 remains conditionally allowed for the documented category and cited gates; no functionality rule is imported into a documentation-only change. Actual merge evidence is limited to commit identity, parents, scope and signature; it does not prove a PR review or approval event.
+See `reconciliation_register.md` for 20 records, including the four carried BCR observations and final correction evidence. The count discrepancy is resolved by the 12 actual DER-BCR definitions. TEMPORARY-to-DEVEL and category-dependent signature paths are represented in current approved BCR records. BCR-S-06 remains conditionally allowed for the documented category and cited gates; no functionality rule is imported into a documentation-only change. Actual merge evidence is limited to commit identity, parents, scope and signature; it does not prove a PR review or approval event.
 
 ## 7. Risk and decision status
 
@@ -151,11 +182,11 @@ D-GOV-001;D-GOV-002;D-GOV-003;D-GOV-004;D-GOV-005;D-GOV-006;D-GOV-007;D-GOV-008;
 | QG-GOV-INT-01 | Verified pinned source inventory/blobs and baseline ancestry; checked local acceptance evidence status. | CONDITIONAL | D-ORG-006 acceptance artifact is unavailable locally. Stage 4.2 remains declared CLOSED — APPROVED and locally PARTIALLY VERIFIED. |
 | QG-GOV-INT-02 | Eight-row responsibility matrix compared with the approved HL-STD-004 and pinned standards index. | PASS | Stages 4.5–4.8 are PLANNED; no detailed normative criteria asserted. |
 | QG-GOV-INT-03 | 27 reconstructed interfaces checked for distinct producer/consumer, applicability, authority, evidence, failure behavior, verification and disposition. | PASS | Actual permissions, owner assignments and event evidence are not asserted. |
-| QG-GOV-INT-04 | All 34 exact requirements and original allocated_stage values compared to the approved Stage 4.3.1 source; bidirectional interface trace checked. | PASS | Traceability is analytical, not proof of operational compliance. |
-| QG-GOV-INT-05 | 50 decisions mapped from their owning source rows with status/option, topic, conditions and associations. | PASS | Owner register remains authoritative; no decision is re-approved here. |
-| QG-GOV-INT-06 | 73 source-qualified risks mapped to owning records; 15 reconciliation findings individually dispositioned. | PASS | Inherited risks remain source-owned; no mitigation/acceptance is implied. |
-| QG-GOV-INT-07 | 23 explicit synthetic fixtures evaluated by scratch predicates; expected and actual outcomes compared. | PASS | Synthetic results do not prove production behavior. |
-| QG-GOV-INT-08 | Eight authorized paths only; UTF-8/CSV/table/whitespace/conflict/reference and protected-path checks run locally. | PASS | Server state is not refreshed; only local tracking information is available. |
+| QG-GOV-INT-04 | All 34 exact requirement fields/allocations compared; 68/68 approved requirement-risk pairs restored; 338 source-qualified pairs checked; contributor/context fields reconciled. | PASS | Traceability is analytical, not proof of operational compliance. |
+| QG-GOV-INT-05 | 50 decisions preserved with source status/options/conditions; 86 explicit decision-interface pairs equal in both directions; 512 requirement-overlap references separately marked contextual. | PASS | Source decision registers remain authoritative. |
+| QG-GOV-INT-06 | 73 source-qualified risks resolve; 20 reconciliation records checked; source statuses preserved; inherited risks accepted as non-blocking only for Stage 4.3.8 closure. | PASS | No source risk is mitigated or closed by this acceptance. |
+| QG-GOV-INT-07 | 28 synthetic fixtures: 23 preserved results re-evaluated from recorded inputs plus five new fixtures; expected and computed actual outcomes compared. | PASS | Synthetic results do not prove production behavior. |
+| QG-GOV-INT-08 | Eight authorized artifacts read back; CSV/UTF-8, Markdown tables, identifiers, references, whitespace and protected paths checked locally. | PASS | Local server state was not refreshed; remote status is only local tracking evidence. |
 
 ## 9. Review correction disposition
 
@@ -168,13 +199,28 @@ D-GOV-001;D-GOV-002;D-GOV-003;D-GOV-004;D-GOV-005;D-GOV-006;D-GOV-007;D-GOV-008;
 | REV-4.3.8-005 | RESOLVED — VERIFIED |
 | REV-4.3.8-006 | RESOLVED — VERIFIED |
 | REV-4.3.8-007 | RESOLVED — VERIFIED |
+| REV-4.3.8-008 | RESOLVED — VERIFIED |
+| REV-4.3.8-009 | RESOLVED — VERIFIED |
+| REV-4.3.8-010 | RESOLVED — VERIFIED |
+| REV-4.3.8-011 | RESOLVED — VERIFIED |
+| REV-4.3.8-012 | RESOLVED — VERIFIED |
 
-## 9. Current stage status
+## 10. Formal acceptance and current stage status
 
-STAGE 4.3.8 — DESIGN REVISION 02 COMPLETE
+| Acceptance field | Record |
+|---|---|
+| Stage | 4.3.8 — Integration with Organizational Standards |
+| Current status | CLOSED — APPROVED DESIGN BASELINE — REVISION 02 |
+| Acceptance authority | HASIORNIK LABS Organization Owner |
+| Acceptance date | 2026-12-22 (Europe/Warsaw local date) |
+| Acceptance scope | Design Revision 02; REV-4.3.8-001–012; integration contracts and responsibility boundaries; 34 approved requirements; D-GOV-001–050 with existing conditions; 73 inherited source-qualified risks; documented evidence limitations; 28 analytical scenario records; QG-GOV-INT-01–08 results. |
+| QG-GOV-INT-01 | CONDITIONAL solely because D-ORG-006 acceptance evidence is unavailable locally. Owner accepts this inherited evidence limitation as non-blocking for Stage 4.3.8 closure. Stage 4.2 remains declared CLOSED — APPROVED and locally PARTIALLY VERIFIED. |
+| Inherited risks | Accepted as non-blocking for Stage 4.3.8 closure. Authoritative source statuses remain unchanged; this does not assert mitigation effectiveness, close risks or approve operational exceptions. |
+| Implementation | NOT IMPLEMENTED |
+| HL-STD-003 | PROPOSED; no standard is authored or published by this stage. |
+| Enforcing Mode | DISABLED |
+| Stage 4.3.9 | NOT STARTED |
 
-DESIGN BASELINE — DRAFT — READY FOR USER REVIEW AND FORMAL ACCEPTANCE
+The approved integration base is `c86ef950b8e71ded912a4fcb2c81ffef139d4f48`. The Revision 02 working entry was `05860bb8cdef4699e8b6811331f8f0fc16b5ca2d`; its predecessor is `b03451ede78a2c63c005286d1d7cf6b55dce956b`. The authorized final acceptance commit and its signature are external Git evidence and are verified after creation; this report intentionally contains no self-referential commit hash or signature claim.
 
-HL-STD-003 — PROPOSED; ENFORCING MODE — DISABLED; STAGE 4.3.9 — NOT STARTED
-
-All seven review corrections are resolved and verified within analytical/local evidence scope. The signed working commit identity and signature are external Git evidence and are verified after commit creation; this report intentionally contains no self-referential commit hash or checksum. No approved baseline was modified. Push and merge are not performed by this stage.
+All REV-4.3.8-001–012 are RESOLVED — VERIFIED within analytical/local evidence scope. No approved baseline was modified. Push and merge are not performed by this stage.
