@@ -3,40 +3,311 @@
 
 | Field | Value |
 |---|---|
-| Status | DRAFT — AWAITING REVIEW AND FORMAL ACCEPTANCE |
+| Status | DESIGN REVISION 01 COMPLETE — DRAFT — READY FOR USER REVIEW |
+| Recommendation | GO — READY FOR USER REVIEW; SIGNED WORKING COMMIT PENDING |
 | Mode | ANALYSIS & DESIGN ONLY |
-| Recommendation | CONDITIONAL GO |
 | Enforcement | DISABLED |
+| Decision status | D-GOV-046–050 PROPOSED — AWAITING USER ACCEPTANCE |
+| Risk status | RISK-CE-001–007 OPEN — ACCEPTANCE PENDING |
 
-## Baseline and scope
+## 1. Scope and provenance
 
-Consumes approved Stages 4.3.0–4.3.6, HL-STD-004 v1.0.0, REQ-GOV-0001–0034 and D-GOV-001–045 without redefining their authority. Stage 4.3.8 remains responsible for allocated cross-model observations. No platform capability or organizational setting is asserted as currently available.
+The user reported the branch `feature/repository-compliance-and-enforcement` based on approved Stage 4.3.6 local commit `928cd6cecdee78e7c9b8043837e2a385cdce97da`, with signed working checkpoint `c2409cb` and subsequent uncommitted edits. This is the reported input state, not independent local Git verification. Seven user-supplied Stage 4.3.7 artifacts were read and revised as separate copies, then the user reported installing the seven canonical artifacts and completing the read-only local verification described in Section 7. The updated report records that local evidence and a subsequent read-only check of the protected committed source interfaces. No actual repository edit, staging, commit, push, merge, configuration, enforcement activation or Stage 4.3.8 work is performed by this report update.
 
-## Architecture
+Source evidence: exact approved Stage 4.3.1 registry at reported commit `83e4f8dccf1c08e91679dd1ae80a2dbdd19eea1d`, Git blob `a78741022567f3273b9a0f536b7652e29d349cad`; exact approved Stage 4.3.2 lifecycle matrix at reported commit `24a43797869d5e89fe22bf4c1fc3e2069d862f5c`, Git blob `635d53b7b4f7958758711261a96bb0053c21a828`. Both previously obtained baseline blobs are present and byte-verified by Git object hashing; the same blob identifiers were also confirmed in the protected committed sources read at b1433f261b0c7fbdd5a0803c9d436cca54746682. The original draft preparation used Stage 4.3.6 acceptance copies and prior Stage 4.3.0–4.3.5 supplied models/decision reports, some of which were pre-acceptance copies. This limitation was subsequently addressed for the scoped CE interfaces by reading final approved source files at the exact protected commits b1433f261b0c7fbdd5a0803c9d436cca54746682 and 928cd6cecdee78e7c9b8043837e2a385cdce97da, combined with the reported local audit confirming protected ancestry and unchanged paths. See Section 7. Full Stage 4.3.8 reconciliation and operational verification remain separate. D-GOV-004 remains conditional; HL-STD-003 remains PROPOSED; Stage 4.2 evidence is locally PARTIALLY VERIFIED in prior reported audit. Stage 4.3.8 owns remaining cross-model observations and detailed standards integration; it has not started.
 
-Compliance assessment distinguishes applicability, satisfaction, evidence availability/verification, exception, enforcement and implementation status. Missing/unknown evidence cannot grant compliance or permission. Exceptions document bounded deviation and do not override non-waivable constraints. Non-compliance and insufficient evidence are separate outcomes. Mechanisms are selected proportionately by class, lifecycle, risk and evidence needs; manual, local, inherited and automated mechanisms are alternatives subject to capability verification.
+## 2. Reconciliation of checkpoint draft
 
-## Registry inventory
+| Finding | Resolution | Verification / limitation |
+| --- | --- | --- |
+| Initial 5/34 RTM and matrix rows | Preserve GOV-CE-001–005 original requirement associations; extend both to all 34 exact requirements; distinguish direct design, shared, constraining and out-of-scope traces. | 34 unique requirement IDs and 34 unique GOV-CE records checked; reciprocal direct refs equal. |
+| REQ-GOV-0019 statement altered | Replace the incorrect starter statement (Governance decisions and exceptions...) with the canonical approved evidence-type, owner and retention requirement exactly. Other four initial statements matched. | All 34 exact statement, level, APPROVED status and acceptance criteria comparisons passed. |
+| Incorrect links in starter mappings | Reconcile 0005 owner evidence, 0008 transition authority, 0013 review/approval and 0019 evidence retention; no unrelated exception control treated as the requirement. Define CE-ELEM-001–005 and full reference registries. | Canonical IDs and matrix/RTM links checked; no direct reference to undefined internal IDs. |
+| Incomplete deterministic model and control inputs | Extend 12 original field names with explicit assessed scope, class/state, evidence provenance/quality, exception scope/validity, separate maturity/readiness/authority, closure and recovery inputs. | Strong Kleene expression evaluation and ordered result procedure checked against focused synthetic cases. |
+| Conflated maturity and enforcement tier | Explicitly preserve four distinct tiers under D-GOV-018/REQ-GOV-0020; separate global disabled lock from maturity and actual authorization. | Capability/unavailable/equivalent and activation/rollback cases checked; no operational claims. |
+| Exception/closure and SHOULD/MAY gaps | Separate request/decision/active exception; preserve raw outcome and exception disposition; enforce verified specific closure and linked remaining finding where needed; distinct normative consequence. | Adverse/unknown and positive hypothetical case comparisons passed; D-GOV-046–050 remain proposed. |
+| No scenarios or QG evaluation | Run focused, reproducible scratch model checks and reference/CSV validation. Initially keep local Git/owner baseline checks conditional pending evidence; subsequently record reported local verification and scoped read-only committed-source review. | See Sections 5–7; no approval or implementation inferred. |
 
-Canonical CE controls, operations, inputs, predicates, rules, evidence categories, mechanisms and applicability records are defined in the companion models and matrix. Exact counts and scenario results are pending integrated validation; no gate is asserted PASS at this point.
+## 3. Current canonical inventory
 
-## Proposed decisions and risks
+| Registry | Count | Scope |
+| --- | --- | --- |
+| CTRL-CE | 8 | Canonical outcome controls; original 001–008 retained |
+| OP-CE | 9 | Canonical operations; original 001–009 retained, phases distinguished |
+| ATTR-CE | 55 | Typed inputs; original 12 field names retained with clarified semantics |
+| DER-CE | 18 | Derived predicates, original 001–008 retained and refined |
+| RULE-CE | 13 | Design rules, original 001–007 retained and refined |
+| CE-ELEM | 14 | Design elements, original referenced 001–005 defined |
+| EVID-CE | 11 | Evidence record categories |
+| TIER-CE | 4 | Four approved tier concepts, distinct from proposed maturity |
+| GOV-CE | 34 | Requirement-specific assessment interfaces incl. contextual rows (not 34 newly mandatory controls) |
+| RTM | 34 | Exact approved requirements |
+| D-GOV-046–050 | 5 | PROPOSED, no new approval |
+| RISK-CE-001–007 | 7 | OPEN, no acceptance or mitigation implementation |
+| CE-S | 98 | Focused analytical scenarios |
 
-New decisions begin at D-GOV-046, subject to collision check, and remain proposed. Risks remain open; mitigation is not claimed implemented. Full scenario and cross-reference validation remains part of Revision 01 completion.
+RTM dispositions: CONSTRAINING INPUT 6, DESIGNED 4, OUT OF SCOPE 3, PARTIALLY DESIGNED 5, SHARED INTERFACE 16. Normative levels: MAY 1, MUST 24, MUST NOT 3, SHOULD 6. All implementation statuses NOT IMPLEMENTED. Each GOV-CE row has exactly one reverse requirement trace and matching control/operation/predicate/rule/evidence/decision/risk links. The 34 mappings include owner-stage constraints and out-of-scope traces; not every requirement is directly designed by CE. For compliance tiers and evidence retain the already-approved baseline (especially REQ-GOV-0011,0019,0020,0024 and D-GOV-018); D-GOV-046–050 Option B is a coherent candidate, awaiting user decision.
 
-## Quality Gates
+## 4. Design decisions, authority and limitations
+
+See decision_register.md for alternatives and constraints. The five existing proposal IDs are preserved, no additional decision required solely to complete the current draft. All seven existing risk IDs are retained and explicitly OPEN — ACCEPTANCE PENDING. No actual exception, approval, activation, rollback, access, release, remediation, risk acceptance or organization setting is evaluated or performed.
+
+The model does not assert availability of GitHub Rulesets, Actions, branch protection, required reviews/checks, platform plans or organization permissions. An unavailable plan feature is not the sole way to satisfy an obligation. Selection of equivalent proof preserves applicable authority, scope and outcome. Owner-only/proportionate review, signature boundaries, release activity, central resources, security route and dependency activity consume existing BCR/SAO/MAR interfaces. Detailed cross-model integration remains Stage 4.3.8.
+
+## 5. Focused analytical scenario execution — actual results
+
+A scratch-only Python interpreter parsed the published DER-CE expressions from the generated model data, evaluated typed domain membership, strong Kleene comparisons/AND/OR/NOT and recursive predicate references with cycle detection. A separate wrapper implements the ordered assessment procedure and named gate results using synthetic input tokens; exact REQ-GOV normative level and valid class/state context are checked using the approved register and lifecycle combinations. All 18 predicates were evaluated for a base fixture. Expected results were entered as independent literals before evaluation. No checker is delivered as repository code. The wrapper is a scoped analytical interpretation, not a production policy engine, exhaustive verification of every rule/phase or actual owner/evidence validator. Criterion applicability, role/authority evidence, baseline compatibility and outcome tokens are synthetic assessed facts supplied as fixtures; their authenticity is not proved by the interpreter. Hypothetical EXPLICITLY_AUTHORIZED global mode appears only in synthetic counterfactual checks; actual mode remains DISABLED. LC-TRANS-018 type PROHIBITED was checked against the exact lifecycle matrix and fed as owner-prohibition input.
+
+### 5.1 Common fixture
+
+Overrides below are applied to this common typed fixture. MISSING in the scenario table means absent input (UNKNOWN in expression evaluation); stored evidence_status=MISSING is an explicit value. Non-overridden attributes are as recorded below. A test evaluates the named output or predicate only, not a full production record.
+
+| Input | Default |
+| --- | --- |
+| assessment_scope | IN_SCOPE |
+| requirement_id | REQ-GOV-0013 |
+| applicability_status | APPLICABLE |
+| satisfaction_status | SATISFIED |
+| evidence_status | AVAILABLE |
+| evidence_verification | VERIFIED |
+| exception_status | NONE |
+| enforcement_status | DISABLED |
+| implementation_status | NOT_IMPLEMENTED |
+| mechanism_capability | AVAILABLE |
+| authority_status | VALID |
+| freshness_status | CURRENT |
+| target_ref | PRESENT |
+| scope_basis_status | VERIFIED |
+| repository_existence | EXISTING |
+| repository_class | CLS-001 |
+| lifecycle_state | LC-STATE-003 |
+| applicability_basis_status | VERIFIED |
+| applicability_basis_kind | MANDATORY_IN_SCOPE |
+| normative_level | MUST |
+| evidence_owner_status | CONFIRMED |
+| evidence_type_status | IDENTIFIED |
+| evidence_scope_status | MATCH |
+| evidence_provenance_status | VERIFIED |
+| evidence_integrity_status | VERIFIED |
+| freshness_basis_status | VERIFIED |
+| retention_status | SATISFIED |
+| retention_basis_status | VERIFIED |
+| evidence_placement | LOCAL |
+| central_reference_status | NOT_APPLICABLE |
+| recommendation_departure_status | NOT_APPLICABLE |
+| optional_selection | NOT_APPLICABLE |
+| exception_eligibility | PERMITTED_BY_BASELINE |
+| exception_record_status | COMPLETE |
+| exception_scope_status | MATCH |
+| exception_validity_status | CURRENT |
+| exception_approval_status | PENDING |
+| baseline_compatibility | COMPATIBLE |
+| mechanism_equivalence | VERIFIED |
+| mechanism_scope_status | MATCH |
+| global_enforcing_mode | DISABLED |
+| activation_target | PILOT |
+| activation_decision_status | PENDING |
+| activation_evidence_status | COMPLETE |
+| pilot_evidence_status | NOT_RUN |
+| rollback_plan_status | VERIFIED |
+| finding_status | AWAITING_REASSESSMENT |
+| finding_type | CONFIRMED_NON_COMPLIANCE |
+| corrective_evidence_status | VERIFIED |
+| reassessment_status | RESOLVED_VERIFIED |
+| closure_authority_status | VALID |
+| rollback_authority_status | VALID |
+| rollback_baseline_status | VERIFIED |
+| rollback_evidence_status | COMPLETE |
+| linked_finding_status | NOT_APPLICABLE |
+
+### 5.2 Scenario outcomes
+
+| Scenario ID | Purpose | Output | Input overrides | Expected | Actual | Result |
+| --- | --- | --- | --- | --- | --- | --- |
+| CE-S-001 | Verified applicable criterion | assessment | Default | COMPLIANT | COMPLIANT | PASS |
+| CE-S-002 | Verified actual failure | assessment | satisfaction_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-003 | Mandatory failure consequence | normative | satisfaction_status=NOT_SATISFIED | CONFIRMED_NON_COMPLIANCE | CONFIRMED_NON_COMPLIANCE | PASS |
+| CE-S-004 | Verified failure of MUST NOT is not inverted | normative | requirement_id=REQ-GOV-0024; normative_level=MUST NOT; satisfaction_status=NOT_SATISFIED | CONFIRMED_NON_COMPLIANCE | CONFIRMED_NON_COMPLIANCE | PASS |
+| CE-S-005 | No target identity | assessment | target_ref=ABSENT | UNKNOWN_SCOPE | UNKNOWN_SCOPE | PASS |
+| CE-S-006 | Known outside scope | assessment | assessment_scope=OUT_OF_SCOPE | OUT_OF_SCOPE | OUT_OF_SCOPE | PASS |
+| CE-S-007 | Unknown scope basis | assessment | scope_basis_status=UNKNOWN | UNKNOWN_SCOPE | UNKNOWN_SCOPE | PASS |
+| CE-S-008 | Condition verified not applicable | assessment | applicability_status=NOT_APPLICABLE; applicability_basis_kind=CONDITIONAL | NOT_APPLICABLE | NOT_APPLICABLE | PASS |
+| CE-S-009 | Mandatory condition cannot be relabelled N/A | assessment | applicability_status=NOT_APPLICABLE | UNKNOWN_APPLICABILITY | UNKNOWN_APPLICABILITY | PASS |
+| CE-S-010 | Unknown applicability | assessment | applicability_status=UNKNOWN | UNKNOWN_APPLICABILITY | UNKNOWN_APPLICABILITY | PASS |
+| CE-S-011 | N/A without basis | assessment | applicability_status=NOT_APPLICABLE; applicability_basis_kind=CONDITIONAL; applicability_basis_status=ABSENT | UNKNOWN_APPLICABILITY | UNKNOWN_APPLICABILITY | PASS |
+| CE-S-012 | Conflicting applicability | assessment | applicability_status=CONFLICT | CONFLICT | CONFLICT | PASS |
+| CE-S-013 | Missing proof not failure | assessment | evidence_status=MISSING; satisfaction_status=NOT_SATISFIED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-014 | Stale evidence | assessment | freshness_status=STALE | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-015 | Evidence unavailable | assessment | evidence_status=UNKNOWN | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-016 | Evidence verification failed not criterion fail | assessment | evidence_verification=FAILED; satisfaction_status=NOT_SATISFIED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-017 | Conflicting evidence | assessment | evidence_status=CONFLICTING | CONFLICT | CONFLICT | PASS |
+| CE-S-018 | Evidence owner missing | assessment | evidence_owner_status=MISSING | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-019 | Evidence type missing | assessment | evidence_type_status=MISSING | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-020 | Evidence scope mismatch | assessment | evidence_scope_status=MISMATCH | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-021 | Evidence integrity failed | assessment | evidence_integrity_status=FAILED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-022 | Evidence freshness unverified | assessment | freshness_basis_status=UNVERIFIED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-023 | Verified central inheritance | assessment | evidence_placement=CENTRAL; central_reference_status=VERIFIED_MATCH | COMPLIANT | COMPLIANT | PASS |
+| CE-S-024 | Unverified central inheritance | assessment | evidence_placement=CENTRAL; central_reference_status=UNVERIFIED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-025 | Central evidence missing explicit link | assessment | evidence_placement=CENTRAL; central_reference_status=ABSENT | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-026 | External equivalent verified evidence | assessment | evidence_placement=EXTERNAL | COMPLIANT | COMPLIANT | PASS |
+| CE-S-027 | Required retention basis verified | retention | Default | RETENTION_VERIFIED | RETENTION_VERIFIED | PASS |
+| CE-S-028 | Retention policy undefined | retention | retention_status=POLICY_UNDEFINED | RETENTION_UNRESOLVED | RETENTION_UNRESOLVED | PASS |
+| CE-S-029 | Retention gap with verified basis | retention | retention_status=NOT_SATISFIED | RETENTION_DEFICIENT | RETENTION_DEFICIENT | PASS |
+| CE-S-030 | Retention basis missing not proved failure | retention | retention_status=NOT_SATISFIED; retention_basis_status=UNVERIFIED | RETENTION_UNRESOLVED | RETENTION_UNRESOLVED | PASS |
+| CE-S-031 | Exact REQ-0019 satisfied with actual retention evidence | assessment | requirement_id=REQ-GOV-0019; normative_level=MUST | COMPLIANT | COMPLIANT | PASS |
+| CE-S-032 | REQ-0019 absent retention policy not compliant | assessment | requirement_id=REQ-GOV-0019; normative_level=MUST; retention_status=POLICY_UNDEFINED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-033 | REQ-0019 verified retention failure | assessment | requirement_id=REQ-GOV-0019; normative_level=MUST; retention_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-034 | REQ-0019 cannot treat retention N/A as satisfaction | assessment | requirement_id=REQ-GOV-0019; normative_level=MUST; retention_status=NOT_APPLICABLE | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-035 | SHOULD verified documented departure | normative | requirement_id=REQ-GOV-0028; normative_level=SHOULD; satisfaction_status=NOT_SATISFIED; recommendation_departure_status=RECORDED_VERIFIED | RECOMMENDATION_DEPARTURE_RECORDED | RECOMMENDATION_DEPARTURE_RECORDED | PASS |
+| CE-S-036 | SHOULD failure without departure review | normative | requirement_id=REQ-GOV-0028; normative_level=SHOULD; satisfaction_status=NOT_SATISFIED; recommendation_departure_status=ABSENT | RECOMMENDATION_REVIEW_REQUIRED | RECOMMENDATION_REVIEW_REQUIRED | PASS |
+| CE-S-037 | MAY unselected not failure | normative | requirement_id=REQ-GOV-0025; normative_level=MAY; optional_selection=NOT_SELECTED | OPTIONAL_NOT_SELECTED | OPTIONAL_NOT_SELECTED | PASS |
+| CE-S-038 | Selected MAY adverse result recorded | normative | requirement_id=REQ-GOV-0025; normative_level=MAY; optional_selection=SELECTED; satisfaction_status=NOT_SATISFIED | OPTIONAL_RESULT_RECORDED | OPTIONAL_RESULT_RECORDED | PASS |
+| CE-S-039 | Wrong normative level rejected | assessment | normative_level=SHOULD | INVALID_CONTEXT | INVALID_CONTEXT | PASS |
+| CE-S-040 | Invalid class/state pair | assessment | repository_class=CLS-007 | INVALID_CONTEXT | INVALID_CONTEXT | PASS |
+| CE-S-041 | Known archived original evidence review | assessment | repository_class=CLS-006; lifecycle_state=LC-STATE-007 | COMPLIANT | COMPLIANT | PASS |
+| CE-S-042 | Unknown repository lifecycle | assessment | lifecycle_state=UNKNOWN | UNKNOWN_CONTEXT | UNKNOWN_CONTEXT | PASS |
+| CE-S-043 | Intent cannot be existing stable-change compliance | assessment | repository_existence=PROPOSED_INTENT; lifecycle_state=LC-STATE-001 | INVALID_CONTEXT | INVALID_CONTEXT | PASS |
+| CE-S-044 | Organization scope distinct class/state | assessment | requirement_id=REQ-GOV-0001; normative_level=MUST; repository_existence=ORGANIZATION_RESOURCE; repository_class=NOT_APPLICABLE; lifecycle_state=NOT_APPLICABLE | COMPLIANT | COMPLIANT | PASS |
+| CE-S-045 | Raw missing field unknown | PRED:3 | evidence_scope_status=MISSING | UNKNOWN | UNKNOWN | PASS |
+| CE-S-046 | Unknown applicability Kleene | PRED:2 | applicability_status=UNKNOWN | UNKNOWN | UNKNOWN | PASS |
+| CE-S-047 | False dominates unknown | PRED:3 | evidence_status=MISSING; evidence_scope_status=MISSING | FALSE | FALSE | PASS |
+| CE-S-048 | Invalid token rejected | assessment | evidence_status=GUESSED | INVALID_CONTEXT | INVALID_CONTEXT | PASS |
+| CE-S-049 | No exception | exception | Default | NO_EXCEPTION | NO_EXCEPTION | PASS |
+| CE-S-050 | Proposed exception is not effective | exception | exception_status=PROPOSED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-051 | Approved not active | exception | exception_status=APPROVED; exception_approval_status=APPROVED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-052 | Effective bounded exception | exception | exception_status=ACTIVE; exception_approval_status=APPROVED | EXCEPTION_APPLIES | EXCEPTION_APPLIES | PASS |
+| CE-S-053 | Exception does not turn verified failure into compliance | assessment | exception_status=ACTIVE; exception_approval_status=APPROVED; satisfaction_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-054 | Exception does not repair missing evidence | assessment | exception_status=ACTIVE; exception_approval_status=APPROVED; evidence_status=MISSING | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-055 | Expired exception | exception | exception_status=EXPIRED; exception_validity_status=EXPIRED; exception_approval_status=APPROVED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-056 | Expired despite stale ACTIVE label | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; exception_validity_status=EXPIRED | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-057 | Revoked exception | exception | exception_status=REVOKED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-058 | Scope mismatch exception | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; exception_scope_status=MISMATCH | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-059 | No approved authority | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; authority_status=INVALID | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-060 | Non-waivable constraint | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; exception_eligibility=PROHIBITED_BY_BASELINE | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-061 | Unknown effective validity | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; exception_validity_status=UNKNOWN | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-062 | Exception decision eligibility independent of approval | exception_eligibility | exception_status=IN_REVIEW; exception_approval_status=PENDING | DECISION_ELIGIBLE | DECISION_ELIGIBLE | PASS |
+| CE-S-063 | Prohibited exception decision blocked | exception_eligibility | exception_status=IN_REVIEW; exception_eligibility=PROHIBITED_BY_BASELINE | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-064 | Owner compatibility prohibited exception blocked | exception_eligibility | exception_status=IN_REVIEW; baseline_compatibility=PROHIBITED | BLOCKED_BASELINE | BLOCKED_BASELINE | PASS |
+| CE-S-065 | Unverified exception request | exception_eligibility | exception_status=PROPOSED; exception_record_status=INCOMPLETE | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-066 | Available equivalent mechanism | mechanism | Default | MECHANISM_READY | MECHANISM_READY | PASS |
+| CE-S-067 | Unavailable platform mechanism | mechanism | mechanism_capability=UNAVAILABLE | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-068 | Verified separate equivalent alternative | mechanism | mechanism_capability=EQUIVALENT_EVIDENCE | MECHANISM_READY | MECHANISM_READY | PASS |
+| CE-S-069 | Unverified alternative | mechanism | mechanism_capability=EQUIVALENT_EVIDENCE; mechanism_equivalence=UNVERIFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-070 | Unknown actual platform capability | mechanism | mechanism_capability=UNVERIFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-071 | Verified mechanism conflicting with approved state | mechanism | baseline_compatibility=PROHIBITED | BLOCKED_BASELINE | BLOCKED_BASELINE | PASS |
+| CE-S-072 | Mechanism target scope mismatch | mechanism | mechanism_scope_status=MISMATCH | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-073 | Pilot readiness without completed pilot | readiness | Default | PROPOSAL_READY | PROPOSAL_READY | PASS |
+| CE-S-074 | Observation may be ready for review without pilot | readiness | activation_target=OBSERVATION | PROPOSAL_READY | PROPOSAL_READY | PASS |
+| CE-S-075 | Mandatory readiness needs verified pilot | readiness | activation_target=MANDATORY_AUTHORIZED; pilot_evidence_status=NOT_RUN | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-076 | Mandatory candidate with verified pilot | readiness | activation_target=MANDATORY_AUTHORIZED; pilot_evidence_status=VERIFIED | PROPOSAL_READY | PROPOSAL_READY | PASS |
+| CE-S-077 | Global disabled blocks otherwise authorized pilot | activation | activation_decision_status=APPROVED; authority_status=VALID | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-078 | Unknown global state blocks activation | activation | activation_decision_status=APPROVED; global_enforcing_mode=UNKNOWN | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-079 | Hypothetical fully authorized gate only | activation | global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=APPROVED | AUTHORIZATION_GATE_TRUE | AUTHORIZATION_GATE_TRUE | PASS |
+| CE-S-080 | Hypothetical mode authorized but actual decision pending | activation | global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=PENDING | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-081 | Hypothetical actual authority invalid | activation | global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=APPROVED; authority_status=INVALID | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-082 | Rollback plan unavailable prevents readiness | readiness | rollback_plan_status=MISSING | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-083 | Recovery from pilot with known compatible baseline | rollback | enforcement_status=PILOT | RECOVERY_GATE_TRUE | RECOVERY_GATE_TRUE | PASS |
+| CE-S-084 | Unverified recovery baseline | rollback | enforcement_status=PILOT; rollback_baseline_status=UNVERIFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-085 | Unauthorized recovery | rollback | enforcement_status=PILOT; rollback_authority_status=INVALID | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-086 | No executed mode to roll back in disabled scope | rollback | enforcement_status=DISABLED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-087 | Verified correction and authorized reassessment gate | closure | Default | CLOSURE_GATE_TRUE | CLOSURE_GATE_TRUE | PASS |
+| CE-S-088 | Unverified correction | closure | corrective_evidence_status=UNVERIFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-089 | Unresolved reassessment despite exception | closure | exception_status=ACTIVE; exception_approval_status=APPROVED; reassessment_status=UNRESOLVED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-090 | No authority for closure | closure | closure_authority_status=INVALID | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-091 | Finding not awaiting reassessment | closure | finding_status=OPEN | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-092 | Contradictory supposedly resolved finding still fails criterion | closure | satisfaction_status=NOT_SATISFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-093 | Evidence gap resolved with linked actual finding recorded as resolved gap | closure | finding_type=INSUFFICIENT_EVIDENCE; satisfaction_status=NOT_SATISFIED; linked_finding_status=OPEN_LINK_VERIFIED | CLOSURE_GATE_TRUE | CLOSURE_GATE_TRUE | PASS |
+| CE-S-094 | Evidence gap resolution cannot hide verified failure without a linked finding | closure | finding_type=INSUFFICIENT_EVIDENCE; satisfaction_status=NOT_SATISFIED; linked_finding_status=ABSENT | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-095 | Applicable retention gap cannot close with unknown policy | closure | requirement_id=REQ-GOV-0019; normative_level=MUST; retention_status=POLICY_UNDEFINED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-096 | Out-of-scope recovery cannot authorize change | rollback | assessment_scope=OUT_OF_SCOPE; enforcement_status=PILOT | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-097 | LC-TRANS-018 copy reactivation owner denial | activation | repository_class=CLS-007; lifecycle_state=LC-STATE-007; baseline_compatibility=PROHIBITED; global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=APPROVED | BLOCKED_BASELINE | BLOCKED_BASELINE | PASS |
+| CE-S-098 | Archive copy evidence preservation assessment is not permission | assessment | repository_class=CLS-007; lifecycle_state=LC-STATE-007 | COMPLIANT | COMPLIANT | PASS |
+
+All 98 focused comparisons matched; 0 FAIL in the scoped run. This demonstrates consistency within the stated evaluation method, not approved option selection, actual repository compliance, operational authorization, or exhaustive cross-model validation.
+
+## 6. Quality Gates
 
 | Gate | Objective | Result | Evidence / limitation |
+| --- | --- | --- | --- |
+| QG-GOV-CE-01 | Approved baseline alignment | PASS — SCOPED ANALYTICAL AND LOCAL VERIFICATION (REPORTED) | 34 exact statements/normativity/status/acceptance criteria and 22 LC records verified against exact approved blobs; local audit reported protected ancestry, unchanged protected files and installed checksums. Read-only pinned source review confirmed HL-STD-004 v1.0.0, exact requirement/lifecycle blobs, approved decision registers and existing owner interfaces. |
+| QG-GOV-CE-02 | Deterministic assessment | PASS — SCOPED ANALYTICAL | Typed domains, strong Kleene predicates, precedence checks; unknown/missing/invalid, N/A, separate retention and recommendation consequence scenarios matched. Proposed vocabulary not approved. |
+| QG-GOV-CE-03 | Evidence and traceability | PASS — ARTIFACT CHECK | 34/34 exact approved requirements, 34 unique GOV-CE rows; reciprocal direct links and canonical IDs checked, including original row associations and corrected REQ-GOV-0019. This does not verify actual evidence. |
+| QG-GOV-CE-04 | Mechanism and authority consistency | PASS — SCOPED ANALYTICAL | Four distinct approved tier concepts, capability/equivalence tests, readiness separate from authorization, current global lock. Actual feature availability, permissions and authority not verified. |
+| QG-GOV-CE-05 | Exception and non-compliance | PASS — SCOPED ANALYTICAL | Effective versus decision state, prohibited/invalid exception, missing evidence vs failure, SHOULD and MAY, reassessment and closure with linked remaining finding checked. No real exception accepted. |
+| QG-GOV-CE-06 | Lifecycle and cross-model compatibility | PASS — SCOPED ANALYTICAL AND OWNER-BASELINE VERIFICATION | Exact protected LC source and copy prohibition checked; synthetic archived/invalid state and blocked owner-prohibition scenarios preserved. Final approved role, decision, resource, branch/review/release, security and MAR interfaces were reviewed at pinned commits and the local protected paths were reported unchanged. No material conflict found in the CE interfaces reviewed. Full cross-model reconciliation remains Stage 4.3.8; no operational compatibility or actual authority certified. |
+| QG-GOV-CE-07 | Scenario validation | PASS — SCOPED ANALYTICAL | 98 independent expected/actual focused cases matched, including every predicate evaluated; synthetic context/token checker is not a full implementation engine or actual evidence authentication. |
+| QG-GOV-CE-08 | Design-only and scope | PASS — LOCAL ARTIFACT/SCOPE VERIFICATION (REPORTED) | Local audit reported current feature branch and checkpoint ancestry, exactly seven modified artifacts, all installed digests matching, protected files unchanged, UTF-8/CSV valid and no conflict markers or trailing whitespace; prior package Markdown/structure checks apply to identical verified bytes. No staging, implementation or enforcement change, merge or push reported. |
+
+No remaining failure was observed in the focused tests or the scoped baseline/interface checks. The reported local audit and read-only pinned committed-source review resolve the prior three conditional gates within their documented design/verification boundaries. All eight gates now record PASS in their scoped analytical or local evidence sense. The local auditor did not rerun the 98 scenarios; the original focused results and method remain intact. This is not a full Stage 4.3.8 reconciliation, GitHub behavior validation or operational evidence verification. No decision or risk is automatically accepted.
+
+## 7. Completed local verification and pinned baseline review (2026-12-22)
+
+### 7.1 Local audit — reported result
+
+The user supplied the following completed read-only local audit after installing the seven Revision 01 copies:
+
+- Branch feature/repository-compliance-and-enforcement and ancestry of working checkpoint c2409cb were confirmed.
+- Exactly seven authorized artifacts were modified. The installed pre-verification report SHA-256 was 789ba1cdedd42d057c9459bf9f97d6340a3db0520306a344c5d2906c3516f0fc; all six sibling checksums matched the installed files.
+- All 34 requirements and 34 applicability records were present. All protected baseline commits were ancestors, and their paths, including Stage 4.3.6 artifacts, did not differ from the approved base commit.
+- UTF-8 and CSV were valid; no conflict markers or trailing whitespace were detected. Previous structure and exact requirement comparison results apply to the byte-verified artifacts.
+- The report documents 98 focused analytical comparisons. The local auditor explicitly did not execute those scenarios independently; this record does not claim a second run.
+- No working completion commit or staging was performed during that audit; D-GOV-046–050 remain proposed and RISK-CE-001–007 remain open awaiting acceptance.
+
+These statements are attributed to the reported local verification; they are not a fresh inspection of the user's workstation.
+
+### 7.2 Read-only verification of authoritative committed interfaces
+
+The final approved files were then retrieved by exact commit reference from hasiornik-labs/.github, without a write or change to the user's local repository. The following source review supplements Section 7.1. Commit references are pinned, not claims about the current remote branch.
+
+| Protected source | Pinned commit | Git blob | Checked interface |
 |---|---|---|---|
-| QG-GOV-CE-01 | Approved baseline alignment | NOT RUN | Integrated check pending |
-| QG-GOV-CE-02 | Deterministic assessment | NOT RUN | Model validation pending |
-| QG-GOV-CE-03 | Evidence and traceability | NOT RUN | RTM/matrix validation pending |
-| QG-GOV-CE-04 | Mechanism and authority consistency | NOT RUN | Capability availability unverified |
-| QG-GOV-CE-05 | Exception and non-compliance | NOT RUN | Scenario validation pending |
-| QG-GOV-CE-06 | Lifecycle and cross-model compatibility | NOT RUN | Stage 4.3.8 dependencies remain |
-| QG-GOV-CE-07 | Scenario validation | NOT RUN | Independent evaluation pending |
-| QG-GOV-CE-08 | Design-only and scope | NOT RUN | Final file/scope validation pending |
+| HL-STD-004 naming_convention.md | b1433f261b0c7fbdd5a0803c9d436cca54746682 | 76827f475a9b2fcb179d4c916c8b333e9f924046 | MUST/MUST NOT, SHOULD documented departure, MAY optional; seven repository types, naming and Topics ownership; descriptive snake_case technical paths. |
+| Stage 4.3.1 requirements_register.csv | b1433f261b0c7fbdd5a0803c9d436cca54746682 | a78741022567f3273b9a0f536b7652e29d349cad | Exact previously checked approved requirements blob; no statement or normativity change. |
+| Stage 4.3.2 lifecycle_transition_matrix.csv | b1433f261b0c7fbdd5a0803c9d436cca54746682 | 635d53b7b4f7958758711261a96bb0053c21a828 | Exact approved 22-transition blob; LC-TRANS-018 prohibition retained. |
+| Stage 4.3.2 lifecycle_model.md | b1433f261b0c7fbdd5a0803c9d436cca54746682 | a0f85de116ff2783f3c340156ad78d692692f1f2 | Seven existing states, proposed intent distinct, archived copy in-place reactivation forbidden. |
+| Stage 4.3.2 classification_model.md | b1433f261b0c7fbdd5a0803c9d436cca54746682 | aec1920358f09fe72e0712fc77d19919cfb8e48b | Exact seven classes, no competing class; archive original/copy distinct. |
+| Stage 4.3.3 resource_policy_model.md | b1433f261b0c7fbdd5a0803c9d436cca54746682 | c65db401be6dfca7b07ec3acb495c4fcd495a9d7 | Six existing core outcomes, conditional applicability, explicit verified central evidence, no universal file obligation. |
+| Stage 4.3.4 change_review_and_release_model.md | b1433f261b0c7fbdd5a0803c9d436cca54746682 | 9db9c9487b89b731227977dc6cb6dcca74306ad8 | Distinct review, approval, integration, protected signature boundary, release and urgent path interfaces. |
+| Stage 4.3.5 ownership_and_access_model.md | b1433f261b0c7fbdd5a0803c9d436cca54746682 | f26243bf01724ab3ad3e42aa1ca064e81e71fa72 | Actual final ROLE-SAO definitions, governance authority and repository accountability; review/approval/admin boundaries and evidenced delegation. |
+| Stage 4.3.5 security_governance_model.md | b1433f261b0c7fbdd5a0803c9d436cca54746682 | 1d8867f68db4be4df43113514e4c278212ec6ac2 | Authentication responsibility, secret custody, non-secret evidence, verified reporting route; no signature substitution. |
+| Stage 4.3.6 retirement_and_archiving_model.md | 928cd6cecdee78e7c9b8043837e2a385cdce97da | a983b80dfaf046f5ec69f3b489f8829b3d88b794 | Exact Git blob of earlier delivered final acceptance copy; lifecycle/authority and archive controls retained. |
+| Stage 4.3.6 maintenance_and_dependency_governance_model.md | 928cd6cecdee78e7c9b8043837e2a385cdce97da | ccfd91b62e442736750bfbf46fc6241f8f62bffd | Exact Git blob of earlier delivered final acceptance copy; dependency evidence and state-specific maintenance interface retained. |
+| Stage 4.3.6 governance_applicability_matrix.csv | 928cd6cecdee78e7c9b8043837e2a385cdce97da | f760e0043b2f33fadbad29ea56d55c1c48165d5e | Exact Git blob of earlier delivered final acceptance copy; no new transition or operational permission. |
 
-## Boundaries
+Final decision registers D-GOV-001–039 at b1433f261b0c7fbdd5a0803c9d436cca54746682 and D-GOV-040–045 at 928cd6cecdee78e7c9b8043837e2a385cdce97da were read. Particular checks included the D-GOV-004 conditional identifier, D-GOV-005 separation of policy/enforcement, D-GOV-011/018 four distinct compliance tiers, D-GOV-016/017 mandatory core, applicability and authority, D-GOV-019/028–034 branch/review/release constraints, D-GOV-020–023 classification/lifecycle, D-GOV-024–027 resource evidence/central inheritance, D-GOV-035–039 owner, authentication/secret/security responsibility, and D-GOV-040–045 maintenance/dependency/archive constraints. The six MAR decisions are approved Option B; no actual authority was created. CE retains D-GOV-012's Stage 4.2 evidence limitation. Any inherited requirement-to-decision references remain for the later Stage 4.3.8 reconciliation; no new interpretation of those decisions is established.
 
-Stage 4.3.7 remains draft. No enforcement activation, implementation, baseline modification, merge or push has occurred.
+The result is a scoped compatibility check of the documented CE interfaces. It does not assert that every earlier cross-model observation is resolved, validate a GitHub subscription or setting, verify actual roles/permissions/credentials, or authorize any enforcement action. It resolves the remaining evidence conditions for QG-GOV-CE-01, QG-GOV-CE-06 and QG-GOV-CE-08 within this design stage.
+
+### 7.3 Working commit — still pending
+
+Revision 01 is ready for user review and the signed local working completion commit. Only this report has changed since the locally verified package; the six sibling files and their checksums below remain unchanged. Preserve checkpoint c2409cb and existing work. After replacing the updated report, verify its externally supplied digest, compare sibling checksums and scope, and check the staged diff. Stage exactly seven authorized files for the signed local working commit. Do not treat it as formal acceptance. Do not rerun the 98 scenarios solely because the report's verification metadata changed. No merge into devel, push, implementation or Stage 4.3.8. The user must review new decisions and risk disposition separately. This report does not self-embed its own digest.
+
+### Sibling file SHA-256
+
+| Canonical artifact | SHA-256 |
+| --- | --- |
+| compliance_applicability_matrix.csv | 9fa2f8e40b8ada817536ef42481738b232f84895d2e374b53dd989defb85918c |
+| compliance_assessment_model.md | ed869342d2138c437d52523a0b5639f7c28de84cc17b690d4f83ee9b784998a2 |
+| decision_register.md | 403f013dd0fe5ae9c9e7eb45f10d1ca17c01b0dc9ed8e9fe48a32b3553960cf0 |
+| enforcement_and_exception_model.md | 1f791dbf6dc2fa95687a2a9e6d9ecb8f77b4b1973ed30493ea1118f2ca9db7e8 |
+| requirements_traceability_matrix.csv | cdd55b5440995d78e67254d56ef63cd7e73d141c5ce4cfb306518fc02f521b9c |
+| risk_register.md | 097e7a0d0cb909edd80ecc3ce485980c5184b6fddeab08d8d95d1cc62d1e5376 |
+
+## 8. Final package status
+
+```text
+STAGE 4.3.7 — DESIGN REVISION 01 COMPLETE
+DESIGN BASELINE — DRAFT — READY FOR USER REVIEW
+RTM — 34/34; LOCAL BASELINE VERIFICATION REPORTED; SCOPED PINNED SOURCE REVIEW COMPLETE
+QG-GOV-CE-01–08 — PASS IN DOCUMENTED ANALYTICAL / LOCAL VERIFICATION SCOPE
+SCOPED ANALYTICAL SCENARIOS — EXECUTED
+NEW DECISIONS — PROPOSED
+NEW RISKS — OPEN; ACCEPTANCE PENDING
+FINAL USER ACCEPTANCE — NOT PERFORMED
+WORKING COMMIT — EXISTING REPORTED CHECKPOINT c2409cb; SIGNED COMPLETION COMMIT PENDING
+HL-STD-003 — PROPOSED
+ENFORCING MODE — DISABLED
+IMPLEMENTATION — NOT STARTED
+MERGE/PUSH — NOT PERFORMED
+STAGE 4.3.8 — NOT STARTED
+```
