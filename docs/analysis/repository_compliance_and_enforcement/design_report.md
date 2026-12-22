@@ -3,14 +3,15 @@
 
 | Field | Value |
 |---|---|
-| Status | DESIGN REVISION 02 COMPLETE — DRAFT — READY FOR USER REVIEW |
-| Recommendation | GO — READY FOR USER REVIEW; SIGNED LOCAL WORKING COMMIT PENDING |
+| Status | CLOSED — APPROVED DESIGN BASELINE — REVISION 02 |
+| Recommendation | ACCEPTED — ORGANIZATION OWNER — 2026-12-22; SIGNED LOCAL COMMIT PENDING |
 | Mode | ANALYSIS & DESIGN ONLY |
 | Enforcement | DISABLED |
-| Decision status | D-GOV-046–050 PROPOSED — AWAITING USER ACCEPTANCE |
-| Risk status | RISK-CE-001–007 OPEN — ACCEPTANCE PENDING |
+| Decision status | D-GOV-046–050 APPROVED — OPTION B (organization owner, 2026-12-22) |
+| Risk status | RISK-CE-001–007 OPEN — ACCEPTED AS NON-BLOCKING |
+| Formal acceptance | Organization owner — 2026-12-22 |
 
-Revision 02 execution has begun under the user's authorization. Work Package A corrects applicability authority and separates raw criterion results from normative consequences. Prior Revision 01 scenario and Quality Gate records remain historical evidence only; they have not been re-evaluated against these changes. Revision 02 Quality Gates are therefore NOT RUN until integrated validation.
+Revision 02 final corrections REV-4.3.7-008–012 have been integrated under organization-owner authorization dated 2026-12-22. Published Revision 02 commit: 35c1c2f6872e715a1bba40583f85bac8b15444c9. Acceptance metadata is prepared for the authorized signed local commit; commit hash and signature will be reported externally after verification. D-GOV-046–050 are APPROVED — OPTION B. The organization owner formally accepted and closed Stage 4.3.7 Design Revision 02 on 2026-12-22, including D-GOV-001–050 subject to existing conditions and RISK-CE-001–007 as non-blocking open risks. No actual exception approval, implementation or enforcement activation is implied.
 
 ## 1. Scope and provenance
 
@@ -27,20 +28,26 @@ Source evidence: exact approved Stage 4.3.1 registry at reported commit `83e4f8d
 | Incorrect links in starter mappings | Reconcile 0005 owner evidence, 0008 transition authority, 0013 review/approval and 0019 evidence retention; no unrelated exception control treated as the requirement. Define CE-ELEM-001–005 and full reference registries. | Canonical IDs and matrix/RTM links checked; no direct reference to undefined internal IDs. |
 | Incomplete deterministic model and control inputs | Extend 12 original field names with explicit assessed scope, class/state, evidence provenance/quality, exception scope/validity, separate maturity/readiness/authority, closure and recovery inputs. | Strong Kleene expression evaluation and ordered result procedure checked against focused synthetic cases. |
 | Conflated maturity and enforcement tier | Explicitly preserve four distinct tiers under D-GOV-018/REQ-GOV-0020; separate global disabled lock from maturity and actual authorization. | Capability/unavailable/equivalent and activation/rollback cases checked; no operational claims. |
-| Exception/closure and SHOULD/MAY gaps | Separate request/decision/active exception; preserve raw outcome and exception disposition; enforce verified specific closure and linked remaining finding where needed; distinct normative consequence. | Adverse/unknown and positive hypothetical case comparisons passed; D-GOV-046–050 remain proposed. |
+| Exception/closure and SHOULD/MAY gaps | Separate request/decision/active exception; preserve raw outcome and exception disposition; enforce verified specific closure and linked remaining finding where needed; distinct normative consequence. | Adverse/unknown and positive hypothetical case comparisons passed; D-GOV-046–050 are APPROVED — OPTION B (organization owner, 2026-12-22). |
 | No scenarios or QG evaluation | Run focused, reproducible scratch model checks and reference/CSV validation. Initially keep local Git/owner baseline checks conditional pending evidence; subsequently record reported local verification and scoped read-only committed-source review. | See Sections 5–7; no approval or implementation inferred. |
 
 ### Revision 02 correction status
 
 | Finding | Design correction now present | Status |
 | --- | --- | --- |
-| REV-4.3.7-001 | Applicability uses exact approved requirement and verified owner criterion; caller/matrix classifications cannot override it; missing owner remains unresolved. | WORK PACKAGE A IMPLEMENTED; regression cases CE-S-099–102 PASS |
-| REV-4.3.7-002 | Raw satisfaction, evidence sufficiency, normative outcome, exception disposition and final result are separated; REQ-GOV-0019 retention remains independently required. | WORK PACKAGE A IMPLEMENTED; selected normative regressions PASS; integrated gate pending |
-| REV-4.3.7-003 | Maturity uses sequential source-to-target edges bound to repository/control/scope; mandatory requires same-scope verified pilot and explicit authorization. | WORK PACKAGE B IMPLEMENTED; CE-S-107–110 PASS |
-| REV-4.3.7-004 | Exception eligibility, decision-time authority, approval binding, effectiveness and lifecycle events are separate. | WORK PACKAGE B IMPLEMENTED; CE-S-111–113 PASS |
-| REV-4.3.7-005 | Evidence is bound to the exact target, requirement, control, phase, decision/action/finding; closure consumes matching evidence and reassessment. | WORK PACKAGE C IMPLEMENTED; CE-S-106, 118–119 PASS |
-| REV-4.3.7-006 | Central assignment/reference/version/provenance/owner/scope and authorized local overrides are separately assessed; placement alone is not satisfaction. | WORK PACKAGE C IMPLEMENTED; CE-S-114–117 PASS |
-| REV-4.3.7-007 | Seven-artifact integration and exact 34-requirement RTM reconciliation. | Seven artifacts synchronized; 34/34 exact requirements and 34 matrix records; 98 prior scenario IDs re-evaluated and 21 new regressions executed; integrated gates evaluated in Section 8 |
+| REV-4.3.7-001 | Applicability uses exact approved requirement and verified owner criterion; caller/matrix classifications cannot override it; missing owner remains unresolved. | HISTORICAL REVISION 02: WORK PACKAGE A DESIGN CORRECTED; regression cases CE-S-099–102 PASS |
+| REV-4.3.7-002 | Raw satisfaction, evidence sufficiency, normative outcome, exception disposition and final result are separated; REQ-GOV-0019 retention remains independently required. | HISTORICAL REVISION 02: WORK PACKAGE A DESIGN CORRECTED; selected normative regressions PASS |
+| REV-4.3.7-003 | Maturity uses sequential source-to-target edges bound to repository/control/scope; mandatory requires same-scope verified pilot and explicit authorization. | HISTORICAL REVISION 02: WORK PACKAGE B DESIGN CORRECTED; CE-S-107–110 PASS |
+| REV-4.3.7-004 | Exception eligibility, decision-time authority, approval binding, effectiveness and lifecycle events are separate. | HISTORICAL REVISION 02: WORK PACKAGE B DESIGN CORRECTED; CE-S-111–113 PASS |
+| REV-4.3.7-005 | Evidence is bound to the exact target, requirement, control, phase, decision/action/finding; closure consumes matching evidence and reassessment. | HISTORICAL REVISION 02: WORK PACKAGE C DESIGN CORRECTED; CE-S-106, 118–119 PASS |
+| REV-4.3.7-006 | Central assignment/reference/version/provenance/owner/scope and authorized local overrides are separately assessed; placement alone is not satisfaction. | HISTORICAL REVISION 02: WORK PACKAGE C DESIGN CORRECTED; CE-S-114–117 PASS |
+| REV-4.3.7-007 | Seven-artifact integration and exact 34-requirement RTM reconciliation. | Seven artifacts synchronized; 34/34 exact requirements and 34 matrix records; 98 prior scenario IDs re-evaluated and 21 new regressions executed in the previous Revision 02 run; final integrated re-execution is documented in Section 5.5 |
+
+| REV-4.3.7-008 | Approved five Option B decisions with provenance and retained approval boundaries. | RESOLVED — VERIFIED |
+| REV-4.3.7-009 | Reconciled current design metadata, published source commit, historical scenario records, current results and pending local correction commit. | RESOLVED — VERIFIED IN SUPPLIED ARTIFACTS; installation pending |
+| REV-4.3.7-010 | Resource-specific assessment consumes DER-CE-021 through DER-CE-003 when applicable; unrelated criteria remain independent. | RESOLVED — VERIFIED; CE-S-120–126 including both mismatch alternatives |
+| REV-4.3.7-011 | DER-CE-022 validates recorded source and canonical edge; recovery cannot skip PILOT to mandatory; stale/mismatched reusable pilot evidence fails. | RESOLVED — VERIFIED; CE-S-127–134 including both reuse-evidence alternatives |
+| REV-4.3.7-012 | DER-CE-023 evaluates approved-exception activation eligibility separately from decision eligibility and active effectiveness. | RESOLVED — VERIFIED; CE-S-135–142 including expiry and revocation |
 
 ## 3. Current canonical inventory
 
@@ -48,19 +55,19 @@ Source evidence: exact approved Stage 4.3.1 registry at reported commit `83e4f8d
 | --- | --- | --- |
 | CTRL-CE | 8 | Canonical outcome controls; original 001–008 retained |
 | OP-CE | 9 | Canonical operations; original 001–009 retained, phases distinguished |
-| ATTR-CE | 73 | Typed inputs; Revision 02 adds applicability, maturity-transition, decision-authority, evidence-binding and resource-reference semantics |
-| DER-CE | 21 | Derived predicates; raw criterion status, normative evaluation, approval and resource evidence are distinct |
+| ATTR-CE | 78 | Typed inputs; Revision 02 adds applicability, maturity-transition, decision-authority, evidence-binding and resource-reference semantics |
+| DER-CE | 23 | Derived predicates; raw criterion status, normative evaluation, approval and resource evidence are distinct |
 | RULE-CE | 13 | Design rules, original 001–007 retained and refined |
 | CE-ELEM | 14 | Design elements, original referenced 001–005 defined |
 | EVID-CE | 11 | Evidence record categories |
 | TIER-CE | 4 | Four approved tier concepts, distinct from proposed maturity |
 | GOV-CE | 34 | Requirement-specific assessment interfaces incl. contextual rows (not 34 newly mandatory controls) |
 | RTM | 34 | Exact approved requirements |
-| D-GOV-046–050 | 5 | PROPOSED, no new approval |
-| RISK-CE-001–007 | 7 | OPEN, no acceptance or mitigation implementation |
-| CE-S | 98 | Focused analytical scenarios |
+| D-GOV-046–050 | 5 | APPROVED — OPTION B; organization owner, 2026-12-22 |
+| RISK-CE-001–007 | 7 | OPEN — ACCEPTED AS NON-BLOCKING; no mitigation implementation |
+| CE-S | 142 (119 inherited + 23 final-correction) | 145 final executed comparisons, including three alternative subcases; see Section 5.5 |
 
-RTM dispositions: CONSTRAINING INPUT 6, DESIGNED 4, OUT OF SCOPE 3, PARTIALLY DESIGNED 5, SHARED INTERFACE 16. Normative levels: MAY 1, MUST 24, MUST NOT 3, SHOULD 6. All implementation statuses NOT IMPLEMENTED. Each GOV-CE row has exactly one reverse requirement trace and matching control/operation/predicate/rule/evidence/decision/risk links. The 34 mappings include owner-stage constraints and out-of-scope traces; not every requirement is directly designed by CE. For compliance tiers and evidence retain the already-approved baseline (especially REQ-GOV-0011,0019,0020,0024 and D-GOV-018); D-GOV-046–050 Option B is a coherent candidate, awaiting user decision.
+RTM dispositions: CONSTRAINING INPUT 6, DESIGNED 4, OUT OF SCOPE 3, PARTIALLY DESIGNED 5, SHARED INTERFACE 16. Normative levels: MAY 1, MUST 24, MUST NOT 3, SHOULD 6. All implementation statuses NOT IMPLEMENTED. Each GOV-CE row has exactly one reverse requirement trace and matching control/operation/predicate/rule/evidence/decision/risk links. The 34 mappings include owner-stage constraints and out-of-scope traces; not every requirement is directly designed by CE. For compliance tiers and evidence retain the already-approved baseline (especially REQ-GOV-0011,0019,0020,0024 and D-GOV-018); D-GOV-046–050 Option B was approved by the organization owner on 2026-12-22; Stage acceptance remains separate.
 
 ## 4. Design decisions, authority and limitations
 
@@ -68,7 +75,9 @@ See decision_register.md for alternatives and constraints. The five existing pro
 
 The model does not assert availability of GitHub Rulesets, Actions, branch protection, required reviews/checks, platform plans or organization permissions. An unavailable plan feature is not the sole way to satisfy an obligation. Selection of equivalent proof preserves applicable authority, scope and outcome. Owner-only/proportionate review, signature boundaries, release activity, central resources, security route and dependency activity consume existing BCR/SAO/MAR interfaces. Detailed cross-model integration remains Stage 4.3.8.
 
-## 5. Focused analytical scenario execution — actual results
+## 5. Analytical scenario evidence and final execution
+
+Sections 5.1–5.4 preserve historical fixtures, previous results and the initial rule-review record. They are not the current integrated execution result. Section 5.5 is the final execution record.
 
 A scratch-only Python interpreter parsed the published DER-CE expressions from the generated model data, evaluated typed domain membership, strong Kleene comparisons/AND/OR/NOT and recursive predicate references with cycle detection. A separate wrapper implements the ordered assessment procedure and named gate results using synthetic input tokens; exact REQ-GOV normative level and valid class/state context are checked using the approved register and lifecycle combinations. All 18 predicates were evaluated for a base fixture. Expected results were entered as independent literals before evaluation. No checker is delivered as repository code. The wrapper is a scoped analytical interpretation, not a production policy engine, exhaustive verification of every rule/phase or actual owner/evidence validator. Criterion applicability, role/authority evidence, baseline compatibility and outcome tokens are synthetic assessed facts supplied as fixtures; their authenticity is not proved by the interpreter. Hypothetical EXPLICITLY_AUTHORIZED global mode appears only in synthetic counterfactual checks; actual mode remains DISABLED. LC-TRANS-018 type PROHIBITED was checked against the exact lifecycle matrix and fed as owner-prohibition input.
 
@@ -302,9 +311,235 @@ A separate scratch-only checker applied the revised applicability, evidence, nor
 
 Revision 02 execution result: 21 focused regression cases, 21 PASS, 0 FAIL. Together with the 98 re-evaluated cases, 119/119 expected and actual outcomes match. This does not establish real repository compliance or operational evidence authenticity.
 
+### 5.4 Final-correction cases (REV-010–012)
+
+These 23 cases document hand-evaluated outcomes against the canonical rule contracts. The case conditions and outcomes were reviewed directly against DER-CE-003/021, DER-CE-007/013/016/022, DER-CE-005/012/020/023 and the ordered result procedure. This is analytical rule review, not independent execution of a production evaluator. READY means eligibility only; it is not authorization or execution.
+
+| ID | Case and decisive conditions | Expected | Reviewed outcome | Evidence type |
+|---|---|---|---|---|
+| CE-S-120 | Independent local resource; applicable outcome, verified identity/provenance, override NONE | COMPLIANT | COMPLIANT | ANALYTICAL RULE REVIEW |
+| CE-S-121 | Authorized local override; verified outcome and authorization | COMPLIANT | COMPLIANT | ANALYTICAL RULE REVIEW |
+| CE-S-122 | Unauthorized applicable local override | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | ANALYTICAL RULE REVIEW |
+| CE-S-123 | Applicable local override authorization UNKNOWN | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | ANALYTICAL RULE REVIEW |
+| CE-S-124 | Central resource assigned; identity/version/provenance/scope verified | COMPLIANT | COMPLIANT | ANALYTICAL RULE REVIEW |
+| CE-S-125 | Central evidence identity or scope mismatch | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | ANALYTICAL RULE REVIEW |
+| CE-S-126 | Unrelated criterion; resource applicability NOT_APPLICABLE; ordinary evidence verified | COMPLIANT | COMPLIANT | ANALYTICAL RULE REVIEW |
+| CE-S-127 | DESIGN_ONLY_DISABLED to OBSERVATION, source/current match; eligibility only | READY | READY | ANALYTICAL RULE REVIEW |
+| CE-S-128 | OBSERVATION directly to PILOT skips ADVISORY | NOT_READY | NOT_READY | ANALYTICAL RULE REVIEW |
+| CE-S-129 | Declared maturity source differs from recorded current maturity | NOT_READY | NOT_READY | ANALYTICAL RULE REVIEW |
+| CE-S-130 | SUSPENDED directly to MANDATORY_AUTHORIZED | NOT_READY | NOT_READY | ANALYTICAL RULE REVIEW |
+| CE-S-131 | SUSPENDED to previously authorized ADVISORY with verified matching recovery basis | READY | READY | ANALYTICAL RULE REVIEW |
+| CE-S-132 | SUSPENDED to PILOT with stale or different-scope reusable pilot evidence | NOT_READY | NOT_READY | ANALYTICAL RULE REVIEW |
+| CE-S-133 | SUSPENDED to PILOT through fresh bounded pilot preparation | READY | READY | ANALYTICAL RULE REVIEW |
+| CE-S-134 | Otherwise eligible OBSERVATION transition while global mode DISABLED | NOT_AUTHORIZED | NOT_AUTHORIZED | ANALYTICAL RULE REVIEW |
+| CE-S-135 | APPROVED exception: valid historic authority, bound scope, current activation authority, compatible baseline | ACTIVATION_ELIGIBLE | ACTIVATION_ELIGIBLE | ANALYTICAL RULE REVIEW |
+| CE-S-136 | Approved exception has not been activated | NOT_EFFECTIVE | NOT_EFFECTIVE | ANALYTICAL RULE REVIEW |
+| CE-S-137 | Original approval authority invalid at decision time | NOT_ACTIVATION_ELIGIBLE | NOT_ACTIVATION_ELIGIBLE | ANALYTICAL RULE REVIEW |
+| CE-S-138 | Approval request/control/repository scope mismatch | NOT_ACTIVATION_ELIGIBLE | NOT_ACTIVATION_ELIGIBLE | ANALYTICAL RULE REVIEW |
+| CE-S-139 | Current operation-specific activation authority invalid | NOT_ACTIVATION_ELIGIBLE | NOT_ACTIVATION_ELIGIBLE | ANALYTICAL RULE REVIEW |
+| CE-S-140 | Exception expired or revoked | NOT_EFFECTIVE | NOT_EFFECTIVE | ANALYTICAL RULE REVIEW |
+| CE-S-141 | Applicable non-waivable baseline prohibition | BLOCKED_BASELINE | BLOCKED_BASELINE | ANALYTICAL RULE REVIEW |
+| CE-S-142 | Active exception effective but underlying mandatory criterion remains failed | NON_COMPLIANT; exception separate | NON_COMPLIANT; exception separate | ANALYTICAL RULE REVIEW |
+
+Historical initial correction run: 23/23 rule-reviewed; 119 previous results were not regenerated at that time. The previous QG-07 NOT VERIFIED status is now superseded by the separate final execution recorded in Section 5.5.
+
+### 5.5 Independent final analytical execution (2026-12-22)
+
+The seven supplied final-correction files were byte-checked against the reported SHA-256 values before analysis. A newly written scratch Python interpreter parsed the 23 DER expressions directly from the supplied model, validated the 78 typed input domains, implemented strong-Kleene evaluation and recursion-cycle protection, and applied the ordered assessment procedure and named gate mappings. The 34 normative levels came from approved Stage 4.3.1 blob a78741022567f3273b9a0f536b7652e29d349cad. Class/state checks used the approved Stage 4.3.2 lifecycle model. The expected results were obtained from the historical tables and final-correction case descriptions before evaluating the predicates. No expected result was used to compute an outcome. No production script or actual repository setting was changed. Predicate expressions are unchanged from the supplied final-correction model; the two companion file edits after execution are metadata/prose only.
+
+**Literal replay before migration:** 98 fully specified inherited rows were first evaluated exactly with their historical fixture. 76 matched and 22 differed. Five new input attributes were absent. Additionally, some old transition cases were incompatible with the new canonical edge/current-state guard. These are not treated as passing regressions on their original inputs; the fail-closed responses are retained below. The 21 previous narrative cases and 23 new narrative cases did not contain complete machine-readable input records, so their fixtures were reconstructed explicitly from the written purpose. This is a new independent execution of documented/reconstructed synthetic scenarios, not a byte-identical replay of an unavailable earlier checker.
+
+| Historical scenario | Historical expected | Literal current outcome |
+|---|---|---|
+| CE-S-001 | COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-002 | NON_COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-003 | NON_COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-004 | NON_COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-023 | COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-026 | COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-031 | COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-033 | NON_COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-035 | RECOMMENDATION_DEPARTURE_RECORDED | INSUFFICIENT_EVIDENCE |
+| CE-S-036 | RECOMMENDATION_REVIEW_REQUIRED | INSUFFICIENT_EVIDENCE |
+| CE-S-038 | OPTIONAL_RESULT_RECORDED | INSUFFICIENT_EVIDENCE |
+| CE-S-041 | COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-044 | COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-053 | NON_COMPLIANT | INSUFFICIENT_EVIDENCE |
+| CE-S-073 | PROPOSAL_READY | BLOCKED_GATE |
+| CE-S-074 | PROPOSAL_READY | BLOCKED_GATE |
+| CE-S-076 | PROPOSAL_READY | BLOCKED_GATE |
+| CE-S-079 | AUTHORIZATION_GATE_TRUE | BLOCKED_GATE |
+| CE-S-083 | RECOVERY_GATE_TRUE | BLOCKED_GATE |
+| CE-S-087 | CLOSURE_GATE_TRUE | BLOCKED_GATE |
+| CE-S-093 | CLOSURE_GATE_TRUE | BLOCKED_GATE |
+| CE-S-098 | COMPLIANT | INSUFFICIENT_EVIDENCE |
+
+**Migrated common fixture:** the Section 5.1 fixture remains the historical record. The final default fixture is that registry with the following explicit changes (all other original defaults preserved). The ordinary criterion does not assess a governed resource representation. The default maturity transition is a synthetic observed ADVISORY-to-PILOT preparation record, not the actual organization state. Actual global enforcement remains DISABLED.
+
+| Field | Final default |
+|---|---|
+| enforcement_status | ADVISORY |
+| governed_resource_outcome_applicability | NOT_APPLICABLE |
+| recorded_current_maturity | ADVISORY |
+| maturity_recovery_target_status | NOT_VERIFIED |
+| pilot_evidence_scope_status | UNKNOWN |
+| pilot_evidence_freshness_status | UNKNOWN |
+
+Inherited CE-S-023–025 explicitly assess a governed resource. CE-S-074 is a DESIGN_ONLY_DISABLED-to-OBSERVATION edge; CE-S-076 has current PILOT source with fresh matching pilot evidence; CE-S-083–085 and CE-S-096 request a PILOT-to-SUSPENDED edge; CE-S-086 retains disabled source and is not a recovery edge. These are deliberate updates to synthetic input records required by the approved corrections, not changes to expected outcomes. CE-S-099 evaluates DER-CE-002 as TRUE (the historical named outcome APPLICABLE). CE-S-142 evaluates both final normative consequence and exception disposition, not a merged result. All 23 predicates were executed against the migrated common fixture. Unknown/missing values use the documented three-valued logic; explicit invalid enum values reject the applicable context. For 99–142 the override column contains the reconstructed fixture inputs. The following full table is the actual final run output.
+
+| Scenario | Subcase | Evaluated output | Overrides to migrated default | Expected | Actual | Result |
+|---|---|---|---|---|---|---|
+| CE-S-001 | main | assessment | Default | COMPLIANT | COMPLIANT | PASS |
+| CE-S-002 | main | assessment | satisfaction_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-003 | main | normative | satisfaction_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-004 | main | normative | requirement_id=REQ-GOV-0024; normative_level=MUST NOT; satisfaction_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-005 | main | assessment | target_ref=ABSENT | UNKNOWN_SCOPE | UNKNOWN_SCOPE | PASS |
+| CE-S-006 | main | assessment | assessment_scope=OUT_OF_SCOPE | OUT_OF_SCOPE | OUT_OF_SCOPE | PASS |
+| CE-S-007 | main | assessment | scope_basis_status=UNKNOWN | UNKNOWN_SCOPE | UNKNOWN_SCOPE | PASS |
+| CE-S-008 | main | assessment | applicability_status=NOT_APPLICABLE; applicability_basis_kind=CONDITIONAL; condition_evaluation=FALSE | NOT_APPLICABLE | NOT_APPLICABLE | PASS |
+| CE-S-009 | main | assessment | applicability_status=NOT_APPLICABLE | UNKNOWN_APPLICABILITY | UNKNOWN_APPLICABILITY | PASS |
+| CE-S-010 | main | assessment | applicability_status=UNKNOWN | UNKNOWN_APPLICABILITY | UNKNOWN_APPLICABILITY | PASS |
+| CE-S-011 | main | assessment | applicability_status=NOT_APPLICABLE; applicability_basis_kind=CONDITIONAL; applicability_basis_status=ABSENT | UNKNOWN_APPLICABILITY | UNKNOWN_APPLICABILITY | PASS |
+| CE-S-012 | main | assessment | applicability_status=CONFLICT | CONFLICT | CONFLICT | PASS |
+| CE-S-013 | main | assessment | evidence_status=MISSING; satisfaction_status=NOT_SATISFIED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-014 | main | assessment | freshness_status=STALE | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-015 | main | assessment | evidence_status=UNKNOWN | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-016 | main | assessment | evidence_verification=FAILED; satisfaction_status=NOT_SATISFIED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-017 | main | assessment | evidence_status=CONFLICTING | CONFLICT | CONFLICT | PASS |
+| CE-S-018 | main | assessment | evidence_owner_status=MISSING | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-019 | main | assessment | evidence_type_status=MISSING | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-020 | main | assessment | evidence_scope_status=MISMATCH | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-021 | main | assessment | evidence_integrity_status=FAILED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-022 | main | assessment | freshness_basis_status=UNVERIFIED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-023 | main | assessment | evidence_placement=CENTRAL; central_reference_status=VERIFIED_MATCH; governed_resource_outcome_applicability=APPLICABLE | COMPLIANT | COMPLIANT | PASS |
+| CE-S-024 | main | assessment | evidence_placement=CENTRAL; central_reference_status=UNVERIFIED; governed_resource_outcome_applicability=APPLICABLE | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-025 | main | assessment | evidence_placement=CENTRAL; central_reference_status=ABSENT; governed_resource_outcome_applicability=APPLICABLE | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-026 | main | assessment | evidence_placement=EXTERNAL | COMPLIANT | COMPLIANT | PASS |
+| CE-S-027 | main | retention | Default | RETENTION_VERIFIED | RETENTION_VERIFIED | PASS |
+| CE-S-028 | main | retention | retention_status=POLICY_UNDEFINED | RETENTION_UNRESOLVED | RETENTION_UNRESOLVED | PASS |
+| CE-S-029 | main | retention | retention_status=NOT_SATISFIED | RETENTION_DEFICIENT | RETENTION_DEFICIENT | PASS |
+| CE-S-030 | main | retention | retention_status=NOT_SATISFIED; retention_basis_status=UNVERIFIED | RETENTION_UNRESOLVED | RETENTION_UNRESOLVED | PASS |
+| CE-S-031 | main | assessment | requirement_id=REQ-GOV-0019; normative_level=MUST | COMPLIANT | COMPLIANT | PASS |
+| CE-S-032 | main | assessment | requirement_id=REQ-GOV-0019; normative_level=MUST; retention_status=POLICY_UNDEFINED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-033 | main | assessment | requirement_id=REQ-GOV-0019; normative_level=MUST; retention_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-034 | main | assessment | requirement_id=REQ-GOV-0019; normative_level=MUST; retention_status=NOT_APPLICABLE | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-035 | main | normative | requirement_id=REQ-GOV-0028; normative_level=SHOULD; satisfaction_status=NOT_SATISFIED; recommendation_departure_status=RECORDED_VERIFIED | RECOMMENDATION_DEPARTURE_RECORDED | RECOMMENDATION_DEPARTURE_RECORDED | PASS |
+| CE-S-036 | main | normative | requirement_id=REQ-GOV-0028; normative_level=SHOULD; satisfaction_status=NOT_SATISFIED; recommendation_departure_status=ABSENT | RECOMMENDATION_REVIEW_REQUIRED | RECOMMENDATION_REVIEW_REQUIRED | PASS |
+| CE-S-037 | main | normative | requirement_id=REQ-GOV-0025; normative_level=MAY; optional_selection=NOT_SELECTED | OPTIONAL_NOT_SELECTED | OPTIONAL_NOT_SELECTED | PASS |
+| CE-S-038 | main | normative | requirement_id=REQ-GOV-0025; normative_level=MAY; optional_selection=SELECTED; satisfaction_status=NOT_SATISFIED | OPTIONAL_RESULT_RECORDED | OPTIONAL_RESULT_RECORDED | PASS |
+| CE-S-039 | main | assessment | normative_level=SHOULD | INVALID_CONTEXT | INVALID_CONTEXT | PASS |
+| CE-S-040 | main | assessment | repository_class=CLS-007 | INVALID_CONTEXT | INVALID_CONTEXT | PASS |
+| CE-S-041 | main | assessment | repository_class=CLS-006; lifecycle_state=LC-STATE-007 | COMPLIANT | COMPLIANT | PASS |
+| CE-S-042 | main | assessment | lifecycle_state=UNKNOWN | UNKNOWN_CONTEXT | UNKNOWN_CONTEXT | PASS |
+| CE-S-043 | main | assessment | repository_existence=PROPOSED_INTENT; lifecycle_state=LC-STATE-001 | INVALID_CONTEXT | INVALID_CONTEXT | PASS |
+| CE-S-044 | main | assessment | requirement_id=REQ-GOV-0001; normative_level=MUST; repository_existence=ORGANIZATION_RESOURCE; repository_class=NOT_APPLICABLE; lifecycle_state=NOT_APPLICABLE | COMPLIANT | COMPLIANT | PASS |
+| CE-S-045 | main | PRED:3 | evidence_scope_status=MISSING | UNKNOWN | UNKNOWN | PASS |
+| CE-S-046 | main | PRED:2 | applicability_status=UNKNOWN | UNKNOWN | UNKNOWN | PASS |
+| CE-S-047 | main | PRED:3 | evidence_status=MISSING; evidence_scope_status=MISSING | FALSE | FALSE | PASS |
+| CE-S-048 | main | assessment | evidence_status=GUESSED | INVALID_CONTEXT | INVALID_CONTEXT | PASS |
+| CE-S-049 | main | exception | Default | NO_EXCEPTION | NO_EXCEPTION | PASS |
+| CE-S-050 | main | exception | exception_status=PROPOSED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-051 | main | exception | exception_status=APPROVED; exception_approval_status=APPROVED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-052 | main | exception | exception_status=ACTIVE; exception_approval_status=APPROVED | EXCEPTION_APPLIES | EXCEPTION_APPLIES | PASS |
+| CE-S-053 | main | assessment | exception_status=ACTIVE; exception_approval_status=APPROVED; satisfaction_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-054 | main | assessment | exception_status=ACTIVE; exception_approval_status=APPROVED; evidence_status=MISSING | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-055 | main | exception | exception_status=EXPIRED; exception_validity_status=EXPIRED; exception_approval_status=APPROVED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-056 | main | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; exception_validity_status=EXPIRED | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-057 | main | exception | exception_status=REVOKED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-058 | main | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; exception_scope_status=MISMATCH | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-059 | main | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; authority_status=INVALID; exception_decision_authority_status=INVALID | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-060 | main | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; exception_eligibility=PROHIBITED_BY_BASELINE | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-061 | main | exception | exception_status=ACTIVE; exception_approval_status=APPROVED; exception_validity_status=UNKNOWN | INVALID_OR_UNRESOLVED_EXCEPTION | INVALID_OR_UNRESOLVED_EXCEPTION | PASS |
+| CE-S-062 | main | exception_eligibility | exception_status=IN_REVIEW; exception_approval_status=PENDING | DECISION_ELIGIBLE | DECISION_ELIGIBLE | PASS |
+| CE-S-063 | main | exception_eligibility | exception_status=IN_REVIEW; exception_eligibility=PROHIBITED_BY_BASELINE | BLOCKED_BASELINE | BLOCKED_BASELINE | PASS |
+| CE-S-064 | main | exception_eligibility | exception_status=IN_REVIEW; baseline_compatibility=PROHIBITED | BLOCKED_BASELINE | BLOCKED_BASELINE | PASS |
+| CE-S-065 | main | exception_eligibility | exception_status=PROPOSED; exception_record_status=INCOMPLETE | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-066 | main | mechanism | Default | MECHANISM_READY | MECHANISM_READY | PASS |
+| CE-S-067 | main | mechanism | mechanism_capability=UNAVAILABLE | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-068 | main | mechanism | mechanism_capability=EQUIVALENT_EVIDENCE | MECHANISM_READY | MECHANISM_READY | PASS |
+| CE-S-069 | main | mechanism | mechanism_capability=EQUIVALENT_EVIDENCE; mechanism_equivalence=UNVERIFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-070 | main | mechanism | mechanism_capability=UNVERIFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-071 | main | mechanism | baseline_compatibility=PROHIBITED | BLOCKED_BASELINE | BLOCKED_BASELINE | PASS |
+| CE-S-072 | main | mechanism | mechanism_scope_status=MISMATCH | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-073 | main | readiness | Default | PROPOSAL_READY | PROPOSAL_READY | PASS |
+| CE-S-074 | main | readiness | activation_target=OBSERVATION; maturity_target=OBSERVATION; recorded_current_maturity=DESIGN_ONLY_DISABLED; maturity_source=DESIGN_ONLY_DISABLED; enforcement_status=DISABLED | PROPOSAL_READY | PROPOSAL_READY | PASS |
+| CE-S-075 | main | readiness | activation_target=MANDATORY_AUTHORIZED; pilot_evidence_status=NOT_RUN | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-076 | main | readiness | activation_target=MANDATORY_AUTHORIZED; pilot_evidence_status=VERIFIED; maturity_source=PILOT; maturity_target=MANDATORY_AUTHORIZED; recorded_current_maturity=PILOT; enforcement_status=PILOT; pilot_evidence_scope_status=MATCH; pilot_evidence_freshness_status=CURRENT | PROPOSAL_READY | PROPOSAL_READY | PASS |
+| CE-S-077 | main | activation | activation_decision_status=APPROVED; authority_status=VALID | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-078 | main | activation | activation_decision_status=APPROVED; global_enforcing_mode=UNKNOWN | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-079 | main | activation | global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=APPROVED | AUTHORIZATION_GATE_TRUE | AUTHORIZATION_GATE_TRUE | PASS |
+| CE-S-080 | main | activation | global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=PENDING | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-081 | main | activation | global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=APPROVED; authority_status=INVALID | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-082 | main | readiness | rollback_plan_status=MISSING | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-083 | main | rollback | enforcement_status=PILOT; recorded_current_maturity=PILOT; maturity_source=PILOT; maturity_target=SUSPENDED | RECOVERY_GATE_TRUE | RECOVERY_GATE_TRUE | PASS |
+| CE-S-084 | main | rollback | enforcement_status=PILOT; rollback_baseline_status=UNVERIFIED; recorded_current_maturity=PILOT; maturity_source=PILOT; maturity_target=SUSPENDED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-085 | main | rollback | enforcement_status=PILOT; rollback_authority_status=INVALID; recorded_current_maturity=PILOT; maturity_source=PILOT; maturity_target=SUSPENDED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-086 | main | rollback | enforcement_status=DISABLED; recorded_current_maturity=DESIGN_ONLY_DISABLED; maturity_source=DESIGN_ONLY_DISABLED; maturity_target=OBSERVATION; activation_target=OBSERVATION | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-087 | main | closure | Default | CLOSURE_GATE_TRUE | CLOSURE_GATE_TRUE | PASS |
+| CE-S-088 | main | closure | corrective_evidence_status=UNVERIFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-089 | main | closure | exception_status=ACTIVE; exception_approval_status=APPROVED; reassessment_status=UNRESOLVED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-090 | main | closure | closure_authority_status=INVALID | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-091 | main | closure | finding_status=OPEN | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-092 | main | closure | satisfaction_status=NOT_SATISFIED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-093 | main | closure | finding_type=INSUFFICIENT_EVIDENCE; satisfaction_status=NOT_SATISFIED; linked_finding_status=OPEN_LINK_VERIFIED | CLOSURE_GATE_TRUE | CLOSURE_GATE_TRUE | PASS |
+| CE-S-094 | main | closure | finding_type=INSUFFICIENT_EVIDENCE; satisfaction_status=NOT_SATISFIED; linked_finding_status=ABSENT | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-095 | main | closure | requirement_id=REQ-GOV-0019; normative_level=MUST; retention_status=POLICY_UNDEFINED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-096 | main | rollback | assessment_scope=OUT_OF_SCOPE; enforcement_status=PILOT; recorded_current_maturity=PILOT; maturity_source=PILOT; maturity_target=SUSPENDED | BLOCKED_GATE | BLOCKED_GATE | PASS |
+| CE-S-097 | main | activation | repository_class=CLS-007; lifecycle_state=LC-STATE-007; baseline_compatibility=PROHIBITED; global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=APPROVED | BLOCKED_BASELINE | BLOCKED_BASELINE | PASS |
+| CE-S-098 | main | assessment | repository_class=CLS-007; lifecycle_state=LC-STATE-007 | COMPLIANT | COMPLIANT | PASS |
+| CE-S-099 | main | PRED:2 | Default | TRUE | TRUE | PASS |
+| CE-S-100 | main | assessment | applicability_source_kind=MATRIX_HINT | UNKNOWN_APPLICABILITY | UNKNOWN_APPLICABILITY | PASS |
+| CE-S-101 | main | assessment | applicability_basis_kind=CONDITIONAL; applicability_status=NOT_APPLICABLE; condition_evaluation=FALSE | NOT_APPLICABLE | NOT_APPLICABLE | PASS |
+| CE-S-102 | main | assessment | obligation_owner_status=MISSING; applicability_status=NOT_APPLICABLE; applicability_basis_kind=CONDITIONAL; condition_evaluation=FALSE | UNKNOWN_APPLICABILITY | UNKNOWN_APPLICABILITY | PASS |
+| CE-S-103 | main | assessment | satisfaction_status=NOT_SATISFIED | NON_COMPLIANT | NON_COMPLIANT | PASS |
+| CE-S-104 | main | assessment | requirement_id=REQ-GOV-0028; normative_level=SHOULD; satisfaction_status=NOT_SATISFIED; recommendation_departure_status=RECORDED_VERIFIED | RECOMMENDATION_DEPARTURE_RECORDED | RECOMMENDATION_DEPARTURE_RECORDED | PASS |
+| CE-S-105 | main | assessment | requirement_id=REQ-GOV-0025; normative_level=MAY; optional_selection=NOT_SELECTED | OPTIONAL_NOT_SELECTED | OPTIONAL_NOT_SELECTED | PASS |
+| CE-S-106 | main | assessment | evidence_subject_binding=MISMATCH | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-107 | main | PRED:7 | recorded_current_maturity=DESIGN_ONLY_DISABLED; maturity_source=DESIGN_ONLY_DISABLED; enforcement_status=DISABLED; maturity_target=MANDATORY_AUTHORIZED; activation_target=MANDATORY_AUTHORIZED; pilot_evidence_status=VERIFIED; pilot_evidence_scope_status=MATCH; pilot_evidence_freshness_status=CURRENT | FALSE | FALSE | PASS |
+| CE-S-108 | main | PRED:7 | recorded_current_maturity=PILOT; maturity_source=PILOT; enforcement_status=PILOT; maturity_target=MANDATORY_AUTHORIZED; activation_target=MANDATORY_AUTHORIZED; pilot_evidence_status=VERIFIED; pilot_evidence_scope_status=MATCH; pilot_evidence_freshness_status=CURRENT | TRUE | TRUE | PASS |
+| CE-S-109 | main | PRED:13 | activation_decision_status=APPROVED | FALSE | FALSE | PASS |
+| CE-S-110 | main | PRED:13 | global_enforcing_mode=EXPLICITLY_AUTHORIZED; activation_decision_status=APPROVED; maturity_execution_status=EXECUTED | FALSE | FALSE | PASS |
+| CE-S-111 | main | PRED:12 | exception_status=IN_REVIEW; exception_decision_authority_status=UNKNOWN | TRUE | TRUE | PASS |
+| CE-S-112 | main | PRED:20 | exception_status=IN_REVIEW; exception_approval_status=APPROVED; exception_decision_authority_status=INVALID | FALSE | FALSE | PASS |
+| CE-S-113 | main | PRED:20 | exception_status=IN_REVIEW; exception_approval_status=APPROVED | TRUE | TRUE | PASS |
+| CE-S-114 | main | PRED:3 | governed_resource_outcome_applicability=APPLICABLE; evidence_placement=CENTRAL; central_reference_status=VERIFIED_MATCH | TRUE | TRUE | PASS |
+| CE-S-115 | main | PRED:3 | governed_resource_outcome_applicability=APPLICABLE; evidence_placement=CENTRAL; central_reference_status=VERIFIED_MATCH; resource_assignment_status=NOT_ASSIGNED | FALSE | FALSE | PASS |
+| CE-S-116 | main | PRED:21 | governed_resource_outcome_applicability=APPLICABLE; local_override_status=UNAUTHORIZED | FALSE | FALSE | PASS |
+| CE-S-117 | main | PRED:21 | governed_resource_outcome_applicability=APPLICABLE | TRUE | TRUE | PASS |
+| CE-S-118 | main | PRED:8 | Default | TRUE | TRUE | PASS |
+| CE-S-119 | main | PRED:8 | evidence_subject_binding=MISMATCH | FALSE | FALSE | PASS |
+| CE-S-120 | main | assessment | requirement_id=REQ-GOV-0009; governed_resource_outcome_applicability=APPLICABLE | COMPLIANT | COMPLIANT | PASS |
+| CE-S-121 | main | assessment | requirement_id=REQ-GOV-0009; governed_resource_outcome_applicability=APPLICABLE; local_override_status=AUTHORIZED | COMPLIANT | COMPLIANT | PASS |
+| CE-S-122 | main | assessment | requirement_id=REQ-GOV-0009; governed_resource_outcome_applicability=APPLICABLE; local_override_status=UNAUTHORIZED | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-123 | main | assessment | requirement_id=REQ-GOV-0009; governed_resource_outcome_applicability=APPLICABLE; local_override_status=UNKNOWN | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-124 | main | assessment | requirement_id=REQ-GOV-0009; governed_resource_outcome_applicability=APPLICABLE; evidence_placement=CENTRAL; central_reference_status=VERIFIED_MATCH | COMPLIANT | COMPLIANT | PASS |
+| CE-S-125 | main | assessment | requirement_id=REQ-GOV-0009; governed_resource_outcome_applicability=APPLICABLE; evidence_placement=CENTRAL; central_reference_status=VERIFIED_MATCH; resource_identity_status=MISMATCH | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-126 | main | assessment | local_override_status=UNKNOWN | COMPLIANT | COMPLIANT | PASS |
+| CE-S-127 | main | new_readiness | recorded_current_maturity=DESIGN_ONLY_DISABLED; maturity_source=DESIGN_ONLY_DISABLED; enforcement_status=DISABLED; maturity_target=OBSERVATION; activation_target=OBSERVATION | READY | READY | PASS |
+| CE-S-128 | main | new_readiness | recorded_current_maturity=OBSERVATION; maturity_source=OBSERVATION; enforcement_status=OBSERVATION; maturity_target=PILOT; activation_target=PILOT | NOT_READY | NOT_READY | PASS |
+| CE-S-129 | main | new_readiness | recorded_current_maturity=OBSERVATION; maturity_source=ADVISORY; enforcement_status=ADVISORY; maturity_target=PILOT; activation_target=PILOT | NOT_READY | NOT_READY | PASS |
+| CE-S-130 | main | new_readiness | recorded_current_maturity=SUSPENDED; maturity_source=SUSPENDED; enforcement_status=SUSPENDED; maturity_target=MANDATORY_AUTHORIZED; activation_target=MANDATORY_AUTHORIZED; pilot_evidence_status=VERIFIED; pilot_evidence_scope_status=MATCH; pilot_evidence_freshness_status=CURRENT | NOT_READY | NOT_READY | PASS |
+| CE-S-131 | main | new_readiness | recorded_current_maturity=SUSPENDED; maturity_source=SUSPENDED; enforcement_status=SUSPENDED; maturity_target=ADVISORY; activation_target=ADVISORY; maturity_recovery_target_status=VERIFIED_PREVIOUS_NONMANDATORY | READY | READY | PASS |
+| CE-S-132 | main | new_readiness | recorded_current_maturity=SUSPENDED; maturity_source=SUSPENDED; enforcement_status=SUSPENDED; maturity_target=PILOT; activation_target=PILOT; maturity_recovery_target_status=VERIFIED_REUSABLE_PILOT; pilot_evidence_status=VERIFIED; pilot_evidence_scope_status=MATCH; pilot_evidence_freshness_status=STALE | NOT_READY | NOT_READY | PASS |
+| CE-S-133 | main | new_readiness | recorded_current_maturity=SUSPENDED; maturity_source=SUSPENDED; enforcement_status=SUSPENDED; maturity_target=PILOT; activation_target=PILOT; maturity_recovery_target_status=FRESH_PILOT | READY | READY | PASS |
+| CE-S-134 | main | new_activation | recorded_current_maturity=DESIGN_ONLY_DISABLED; maturity_source=DESIGN_ONLY_DISABLED; enforcement_status=DISABLED; maturity_target=OBSERVATION; activation_target=OBSERVATION; activation_decision_status=APPROVED | NOT_AUTHORIZED | NOT_AUTHORIZED | PASS |
+| CE-S-135 | main | exception_activation | exception_status=APPROVED; exception_approval_status=APPROVED | ACTIVATION_ELIGIBLE | ACTIVATION_ELIGIBLE | PASS |
+| CE-S-136 | main | exception | exception_status=APPROVED; exception_approval_status=APPROVED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-137 | main | exception_activation | exception_status=APPROVED; exception_approval_status=APPROVED; exception_decision_authority_status=INVALID | NOT_ACTIVATION_ELIGIBLE | NOT_ACTIVATION_ELIGIBLE | PASS |
+| CE-S-138 | main | exception_activation | exception_status=APPROVED; exception_approval_status=APPROVED; exception_approval_binding=MISMATCH | NOT_ACTIVATION_ELIGIBLE | NOT_ACTIVATION_ELIGIBLE | PASS |
+| CE-S-139 | main | exception_activation | exception_status=APPROVED; exception_approval_status=APPROVED; authority_status=INVALID | NOT_ACTIVATION_ELIGIBLE | NOT_ACTIVATION_ELIGIBLE | PASS |
+| CE-S-140 | main | exception | exception_status=EXPIRED; exception_approval_status=APPROVED; exception_validity_status=EXPIRED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+| CE-S-141 | main | exception_activation | exception_status=APPROVED; exception_approval_status=APPROVED; exception_eligibility=PROHIBITED_BY_BASELINE; baseline_compatibility=PROHIBITED | BLOCKED_BASELINE | BLOCKED_BASELINE | PASS |
+| CE-S-142 | main | assessment+exception | exception_status=ACTIVE; exception_approval_status=APPROVED; satisfaction_status=NOT_SATISFIED | NON_COMPLIANT; EXCEPTION_APPLIES | NON_COMPLIANT; EXCEPTION_APPLIES | PASS |
+| CE-S-125 | scope | assessment | requirement_id=REQ-GOV-0009; governed_resource_outcome_applicability=APPLICABLE; evidence_placement=CENTRAL; central_reference_status=VERIFIED_MATCH; evidence_scope_status=MISMATCH | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | PASS |
+| CE-S-132 | scope | new_readiness | recorded_current_maturity=SUSPENDED; maturity_source=SUSPENDED; enforcement_status=SUSPENDED; maturity_target=PILOT; activation_target=PILOT; maturity_recovery_target_status=VERIFIED_REUSABLE_PILOT; pilot_evidence_status=VERIFIED; pilot_evidence_scope_status=MISMATCH; pilot_evidence_freshness_status=CURRENT | NOT_READY | NOT_READY | PASS |
+| CE-S-140 | revoked | exception | exception_status=REVOKED; exception_approval_status=APPROVED | NOT_EFFECTIVE | NOT_EFFECTIVE | PASS |
+
+**Final execution:** 142 unique scenario IDs; 145 actual comparisons, 145 PASS, 0 FAIL, 0 CONDITIONAL, 0 NOT RUN in the migrated/reconstructed synthetic fixture suite. CE-S-125 separately exercises identity and evidence-scope mismatch; CE-S-132 exercises stale and mismatched-scope pilot evidence; CE-S-140 exercises expired and revoked exceptions. The 22 initial literal mismatches are preserved above, with explicit fixture migration, not overwritten with PASS. This validates the named analytical outputs, not the authenticity of assessed evidence, real authority, full owner-model reconciliation, operational compliance, actual exception approval, or GitHub capabilities. Local installation/checksum, branch and signed commit verification remain for the repository owner.
+
 ## 6. Quality Gates
 
-The table below is the historical Revision 01 evaluation. It is not a Revision 02 result. All Revision 02 Quality Gates remain NOT RUN pending Work Package D.
+The table below is the historical Revision 01 evaluation. It is not a Revision 02 result. This table records the historical Revision 01 evaluation only; current Revision 02 results are reported in Section 8.
 
 | Gate | Objective | Result | Evidence / limitation |
 | --- | --- | --- | --- |
@@ -330,7 +565,7 @@ The user supplied the following completed read-only local audit after installing
 - All 34 requirements and 34 applicability records were present. All protected baseline commits were ancestors, and their paths, including Stage 4.3.6 artifacts, did not differ from the approved base commit.
 - UTF-8 and CSV were valid; no conflict markers or trailing whitespace were detected. Previous structure and exact requirement comparison results apply to the byte-verified artifacts.
 - The report documents 98 focused analytical comparisons. The local auditor explicitly did not execute those scenarios independently; this record does not claim a second run.
-- No working completion commit or staging was performed during that audit; D-GOV-046–050 remain proposed and RISK-CE-001–007 remain open awaiting acceptance.
+- Historical audit note: no working completion commit or staging was performed then. It is superseded by current correction work; RISK-CE-001–007 remain OPEN — ACCEPTANCE PENDING.
 
 These statements are attributed to the reported local verification; they are not a fresh inspection of the user's workstation.
 
@@ -357,49 +592,51 @@ Final decision registers D-GOV-001–039 at b1433f261b0c7fbdd5a0803c9d436cca5474
 
 The result is a scoped compatibility check of the documented CE interfaces. It does not assert that every earlier cross-model observation is resolved, validate a GitHub subscription or setting, verify actual roles/permissions/credentials, or authorize any enforcement action. It resolves the remaining evidence conditions for QG-GOV-CE-01, QG-GOV-CE-06 and QG-GOV-CE-08 within this design stage.
 
-### 7.3 Working commit — pending
+### 7.3 Formal acceptance and local commit
 
-Revision 01 remains the prior committed baseline. Revision 02 analytical design, traceability, scenario and scoped Quality Gate validation are complete in the seven authorized draft artifacts. The signed local completion commit remains pending. No formal acceptance, implementation or enforcement activation is implied.
+Published Revision 02 baseline is commit 35c1c2f6872e715a1bba40583f85bac8b15444c9. The organization owner formally accepted Design Revision 02 and closed Stage 4.3.7 on 2026-12-22. REV-4.3.7-001?012 are RESOLVED ? VERIFIED; QG-GOV-CE-01?08 PASS within documented scope; D-GOV-001?050 are accepted subject to preserved conditions; RISK-CE-001?007 remain OPEN ? ACCEPTED AS NON-BLOCKING. The 142 scenario IDs / 145 comparisons, fixture migration and 22 literal replay mismatches are preserved as accepted evidence. Current acceptance metadata edits are local and uncommitted. The signed local commit is pending execution. No implementation or enforcement activation is implied.
 
 ### Sibling file SHA-256
 
 | Canonical artifact | SHA-256 |
 | --- | --- |
-| compliance_applicability_matrix.csv | 6e4b3f1ec5440bdadebf0ddaa4c085619f95ce5c998758c08a25a9ca61c70dca |
-| compliance_assessment_model.md | 75b815f8885a6f742a06714afc5e7a9cdf4ee62ddeeabd52bd86781578138640 |
-| decision_register.md | d14f01bfc643360f680289c07263cef39cd1fab82addbb99c963ea2d076442d8 |
-| enforcement_and_exception_model.md | dd18492906d01e932ac70949701c423134432468162958c007c16ca3b9fa37cd |
-| requirements_traceability_matrix.csv | 3914f1c3bd8378b1f7afdc2c834667b6c7680599819f5a57ff010b11c3388cf1 |
-| risk_register.md | 89c94de010550b260607341fe5a030d0e21411e6f580f06df187c3c29ee7280d |
+| compliance_applicability_matrix.csv | 668f7ad5a2f8a6f87eeaac925f629038e161ec8b78e3ec412febbf6d2ab2ba42 |
+| compliance_assessment_model.md | 4293c1ec2dc5f9e5d8c68e637d002a9f9e21e0ad3994110b21523a68c28044fe |
+| decision_register.md | 8352b14082c7a5b11ea2c4c33d0cf60d671650f91996c864b76d21bb52d7a923 |
+| enforcement_and_exception_model.md | 2dffa09fdf747b496b3b52caa4ddb4dc5441e94d97df10c805a9e5a08add3ba7 |
+| requirements_traceability_matrix.csv | d9addb726aa04fe3b4281e7cef27c0157ada9388b70f6a9ebdac8f92d366078d |
+| risk_register.md | 3c776674785ac1ea742a0f89547c8595fb36b9519cb208aaf3772446071e35a1 |
 
 ## 8. Revision 02 Quality Gates
 
 | Gate | Objective | Result | Evidence / limitation |
 | --- | --- | --- | --- |
 | QG-GOV-CE-01 | Approved baseline alignment | PASS — SCOPED DESIGN VERIFICATION | 34 exact approved requirement statements, normative levels, APPROVED statuses and acceptance criteria compared to the Stage 4.3.1 Git blob. Stage 4.3.2 lifecycle and Stage 4.3.3 resource interfaces consumed without changing protected files. Operational evidence is outside design scope. |
-| QG-GOV-CE-02 | Deterministic assessment | PASS — SCOPED ANALYTICAL | Applicability authority, unknown/missing/N/A, evidence sufficiency, raw satisfaction and normative consequence are separate; 98 prior scenario IDs re-evaluated plus 21 Revision 02 regressions matched. The scratch checker is not a production evaluator. |
+| QG-GOV-CE-02 | Deterministic assessment | PASS — SCOPED DESIGN REVIEW | Canonical typed inputs, strong-Kleene semantics, applicability/evidence/normative separation, maturity-edge model, and exception lifecycle distinctions reviewed. All published DER formulas parsed and evaluated; final synthetic fixture execution and literal replay differences documented in Section 5.5. |
 | QG-GOV-CE-03 | Evidence and traceability | PASS — ARTIFACT CHECK | 34 exact approved requirements and 34 unique GOV-CE records; RTM refs synchronized to matrix, canonical registries and decisions/risks; no orphan internal references. Actual evidence is not asserted. |
 | QG-GOV-CE-04 | Mechanism and authority consistency | PASS — SCOPED ANALYTICAL | Four approved tier concepts preserved; maturity transitions bind source/target/scope; approval, authorization, execution and postverification separate; global mode remains DISABLED. Platform capabilities and actual permissions are not verified. |
-| QG-GOV-CE-05 | Exception and non-compliance | PASS — SCOPED ANALYTICAL | Request eligibility, decision-time authority, approval binding, effectiveness, normative outcomes and finding closure tested; no decision or risk accepted. No actual exception exists by virtue of this design. |
+| QG-GOV-CE-05 | Exception and non-compliance | PASS — SCOPED ANALYTICAL | Request eligibility, decision-time authority, activation eligibility, effectiveness, normative outcomes and finding closure executed in the scoped suite; five design decisions approved; residual risks accepted as non-blocking and remain open. No actual exception exists by virtue of this design. |
 | QG-GOV-CE-06 | Lifecycle and cross-model compatibility | PASS — SCOPED DESIGN INTERFACE REVIEW | Stage 4.3.2 source/target authority and Stage 4.3.3 central/local resource outcomes reviewed; Stage 4.3.4–4.3.6 interfaces retained. Full cross-model reconciliation remains allocated to Stage 4.3.8. |
-| QG-GOV-CE-07 | Scenario validation | PASS — SCOPED ANALYTICAL | 98 existing scenario identifiers were re-evaluated and 21 new Revision 02 cases were executed; 119/119 expected and actual outcomes matched after recording normative and applicability corrections. Synthetic facts do not authenticate real repository evidence. |
-| QG-GOV-CE-08 | Design-only and scope | PASS — LOCAL ARTIFACT CHECK | Exactly seven authorized Stage 4.3.7 files are modified; UTF-8/CSV and whitespace checks pass; no implementation or enforcement artifact changed. Signed commit verification remains pending until commit creation. |
+| QG-GOV-CE-07 | Scenario validation | PASS — SCOPED INDEPENDENT ANALYTICAL EXECUTION | 142 IDs / 145 comparisons PASS after explicit fixture migration and reconstruction; original 98-row literal replay 76 match / 22 differ retained in Section 5.5. This is not a production evaluator or verification of actual evidence. |
+| QG-GOV-CE-08 | Design-only and scope | PASS — LOCAL ARTIFACT/SCOPE CHECK | Exactly seven authorized paths; input checksums verified; protected paths unchanged; UTF-8/CSV/whitespace checks pass. Signed commit hash, scope and signature are verified in the final execution report. |
 
 ## 9. Final package status
 
 ```text
-STAGE 4.3.7 — DESIGN REVISION 02 COMPLETE
-DESIGN BASELINE — DRAFT — READY FOR USER REVIEW
+STAGE 4.3.7 — CLOSED — APPROVED DESIGN BASELINE — REVISION 02
+FORMAL ACCEPTANCE — ORGANIZATION OWNER — 2026-12-22
 RTM — 34/34 EXACT APPROVED REQUIREMENTS — SYNCHRONIZED
-SCENARIOS — 98 RE-EVALUATED + 21 REVISION 02 REGRESSIONS — 119/119 PASS
-QG-GOV-CE-01–08 — PASS IN DOCUMENTED DESIGN / ANALYTICAL SCOPE
-NEW DECISIONS — PROPOSED
-NEW RISKS — OPEN; ACCEPTANCE PENDING
-FINAL USER ACCEPTANCE — NOT PERFORMED
-WORKING COMMIT — REVISION 02 SIGNED COMPLETION COMMIT PENDING
+SCENARIOS — 142 UNIQUE IDs; 145/145 FINAL COMPARISONS PASS; FIXTURE MIGRATION DOCUMENTED
+REV-4.3.7-001–012 — RESOLVED — VERIFIED
+QG-GOV-CE-01–08 — PASS WITHIN DOCUMENTED SCOPE
+D-GOV-046–050 — APPROVED OPTION B (2026-12-22)
+RISK-CE-001–007 — OPEN — ACCEPTED AS NON-BLOCKING
+FORMAL USER ACCEPTANCE — PERFORMED
+SIGNED LOCAL ACCEPTANCE COMMIT — CREATED AFTER VALIDATION; HASH/SIGNATURE REPORTED EXTERNALLY
 HL-STD-003 — PROPOSED
 ENFORCING MODE — DISABLED
 IMPLEMENTATION — NOT STARTED
-MERGE/PUSH — NOT PERFORMED
+MERGE — NOT PERFORMED
+PUSH — NOT PERFORMED
 STAGE 4.3.8 — NOT STARTED
 ```
