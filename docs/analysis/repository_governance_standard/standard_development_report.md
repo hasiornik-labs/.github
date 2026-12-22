@@ -5,10 +5,10 @@
 | Field | Current record |
 |---|---|
 | Stage | 4.3.9 — Repository Governance Standard Development |
-| Status | STANDARD DRAFT REVISION 02 COMPLETE |
+| Stage status | CLOSED — APPROVED STANDARD DRAFT BASELINE — REVISION 02 |
 | Standard | HL-STD-003, *Repository Governance Standard*, target version 1.0.0, draft revision 02 |
-| Draft status | DRAFT — READY FOR USER REVIEW |
-| Approval / effectiveness | NOT APPROVED; NOT EFFECTIVE — PENDING APPROVAL |
+| Accepted draft baseline | HL-STD-003, target 1.0.0, Draft Revision 02 |
+| Standard status | DRAFT — NOT APPROVED — NOT EFFECTIVE |
 | Preparation date | 2026-12-22 |
 | Enforcement | DISABLED |
 | Stage 4.3.10 | NOT STARTED |
@@ -159,8 +159,36 @@ These gates validate the draft package and do not replace the Stage 4.3.10 forma
 | QG-GOV-STD-08 — Document and Reference Integrity | UTF-8, Markdown headings/tables/links, CSV parse/dimensions, IDs, 34 exact rows, 50 decision rows, clause/source references, whitespace and conflict markers. | All three artifacts structurally valid; source and clause references resolve; no orphan references or malformed rows. | PASS | Structural and focused semantic checks are not an operational audit. |
 | QG-GOV-STD-09 — Scope and Baseline Protection | Compared modified paths with three-file allowlist and protected Git blobs; checked implementation/configuration paths. | Exactly three authorized artifacts changed; approved Stage 4.3.0–4.3.8 baselines, HL-STD-004 and operational configuration unchanged. | PASS | Local clone evidence only; no GitHub settings or production state was inspected/changed. |
 
-## 8. Draft review matters and handoff
+## 8. Formal acceptance and closure record
 
-Draft Revision 02 is ready for user review, not formal standard acceptance. Review should focus on whether the Organization Owner considers the clauses sufficiently clear for future adoption, whether the clause structure and terminology are suitable, and whether any source owner identifies a fidelity issue. Any requested policy change that conflicts with an approved requirement, decision, or model must be resolved by its owner rather than silently introduced as editorial wording.
+| Acceptance field | Accepted record |
+|---|---|
+| Stage | Stage 4.3.9 — Repository Governance Standard Development |
+| Final stage status | CLOSED — APPROVED STANDARD DRAFT BASELINE — REVISION 02 |
+| Acceptance authority | HASIORNIK LABS Organization Owner |
+| Acceptance date | 2026-12-22 (Europe/Warsaw) |
+| Accepted baseline | HL-STD-003, *Repository Governance Standard*, target version 1.0.0, Draft Revision 02 |
+| Accepted Revision 02 working commit | `ebd3d041266098a65939e1d3b49a45fdfcbd16e3` |
+| Accepted scope | Draft content; requirement coverage/fidelity; preservation of 50 decisions and conditions; approved model integration; REV-4.3.9-001–006; RTM; draft validation; existing evidence limitations and inherited risks. |
 
-Stage 4.3.10 remains the reserved formal acceptance audit and publication decision. The standards index is intentionally unchanged. HL-STD-003 remains NOT APPROVED and NOT EFFECTIVE; enforcement remains DISABLED. No implementation or Stage 4.3.10 work has started.
+The Organization Owner accepts Draft Revision 02, its reported validation results, all 34 preserved approved requirements, all 50 preserved approved decisions and conditions, the six verified review corrections, and the inherited risk/evidence limitations as non-blocking for Stage 4.3.9 closure. QG-GOV-STD-01 remains CONDITIONAL — ACCEPTED LIMITATION solely because local D-ORG-006 evidence is unavailable; it is not changed to PASS. The accepted Stage 4.2 declaration remains CLOSED — APPROVED, with local evidence PARTIALLY VERIFIED.
+
+The accepted limitations remain: D-ORG-006 local evidence is unavailable; inherited risks retain their authoritative source statuses; operational repository compliance is not verified; platform configuration was not inspected or implemented; enforcement remains disabled; and planned Stage 4.5–4.8 obligations are not effective.
+
+This acceptance closes the standard-development stage and approves its draft baseline only. It is not formal approval or effective publication of HL-STD-003, an actual repository compliance acceptance, an operational exception approval, implementation authorization, enforcement activation, or authorization to begin Stage 4.3.10. Formal standard approval, effective publication, and standards-index registration remain outside this stage.
+
+## 9. Final stage state and handoff
+
+**STAGE 4.3.9 — CLOSED**
+
+**APPROVED STANDARD DRAFT BASELINE — REVISION 02**
+
+**HL-STD-003 — TARGET VERSION 1.0.0**
+
+**STANDARD STATUS — DRAFT / NOT APPROVED / NOT EFFECTIVE**
+
+**STAGE 4.3.10 — NOT STARTED**
+
+**ENFORCING MODE — DISABLED**
+
+The standards index remains unchanged. No implementation, operational compliance acceptance, exception activation, or enforcement change has occurred. Acceptance of this draft baseline does not authorize Stage 4.3.10.
