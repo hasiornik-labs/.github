@@ -1,13 +1,13 @@
 # Stage 4.3.9 — Repository Governance Standard Development
 
-## Draft Revision 01 — Development and Validation Report
+## Draft Revision 02 — Development and Validation Report
 
 | Field | Current record |
 |---|---|
 | Stage | 4.3.9 — Repository Governance Standard Development |
-| Status | STANDARD DRAFT REVISION 01 COMPLETE |
-| Standard | HL-STD-003, *Repository Governance Standard*, target version 1.0.0, draft revision 01 |
-| Draft status | DRAFT — READY FOR USER REVIEW AND FORMAL ACCEPTANCE PROCESS |
+| Status | STANDARD DRAFT REVISION 02 COMPLETE |
+| Standard | HL-STD-003, *Repository Governance Standard*, target version 1.0.0, draft revision 02 |
+| Draft status | DRAFT — READY FOR USER REVIEW |
 | Approval / effectiveness | NOT APPROVED; NOT EFFECTIVE — PENDING APPROVAL |
 | Preparation date | 2026-12-22 |
 | Enforcement | DISABLED |
@@ -15,7 +15,7 @@
 
 ## 1. Source provenance and entry baseline
 
-The working branch started at signed merge `07c06c626b9f861eb57f4deb66f8f0d4c96c1f2c`, parented by `c86ef950b8e71ded912a4fcb2c81ffef139d4f48` and `a0c64977723bae2dd14ef07bb8ef2930aaac7657`. The merge title is `Merge repository governance integration into devel`. `git verify-commit` reported a valid signature with fingerprint `EB3D0CB04AA540A09449D3A84F09EEA0236EDE36`. The approved Stage 4.3.8 acceptance commit is an ancestor. The entry working tree and index were clean; the local tracking relation was ahead 0 / behind 0. No fetch or synchronization was performed.
+The working branch started at signed merge `07c06c626b9f861eb57f4deb66f8f0d4c96c1f2c`, parented by `c86ef950b8e71ded912a4fcb2c81ffef139d4f48` and `a0c64977723bae2dd14ef07bb8ef2930aaac7657`. The merge title is `Merge repository governance integration into devel`. `git verify-commit` reported a valid signature with fingerprint `EB3D0CB04AA540A09449D3A84F09EEA0236EDE36`. The approved Stage 4.3.8 acceptance commit is an ancestor. Revision 02 entry was HEAD `a0ed1767d50afca4800363f07d52e40c7e04eb4b`, parent `07c06c626b9f861eb57f4deb66f8f0d4c96c1f2c`, with clean working tree and index. Local `origin/feature/repository-governance-standard` was one commit behind at preflight; no fetch or synchronization was performed, so no current server state is asserted.
 
 The approved Stage 4.3.8 package is the integration synthesis. Its integration report pins 59 local source blobs at `c86ef950b8e71ded912a4fcb2c81ffef139d4f48`; all 59 object IDs were rechecked against Git. Original owners remain authoritative: Stage 4.3.1 requirement wording/levels/criteria; Stage 4.3.2 lifecycle/class coordination; Stage 4.3.3 resources; Stage 4.3.4 change/release; Stage 4.3.5 ownership/access/security; Stage 4.3.6 maintenance/retirement; Stage 4.3.7 compliance/enforcement; Stage 4.3.8 integrated boundaries. HL-STD-004 v1.0.0 is the authority for names, identifiers, Topics, and classes.
 
@@ -29,34 +29,43 @@ The draft is written for organizational owners, repository owners and maintainer
 
 ## 3. Requirement baseline and coverage
 
-The Stage 4.3.1 register contains 34 unique APPROVED requirements. Exact comparison confirms every ID, title, statement, normative level, status, acceptance criterion, and allocated_stage value is preserved in `standard_traceability_matrix.csv`.
+Revision 01 established the source baseline and trace format. Revision 02 rechecked the Stage 4.3.1 register and preserves all 34 unique APPROVED records and each protected field (ID, title, statement, normative level, status, acceptance criterion, allocated stage) exactly in `standard_traceability_matrix.csv`.
 
-The source normative distribution was computed from the 34 approved records: **MUST 24; MUST NOT 3; SHOULD 6; MAY 1**. The trace matrix contains exactly one row per requirement. Every row points to an existing substantive clause and records its decision, source-model, source-document, and interface references, verification method, and draft-only limitation. Review of each approved acceptance criterion against its mapped clause found 34/34 represented, zero unexplained gaps, and zero requirements mapped only to a generic heading. Operational compliance remains deferred.
+The source normative distribution remains **MUST 24; MUST NOT 3; SHOULD 6; MAY 1**. Each of 34 RTM rows was reviewed against the substantive clause and owning-model contribution, rather than counted as covered from a locator alone. Draft representation, analytical verification and operational verification are reported separately. Operational compliance remains deferred.
 
 ## 4. Normative consistency and model integration
 
 The draft consumes the seven HL-STD-004 classes and seven lifecycle states without creating another taxonomy. It lists all 22 LC-TRANS records with source/target, disposition, authority boundary, condition, and evidence. LC-TRANS-015 coordinates archive with CLS-006; LC-TRANS-017 permits only the conditional archived-original path; LC-TRANS-018 and RULE-CLS-005 prohibit in-place reactivation of CLS-007. Direct initialization of archived originals/copies has no transition ID.
 
-The six RES core outcomes are stated as outcomes, not six mandatory identical local files. Conditional applicability, central references, provenance, scope, and evidence satisfaction remain distinct. BCR review, approval, verification, integration authorization, selected-boundary signatures, release activity, urgent change, and rollback retain their approved conditions. SAO accountability is distinct from permission and technical capability. MAR limited maintenance, dependency handling, suspension, retirement, archive, and reactivation preserve their separate authorities and operation phases. CE applicability, UNKNOWN/missing/N/A/failure semantics, evidence sufficiency, exception effectiveness, findings, reassessment, and maturity gates are represented without activating controls.
+The six RES core outcomes are stated as outcomes, not six mandatory identical local files. Eight conditional outcomes now identify their exact catalog level and APPL-RES/DER-RES basis. Conditional applicability, central references, provenance, scope, and evidence satisfaction remain distinct. BCR review, approval, verification, integration authorization, selected-boundary signatures, release activity, urgent change, and rollback retain their approved conditions. SAO accountability is distinct from permission and technical capability. MAR limited maintenance, dependency handling, suspension, retirement, archive, and reactivation preserve their separate authorities and operation phases. CE applicability, UNKNOWN/missing/N/A/failure semantics, evidence sufficiency, exception effectiveness, findings, reassessment, and maturity gates are represented without activating controls.
 
-### Focused prohibited-path checks
+The reverse audit of revised normative clauses against their owning source records found no orphan obligation or unsupported clause. The requirement-to-clause audit uses the exact acceptance criterion and applicable owner-model contribution; an RTM locator alone is not counted as proof.
 
-| Check | Draft evidence | Result |
+### Focused normative consistency checks
+
+These are targeted document/model consistency checks, not production tests. For each row the expected behavior was derived from the approved source contract first; the actual text was then inspected independently and compared.
+
+| Check | Expected source behavior | Actual observed draft outcome | Result |
 |---|---|---|
-| Unauthorized visibility/ownership change | §3.2, 5.1–5.3 require owner, scope, authority, and evidence. | Preserved / denied absent authority |
-| Competing classification or naming | §2.4, 4.2; HL-STD-004 remains owner. | Prohibited |
-| Identical local resources or implicit central inheritance | §7.1–7.3 require outcomes and verified source/scope/provenance. | Not imposed / implicit inheritance insufficient |
-| Integration from technical permission alone | §3.3, 8.2–8.3 separate approval and authorization. | Prohibited |
-| Omitted review/approval or universal signature requirement | §8.2–8.3 preserve review and selected signature conditions. | Required path retained / blanket signature rejected |
-| Feature work under limited-maintenance scope | §11.1 bounds delegated activity. | Prohibited outside scope |
-| Unlisted lifecycle transition | §6.2 recognizes only LC-TRANS-001–022. | Not permitted |
-| Archived-copy reactivation in place | §12.4; LC-TRANS-018; RULE-CLS-005. | Prohibited |
-| Missing owner treated as N/A | §3.2, 13.1. | Prohibited |
-| Approved but inactive exception treated as effective | §14.3. | Prohibited |
-| Direct maturity jump to mandatory | §14.2 requires canonical edge and approved prerequisites. | Prohibited |
-| Planned standards treated as effective | §2.3, 15. | Prohibited |
+| Default `main`/`devel` repository | Default model applies unless documented authorized exception; class/lifecycle and category conditions remain. | §8.1 states mandatory default, conditional reviewed path, permitted cases, and archived-repository exclusion. | PASS — preserved |
+| Authorized alternative branch model | Exception is scoped, reasoned, approved and evidenced. | §8.1 retains authorization/documentation; no new branching strategy. | PASS — preserved |
+| Proposed repository intent | Intent is not an existing repository and does not inherit onboarding duties. | §§1.2, 4.1, 4.3 distinguish intent and existing repository. | PASS — preserved |
+| Archived repository and branches | No retroactive branch creation; archived state stays bounded. | §8.1 explicitly excludes retroactive branch creation; §6.1 restrictions preserved. | PASS — preserved |
+| Conditional resource TRUE/FALSE/UNKNOWN | Owner predicates decide; FALSE may yield N/A; UNKNOWN/missing/conflict do not. | §§1.3, 7.2 retain separate outcomes and owner references. | PASS — preserved |
+| Historical release evidence | Preserve past evidence without granting new publication permission. | RES-GOV-0010 row and §9.1–9.3 separate historical evidence and actual release activity. | PASS — preserved |
+| Central resource provenance | Verified provenance can satisfy allowed reference; unverified provenance cannot. | RES-GOV-0014 row requires identity/version/provenance/owner/scope/discoverability; no implicit inheritance. | PASS — preserved |
+| Limited maintenance | Work stays within recorded scope; expansion returns to change path. | §11.1 expressly prohibits feature expansion under limited scope. | PASS — preserved |
+| Retirement cancellation | Before archive only; prior-state OR current-target evidence, not both. | §6.2 rows 016, 020–022 state each approved alternative explicitly. | PASS — preserved |
+| Exceptional archived-original reactivation | CLS-006 only, LC-TRANS-017, approved exception and explicit target. | §§6.2, 12.4 retain target/class/provenance and separate eligibility/authorization/execution. | PASS — preserved |
+| Archived-copy reactivation | CLS-007 / LC-TRANS-018 is prohibited in place. | §§4.2, 6.2, 12.4 preserve prohibition and no waiver. | PASS — preserved |
+| Missing owner | Applicable ownership obligation remains; unresolved owner blocks material decision. | §§3.2, 13.1 preserve obligation and unresolved result. | PASS — preserved |
+| MAY non-selection | Record OPTIONAL_NOT_SELECTED; not mandatory non-compliance or N/A for a MUST. | §13.3 records distinct selected, adverse and non-selected outcomes. | PASS — preserved |
+| Evidence-gap closure reveals failure | Close resolved evidence gap only while linked confirmed failure remains open. | §13.4 states linked-finding condition and explicitly denies compliance inference. | PASS — preserved |
+| Inactive approved exception | Approval alone is not activation/effectiveness and does not close finding. | §§14.3–14.4 keep eligibility, authorization, activation, validity and closure distinct. | PASS — preserved |
+| Invalid maturity shortcut | No skipped edge or SUSPENDED → MANDATORY_AUTHORIZED transition. | §14.2 names states, edge, same-scope current pilot conditions and prohibition. | PASS — preserved |
+| Valid same-scope pilot prerequisites | Fresh explicit approval/authorization only after current verified pilot, matching scope/control set, resolved failure disposition, readiness and baseline. | §14.2 includes every prerequisite in the approved PILOT → MANDATORY_AUTHORIZED edge. | PASS — preserved |
 
-No unsupported normative obligation was found in the focused check. No operation, evidence, approval, exception, mechanism, or platform setting is represented as implemented.
+No unsupported normative obligation was found in these focused checks. No operation, evidence, approval, exception, mechanism, or platform setting is represented as implemented. These are document-level analytical comparisons, not evidence of production behavior.
 
 ## 5. Decision coverage ledger
 
@@ -75,7 +84,7 @@ All 50 canonical decisions are present once in the ledger below. Their source ow
 | D-GOV-009 | `docs/analysis/repository_governance_inventory/decision_register.md` | APPROVED — OPTION A; Every repository has defined ownership; technical reviewers/CODEOWNERS used where justified | §3.2;§5 | Directly represented; CODEOWNERS not universal | ID: D-GOV-009; Status: APPROVED — OPTION A; Accepted variant: Every repository has defined ownership; technical reviewers/CODEOWNERS used where justified; Acceptance date: NOT STATED; Acceptance source: User-confirmed review acceptance; SRC-GOV-001; Conditions / consequence: Mechanism is not mandatory everywhere; Related findings: REV-4.3.0-005; GAP-GOV-005 |
 | D-GOV-010 | `docs/analysis/repository_governance_inventory/decision_register.md` | APPROVED — OPTION A; Mandatory core and conditional resources by class and technology | §7.1;§7.2;§7.3 | Directly represented; mandatory core distinct from conditional resources | ID: D-GOV-010; Status: APPROVED — OPTION A; Accepted variant: Mandatory core and conditional resources by class and technology; Acceptance date: NOT STATED; Acceptance source: User-confirmed review acceptance; SRC-GOV-001; Conditions / consequence: Detailed matrix is future work, not created here; Related findings: REV-4.3.0-002; GAP-GOV-006 |
 | D-GOV-011 | `docs/analysis/repository_governance_inventory/decision_register.md` | APPROVED — OPTION A; Multi-level compliance: manual, checklist, automated PR verification, technical enforcement | §8;§14 | Directly represented; tiers distinct and enforcement disabled | ID: D-GOV-011; Status: APPROVED — OPTION A; Accepted variant: Multi-level compliance: manual, checklist, automated PR verification, technical enforcement; Acceptance date: NOT STATED; Acceptance source: User-confirmed review acceptance; SRC-GOV-001; Conditions / consequence: Design occurs later; enforcement remains DISABLED; Related findings: REV-4.3.0-004, 008; GAP-GOV-017 |
-| D-GOV-012 | `docs/analysis/repository_governance_inventory/decision_register.md` | APPROVED — OPTION A WITH AMENDMENT; Stage 4.2 declared CLOSED — APPROVED; local evidence PARTIALLY VERIFIED | §15.2 | Boundary preserved; Stage 4.2 is not reopened | ID: D-GOV-012; Status: APPROVED — OPTION A WITH AMENDMENT; Accepted variant: Stage 4.2 declared CLOSED — APPROVED; local evidence PARTIALLY VERIFIED; Acceptance date: NOT STATED; Acceptance source: User-confirmed review acceptance; SRC-GOV-001, SRC-GOV-012; Conditions / consequence: Do not reopen Stage 4.2; preserve evidence limitation; Related findings: REV-4.3.0-003; GAP-GOV-020 |
+| D-GOV-012 | `docs/analysis/repository_governance_inventory/decision_register.md` | APPROVED — OPTION A WITH AMENDMENT; Stage 4.2 declared CLOSED — APPROVED; local evidence PARTIALLY VERIFIED | §15 | Boundary preserved; Stage 4.2 is not reopened | ID: D-GOV-012; Status: APPROVED — OPTION A WITH AMENDMENT; Accepted variant: Stage 4.2 declared CLOSED — APPROVED; local evidence PARTIALLY VERIFIED; Acceptance date: NOT STATED; Acceptance source: User-confirmed review acceptance; SRC-GOV-001, SRC-GOV-012; Conditions / consequence: Do not reopen Stage 4.2; preserve evidence limitation; Related findings: REV-4.3.0-003; GAP-GOV-020 |
 | D-GOV-013 | `docs/analysis/repository_governance_inventory/decision_register.md` | APPROVED — OPTION A WITH CONDITION; Keep six fixed Stage 4.3.0 artifact names as a stage-specific schema | §2.4;§16.2 | Historical stage-specific constraint; HL-STD-004 is unchanged | ID: D-GOV-013; Status: APPROVED — OPTION A WITH CONDITION; Accepted variant: Keep six fixed Stage 4.3.0 artifact names as a stage-specific schema; Acceptance date: NOT STATED; Acceptance source: User-confirmed review acceptance; SRC-GOV-001; HL-STD-004 §10; Conditions / consequence: Condition verified: timestamped report names are SHOULD, not MUST; do not modify HL-STD-004; Related findings: REV-4.3.0-006, 008; GAP-GOV-022 |
 | D-GOV-014 | `docs/analysis/repository_governance_inventory/decision_register.md` | APPROVED — CONDITION VERIFIED; Semantic directory naming for Stage 4.3.0 analytical artifacts | §2.4;§16.2 | Historical scope condition; not generalized into an organization-wide naming rule | ID: D-GOV-014; Status: APPROVED — CONDITION VERIFIED; Accepted variant: Semantic directory naming for Stage 4.3.0 analytical artifacts; Acceptance date: NOT STATED; Acceptance source: User-approved directory-adjustment instruction; SRC-GOV-001; Conditions / consequence: Scope limited to Stage 4.3.0 artifacts; target uses `snake_case`; consider principle in Stage 4.5, without making it organization-wide; Related findings: REV-4.3.0-008 |
 | D-GOV-015 | `docs/analysis/repository_governance_requirements/decision_register.md` | APPROVED - OPTION A; Use meanings available in HL-STD-004 as the drafting convention: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY | §2.1 | Normative vocabulary consumed from HL-STD-004 | ID: D-GOV-015; Status: APPROVED - OPTION A; Title: Normative vocabulary for HL-STD-003; Approved option / proposal: Use meanings available in HL-STD-004 as the drafting convention: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY; Acceptance source: User review instruction, Revision 02; Conditions and consequences: Undefined meanings remain a limitation; acceptance does not approve requirements |
@@ -121,24 +130,37 @@ The complete **73/73** source-qualified inherited risk records remain discoverab
 
 Material limitations carried into the draft are: D-ORG-006 acceptance evidence is unavailable locally; platform settings and permissions are not verified; actual repository owner/access/route assignments are not evidenced; no operational control or enforcement implementation is verified; planned Stage 4.5–4.8 details are unavailable and remain non-normative. No missing evidence is manufactured and no mitigation effectiveness is claimed.
 
+## 6.1 Revision history and review correction register
+
+Revision 01 established the initial draft, 34-row RTM, 50-decision ledger, 73 inherited risk references, and baseline evidence. Revision 02 refines normative fidelity and source traceability without changing approved requirements, decisions, models, or risk dispositions.
+
+| Correction | Resolution | Verification evidence | Status |
+|---|---|---|---|
+| REV-4.3.9-001 — Normative precision | Branch default, secret-handling responsibility and dual evidence/retention duties stated; normative vocabulary reconciled and SHOULD NOT expressly left undefined. | REQ-GOV-0012/0016/0019 exact rows and §§2.1, 8.1, 10.2, 13.2/13.5; source levels 24/3/6/1. | RESOLVED — VERIFIED |
+| REV-4.3.9-002 — Classification/lifecycle fidelity | Class consequences and allowed class/state pairs clarified; 22 transitions compared; LC-TRANS-016 and 020–022 alternatives preserved as OR conditions. | HL-STD-004, lifecycle model/matrix; §§4.2–4.4, 6.1–6.4 and 12; targeted source comparison. | RESOLVED — VERIFIED |
+| REV-4.3.9-003 — Conditional resource completeness | Eight catalog outcomes added with source level, applicability/APPL-RES and DER-RES references, ownership, evidence and verification. | RES-GOV-0007–0014 and APPL-RES-003–016 checked against catalog and matrix. | RESOLVED — VERIFIED |
+| REV-4.3.9-004 — Branch clarity | `main`, `devel`, temporary paths, reviewed path, permitted exceptions, direct/reduced models, category-sensitive conditions and archival exclusion clarified. | Stage 4.3.4 branch and change/release models; D-GOV-019 and D-GOV-028–034 ledger preserved. | RESOLVED — VERIFIED |
+| REV-4.3.9-005 — Compliance/enforcement semantics | Normative result distinctions, evidence-gap closure contract, maturity edge prerequisites and exception activation lifecycle stated. | Stage 4.3.7 DER-CE-008, maturity transition table, exception contract; 17 targeted consistency checks. | RESOLVED — VERIFIED |
+| REV-4.3.9-006 — RTM/references/report | D-GOV-012 locator corrected to §15; source links and RTM clause coverage audited; report updated while preserving Revision 01 history. | 34 exact source rows, 50 decisions, valid locators/references, gates and limitations reconciled. | RESOLVED — VERIFIED |
+
 ## 7. Standard development Quality Gates
 
 These gates validate the draft package and do not replace the Stage 4.3.10 formal acceptance audit.
 
 | Gate | Verification method and evidence | Actual result | Status | Limitation |
 |---|---|---|---|---|
-| QG-GOV-STD-01 — Approved Source Baseline | Verified branch/HEAD ancestry and starting merge signature; rechecked 59/59 pinned Git blobs; read approved owner sources. | Required sources available and traceable; accepted Stage 4.2 limitation recorded. | CONDITIONAL | D-ORG-006 acceptance artifact unavailable locally; limitation accepted as non-blocking at Stage 4.3.8. |
-| QG-GOV-STD-02 — Requirement Coverage | Parsed 34-row source register and trace CSV; compared seven protected fields exactly; checked each clause locator and criterion. | 34/34 substantively represented; zero unexplained gaps. | PASS | Draft representation does not prove operational compliance. |
-| QG-GOV-STD-03 — Normative Fidelity | Counted source normative levels; reviewed MUST/MUST NOT/SHOULD/MAY strength, conditionality, and focused prohibited-path checks. | Source distribution 24/3/6/1 preserved; no unsupported normative addition identified. | PASS | Owner review may identify wording refinements before acceptance. |
-| QG-GOV-STD-04 — Decision Preservation | Compared ledger to 50 integrated source rows, including status, option, owner, source conditions, and clause mapping. | 50/50 reconciled; specified conditional and option decisions preserved. | PASS | Decision authority remains with the owning approved records. |
-| QG-GOV-STD-05 — Model Integration | Compared lifecycle transition table and cross-model boundaries with LC, RES, BCR, SAO, MAR, CE sources. | Seven states, 22 transitions, six core outcomes, and model authority boundaries represented. | PASS | Detailed execution remains governed by owner models. |
-| QG-GOV-STD-06 — Standards Responsibility | Checked HL-STD-004 link and class/naming boundary, Stage 4.1/4.2 disposition, and planned index status. | No competing taxonomy or premature Stage 4.5–4.8 obligation found. | PASS | HL-STD-004 remains unchanged; future detailed texts remain unavailable. |
-| QG-GOV-STD-07 — Operational Usability | Reviewed clause locators, responsibility/evidence tables, lifecycle table, resource outcomes, and exception sequence for actionable subject/authority/condition. | Draft gives direct governance outcomes and owner references without requiring analytical history to discover core duties. | PASS | This is local analytical review, not user acceptance or field usability evidence. |
-| QG-GOV-STD-08 — Document and Reference Integrity | UTF-8 decode; Markdown heading/table/link checks; CSV parser, dimensions, identifier and clause-reference checks; whitespace/conflict scan. | All three artifacts structurally valid; references resolve. | PASS | Syntax validation is not semantic proof beyond the recorded checks. |
-| QG-GOV-STD-09 — Scope and Baseline Protection | Compared working-tree paths to the three-file allowlist; checked protected files and operational paths. | Only three authorized new artifacts; no protected modification or implementation. | PASS | Commit identity/signature are external evidence reported after commit creation. |
+| QG-GOV-STD-01 — Approved Source Baseline | Verified branch/HEAD/parent and entry signature; rechecked every one of 59 pinned source Git blobs; read primary owner models. | Sources and pins verified; Stage 4.2 disposition and limitation preserved. | CONDITIONAL — ACCEPTED LIMITATION | D-ORG-006 acceptance artifact unavailable locally; Stage 4.2 remains declared CLOSED — APPROVED and locally PARTIALLY VERIFIED. |
+| QG-GOV-STD-02 — Requirement Coverage | Parsed source and RTM; exact-compared seven protected fields; substantively reviewed acceptance criteria against clause and owner-model contribution; checked clause targets. | 34/34 exact approved records; 34/34 criteria represented with draft/model/analytical/operational evidence distinguished; no orphan locator. | PASS | Draft coverage does not establish operational compliance. |
+| QG-GOV-STD-03 — Normative Fidelity | Counted approved source levels; checked required clause mappings, conditionality, SHOULD reason handling, MUST NOT interpretation and 17 focused source-derived cases. | MUST 24, MUST NOT 3, SHOULD 6, MAY 1; normative meaning retained; SHOULD NOT not defined by HL-STD-004 and not independently defined here. | PASS | Draft wording still awaits owner review; no operational behavior asserted. |
+| QG-GOV-STD-04 — Decision Preservation | Compared all ledger rows with approved decision sources, variants, conditions, owners and locators. | 50/50 preserved; D-GOV-004 condition, D-GOV-012 evidence boundary, D-GOV-019/028–034 variants and D-GOV-035–050 options retained. | PASS | Decision authority remains with approved source records. |
+| QG-GOV-STD-05 — Model Integration | Compared seven classes/states, 22 transitions, resource catalog/applicability predicates and BCR/SAO/MAR/CE contracts. | Class/state boundaries and alternatives, eight conditional resources, branch conditions, assessment/finding/maturity/exception semantics reconcile. | PASS | Detailed operating semantics remain owned by source models. |
+| QG-GOV-STD-06 — Standards Responsibility | Checked exact HL-STD-004 taxonomy/vocabulary, linked source models, Stage 4.1/4.2 disposition and planned-standard boundaries. | No competing taxonomy, undefined SHOULD NOT claim, or premature Stage 4.5–4.8 obligation. | PASS | HL-STD-004 unchanged; planned detailed texts remain unavailable. |
+| QG-GOV-STD-07 — Operational Usability | Reviewed branch roles/path, resource condition/evidence table, responsibility, state restrictions and exception/finding sequence. | Policy-level outcomes and accountable/evidence interfaces are findable and actionable without replacing owner models. | PASS | Analytical document review only; no field usability or operational evidence. |
+| QG-GOV-STD-08 — Document and Reference Integrity | UTF-8, Markdown headings/tables/links, CSV parse/dimensions, IDs, 34 exact rows, 50 decision rows, clause/source references, whitespace and conflict markers. | All three artifacts structurally valid; source and clause references resolve; no orphan references or malformed rows. | PASS | Structural and focused semantic checks are not an operational audit. |
+| QG-GOV-STD-09 — Scope and Baseline Protection | Compared modified paths with three-file allowlist and protected Git blobs; checked implementation/configuration paths. | Exactly three authorized artifacts changed; approved Stage 4.3.0–4.3.8 baselines, HL-STD-004 and operational configuration unchanged. | PASS | Local clone evidence only; no GitHub settings or production state was inspected/changed. |
 
 ## 8. Draft review matters and handoff
 
-The draft is ready for user review, not formal standard acceptance. Review should focus on whether the Organization Owner considers the clauses sufficiently clear for future adoption, whether the clause structure and terminology are suitable, and whether any source owner identifies a fidelity issue. Any requested policy change that conflicts with an approved requirement, decision, or model must be resolved by its owner rather than silently introduced as editorial wording.
+Draft Revision 02 is ready for user review, not formal standard acceptance. Review should focus on whether the Organization Owner considers the clauses sufficiently clear for future adoption, whether the clause structure and terminology are suitable, and whether any source owner identifies a fidelity issue. Any requested policy change that conflicts with an approved requirement, decision, or model must be resolved by its owner rather than silently introduced as editorial wording.
 
 Stage 4.3.10 remains the reserved formal acceptance audit and publication decision. The standards index is intentionally unchanged. HL-STD-003 remains NOT APPROVED and NOT EFFECTIVE; enforcement remains DISABLED. No implementation or Stage 4.3.10 work has started.

@@ -6,7 +6,7 @@
 |---|---|
 | Document ID | HL-STD-003 |
 | Target version | 1.0.0 |
-| Draft revision | 01 |
+| Draft revision | 02 |
 | Document status | DRAFT — AWAITING REVIEW AND FORMAL ACCEPTANCE |
 | Owner / governing authority | HASIORNIK LABS Organization Owner |
 | Prepared | 2026-12-22 |
@@ -41,7 +41,7 @@ This standard does not assign actual platform permissions, configure repositorie
 
 ### 2.1 Normative terms
 
-The meanings of **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY** are those established by HL-STD-004. In this draft, MUST and MUST NOT express mandatory outcomes and prohibitions; SHOULD expresses a recommendation that may be departed from with a documented reason where the approved criterion calls for one; MAY identifies an optional choice. This draft does not define a separate meaning for SHOULD NOT and does not use it to create a requirement.
+HL-STD-004 defines **MUST**, **MUST NOT**, **SHOULD**, and **MAY**. **SHOULD NOT remains undefined in HL-STD-004**; this standard does not claim otherwise, define it independently, or use it to create a requirement. MUST and MUST NOT express mandatory outcomes and prohibitions. SHOULD expresses a recommendation; departure is handled with the documented reason required by the applicable approved criterion. MAY identifies an optional choice.
 
 Normative strength is taken from the approved requirement and owning model. The same condition does not become mandatory merely because it appears in an example, a verification note, or an analytical model. Conditional requirements remain conditional, and MAY selection is not an obligation.
 
@@ -61,7 +61,18 @@ Normative strength is taken from the approved requirement and owning model. The 
 
 ### 2.3 Authoritative references
 
-HL-STD-004 v1.0.0 is the authority for repository naming, identifiers, Topics, and existing class taxonomy. The approved Stage 4.3.2 lifecycle model owns lifecycle states, transitions, and class/state coordination. Stage 4.3.3 owns resource outcomes and applicability; Stage 4.3.4 owns branch, change, review, integration, and release governance; Stage 4.3.5 owns access, ownership, and security responsibility; Stage 4.3.6 owns maintenance, dependency, retirement, and archive operations; Stage 4.3.7 owns compliance assessment, evidence, exceptions, and enforcement design. Stage 4.3.8 defines their integration boundaries.
+HL-STD-004 v1.0.0 is the authority for names, identifiers, Topics, and existing class taxonomy. The approved models below remain authoritative for their domains; this standard states the organizational interface and does not replace them.
+
+| Authority | Primary approved source |
+|---|---|
+| Requirements | [Stage 4.3.1 requirements register](../analysis/repository_governance_requirements/requirements_register.csv) |
+| Classification and lifecycle | [Stage 4.3.2 lifecycle model](../analysis/repository_classification_and_lifecycle/lifecycle_model.md); [transition matrix](../analysis/repository_classification_and_lifecycle/lifecycle_transition_matrix.csv) |
+| Resources | [Stage 4.3.3 resource catalog](../analysis/repository_resource_requirements/resource_catalog.csv); [applicability matrix](../analysis/repository_resource_requirements/resource_applicability_matrix.csv); [policy model](../analysis/repository_resource_requirements/resource_policy_model.md) |
+| Branch, change and release | [Stage 4.3.4 branch model](../analysis/branch_change_and_release_governance/branch_governance_model.md); [change/release model](../analysis/branch_change_and_release_governance/change_review_and_release_model.md) |
+| Ownership, access and security | [Stage 4.3.5 ownership model](../analysis/security_access_and_ownership_governance/ownership_and_access_model.md); [security model](../analysis/security_access_and_ownership_governance/security_governance_model.md) |
+| Maintenance, dependency and archive | [Stage 4.3.6 maintenance model](../analysis/maintenance_archiving_and_retirement_governance/maintenance_and_dependency_governance_model.md); [retirement/archive model](../analysis/maintenance_archiving_and_retirement_governance/retirement_and_archiving_model.md) |
+| Compliance, evidence and enforcement | [Stage 4.3.7 assessment model](../analysis/repository_compliance_and_enforcement/compliance_assessment_model.md); [enforcement/exception model](../analysis/repository_compliance_and_enforcement/enforcement_and_exception_model.md) |
+| Integration boundaries | [Stage 4.3.8 integration report](../analysis/repository_governance_integration/integration_report.md) |
 
 The detailed provisions of Stages 4.5–4.8 remain planned. This standard identifies their interfaces but does not make their future detailed provisions effective.
 
@@ -109,15 +120,15 @@ The organization MUST maintain one inventory record for each repository within g
 
 Each existing in-scope repository MUST map to one existing HL-STD-004 class. A class change requires an explicit, documented, authorized, and HL-STD-004-compatible classification decision with the previous class and decision history retained. Ordinary lifecycle transitions preserve class unless the approved transition expressly coordinates a class change.
 
-| Existing class ID | Class identity consumed by this standard |
-|---|---|
-| CLS-001 | Production or normal product |
-| CLS-002 | Dedicated experiment |
-| CLS-003 | Proof of concept |
-| CLS-004 | Template |
-| CLS-005 | Library |
-| CLS-006 | Archived original |
-| CLS-007 | Separate archival copy |
+| Existing class ID | Class identity consumed from HL-STD-004 | Approved governance consequence |
+|---|---|---|
+| CLS-001 | Production or normal product | Normal maintenance responsibility, reviewed change and applicable release ownership/evidence. |
+| CLS-002 | Dedicated experiment | Record experiment objective, accountable owner, review point, and promotion or retirement disposition. |
+| CLS-003 | Proof of concept | Record validation purpose and continuation, promotion, or retirement disposition; release eligibility is assessed from actual activity, not excluded by class alone. |
+| CLS-004 | Template | Preserve template ownership and applicable consumer-impact and compatibility evidence. |
+| CLS-005 | Library | Preserve applicable consumer compatibility, maintenance and release evidence. |
+| CLS-006 | Archived original | Preserve the original repository and its historical evidence; exceptional reactivation only under LC-TRANS-017. |
+| CLS-007 | Separate archival copy | Preserve source identity, provenance and integrity; in-place reactivation is prohibited. |
 
 These labels identify the existing HL-STD-004 classes and their approved Stage 4.3.2 lifecycle use; HL-STD-004 remains the taxonomy owner.
 
@@ -127,7 +138,7 @@ Repository intent records proposed purpose, owner candidate, and target class. T
 
 ### 4.4 Identity and lifecycle are separate
 
-Repository class and lifecycle state are separate attributes. A platform archive flag alone is not an organizational lifecycle transition. The class/state pair and any transition must be valid under the Stage 4.3.2 model before class-dependent governance is assessed.
+Repository class and lifecycle state are separate attributes. The approved combinations are CLS-001–CLS-005 with PROPOSED, DEVELOPMENT, ACTIVE, LIMITED-MAINTENANCE, SUSPENDED or RETIRING only as permitted by the lifecycle model; CLS-006 and CLS-007 apply only with ARCHIVED. PROPOSED is intent, not an existing repository, and ordinary existing-repository obligations do not attach before creation/onboarding. Direct initial assignment uses available evidence; missing legacy evidence is recorded as a limitation and cannot bypass classification or an applicable obligation. A platform archive flag alone is not an organizational lifecycle transition. The class/state pair and any transition must be valid under the Stage 4.3.2 model before class-dependent governance is assessed.
 
 ## 5. Visibility and access governance
 
@@ -163,6 +174,8 @@ The approved lifecycle model contains seven states. The terms below summarize th
 | LC-STATE-006 | RETIRING | Approved pre-archive disposition stage; final archive has not occurred. |
 | LC-STATE-007 | ARCHIVED | Inactive retained repository or evidence-preserving archival copy. |
 
+DEVELOPMENT, ACTIVE, LIMITED-MAINTENANCE, SUSPENDED and RETIRING apply only to primary classes CLS-001–CLS-005; ARCHIVED applies to CLS-006 original or CLS-007 separate copy. PROPOSED is repository intent and may target only CLS-001–CLS-005; it is not an existing repository. LIMITED-MAINTENANCE forbids unreviewed scope expansion, SUSPENDED forbids release, destructive cleanup and unreviewed change, RETIRING stops feature expansion and tracks obligations, and ARCHIVED permits no ordinary change. The exception for archived-original reactivation is only LC-TRANS-017.
+
 ### 6.2 Canonical transitions
 
 Only the following Stage 4.3.2 transitions are recognized. An unlisted transition is not permitted. “Conditional” means the stated owner criteria, authority, and evidence must be met; it does not mean automatic permission.
@@ -184,13 +197,13 @@ Only the following Stage 4.3.2 transitions are recognized. An unlisted transitio
 | LC-TRANS-013 | LIMITED-MAINTENANCE → RETIRING | Conditional; governance authority approves rationale, obligations, disposition, and evidence; limited-maintenance evidence is not retirement evidence. | Owner decision, approval, boundary review, successor/disposition, and retained evidence. |
 | LC-TRANS-014 | SUSPENDED → RETIRING | Conditional; governance authority records why resumption is not selected and approves disposition. | Owner decision, suspension review, approval, successor/disposition, and retained evidence. |
 | LC-TRANS-015 | RETIRING → ARCHIVED | Conditional; governance authority approves final disposition and coordinated class change to CLS-006, preserving history, provenance, and integrity. A platform archive flag alone is insufficient. | Retirement approval, disposition, retained history, provenance, and integrity. |
-| LC-TRANS-016 | RETIRING → ACTIVE | Conditional cancellation before archive; authority approves and prior/current ACTIVE criteria, scope, and obligations are evidenced. | Cancellation decision and approval, prior state, scope, and obligation review. |
+| LC-TRANS-016 | RETIRING → ACTIVE | Conditional cancellation before archive; governance authority approval is required. The criterion is satisfied by **either** an evidenced prior ACTIVE state **or** current evidence satisfying ACTIVE target criteria; these are alternatives, not cumulative requirements. | Cancellation decision and approval; evidence for the applicable prior-state **or** current-target alternative; scope and obligation reassessment. |
 | LC-TRANS-017 | ARCHIVED original → DEVELOPMENT | Conditional exceptional reactivation; governance authority approves an exception, active purpose, owner, prior class, provenance, and explicit CLS-001–CLS-005 target. | Exception approval, archive evidence, provenance, and target-class decision. |
 | LC-TRANS-018 | ARCHIVED copy (CLS-007) → DEVELOPMENT | Prohibited; an archival copy cannot be reactivated in place. A separate governed repository is required for development. | Not applicable; ordinary approval cannot override the prohibition. |
 | LC-TRANS-019 | ACTIVE → SUSPENDED | Conditional; owner records rationale, preservation actions, and review point; no release or destructive cleanup follows by implication. | Suspension decision, preservation record, and review point. |
-| LC-TRANS-020 | RETIRING → DEVELOPMENT | Conditional cancellation before archive; authority approves and prior/current DEVELOPMENT intent and obligations are evidenced. | Cancellation decision and approval, prior state, intent, and obligations review. |
-| LC-TRANS-021 | RETIRING → LIMITED-MAINTENANCE | Conditional cancellation before archive; authority approves and prior/current limited scope and obligations are evidenced. | Cancellation decision and approval, prior scope, boundary, and obligations review. |
-| LC-TRANS-022 | RETIRING → SUSPENDED | Conditional cancellation before archive; authority approves and prior/current suspension and preservation evidence are recorded. | Cancellation decision and approval, prior state, preservation, and obligations review. |
+| LC-TRANS-020 | RETIRING → DEVELOPMENT | Conditional cancellation before archive; governance authority approval is required. Either prior DEVELOPMENT intent or current evidence satisfying DEVELOPMENT target criteria is sufficient as the applicable alternative. | Cancellation decision and approval; applicable prior-state **or** current-target evidence; intent and obligation review. |
+| LC-TRANS-021 | RETIRING → LIMITED-MAINTENANCE | Conditional cancellation before archive; governance authority approval is required. Either prior limited-maintenance scope or current evidence satisfying the target scope is sufficient as the applicable alternative. | Cancellation decision and approval; applicable prior-state **or** current-target evidence; boundary and obligation review. |
+| LC-TRANS-022 | RETIRING → SUSPENDED | Conditional cancellation before archive; governance authority approval is required. Either prior SUSPENDED state or current evidence satisfying SUSPENDED target criteria is sufficient as the applicable alternative. | Cancellation decision and approval; applicable prior-state **or** current-target evidence; preservation and obligation review. |
 
 ### 6.3 Transition authority and evidence
 
@@ -217,7 +230,18 @@ Every in-scope existing repository MUST provide these six outcomes. A permitted 
 
 ### 7.2 Conditional resources
 
-Conditional resources MUST have an explicit owner-defined applicability condition based on relevant class, technology, visibility, lifecycle, release activity, dependency use, consumer impact, or other approved criterion. Applicability and resource satisfaction are evaluated separately. For a conditional MUST, a verified false condition can establish NOT APPLICABLE; missing, unknown, or conflicting facts cannot. SHOULD and MAY retain their approved strength.
+Conditional resources MUST have the explicit owner-defined applicability condition below. Applicability, normative level, satisfaction, evidence status, placement/inheritance, and exception status are evaluated separately. A verified false predicate establishes NOT APPLICABLE only where the owning rule says so; UNKNOWN, missing or conflicting facts remain unresolved. Historical evidence preservation does not authorize a new operation.
+
+| Resource ID | Approved outcome and source level | Applicability and authoritative predicate | Accountable interface | Minimum information/evidence and verification basis |
+|---|---|---|---|---|
+| RES-GOV-0007 | Visibility decision record — MUST | Existing repository; APPL-RES-003, DER-RES-001. | Repository owner and governance authority. | Purpose, risk rationale, authority, owner and decision evidence; inspect the recorded visibility decision. |
+| RES-GOV-0008 | Contribution and collaboration interface — MAY | Primary class in operating/limited state and governed contribution model; APPL-RES-006, DER-RES-008. | Repository owner. | If selected: contribution route, review expectations, owner and conduct reference; verify against actual collaboration model. |
+| RES-GOV-0009 | Legal and distribution interface — MAY | Primary class in operating/limited state; distribution/legal context predicate; APPL-RES-005, DER-RES-003. | Repository owner and applicable legal-policy interface. | Authorization source, distribution restriction and notice interface; legal applicability and unresolved questions remain explicit. |
+| RES-GOV-0010 | Release and compatibility evidence — SHOULD | Actual current or maintenance release activity in an operating/limited state: APPL-RES-007, DER-RES-009; verified no-release disposition: APPL-RES-008, DER-RES-010; historical-only evidence in suspended, retiring or archived states: APPL-RES-014, DER-RES-013. | Repository owner and release-owner interface. | Applicable release owner/evidence, release record and compatibility interface or documented departure. Historical evidence is preserved without permission to publish a new release. |
+| RES-GOV-0011 | Maintenance and retirement disposition — MUST | Ordinary maintenance APPL-RES-009/DER-RES-004; archive preservation APPL-RES-012/DER-RES-012; retirement disposition APPL-RES-016/DER-RES-007. | Repository owner and governance authority where approval applies. | State-specific maintenance owner/evidence; retirement rationale, approval, successor or maintenance disposition and retained evidence. Ordinary maintenance evidence is not substituted for retirement evidence. |
+| RES-GOV-0012 | Dependency update ownership — MUST | Existing primary repository; dependency-use applicability APPL-RES-010, DER-RES-011. | Repository owner and maintenance owner. | Observable dependency use/reference, accountable update owner, trigger and verified non-applicability evidence when no dependency use applies. UNKNOWN is unresolved. |
+| RES-GOV-0013 | Technical build and test evidence — MAY | Applicable technology and state scope; APPL-RES-004, DER-RES-002. | Repository owner. | If selected: technology predicate, responsible owner, validation outcome, evidence status and limitation; actual evidence is assessed separately. |
+| RES-GOV-0014 | Central governance resource reference — SHOULD | Existing repository assignment/verified reference: APPL-RES-011 and APPL-RES-015, DER-RES-005 and DER-RES-006; archived reference remains recommended under APPL-RES-013. | Governance authority and repository owner. | Resource identity, version, provenance, owner, scope and discoverability; verify an explicit applicable reference or authorized equivalent local override. Archival preservation remains separate and mandatory where applicable. |
 
 ### 7.3 Resource representation and central references
 
@@ -229,7 +253,7 @@ A central resource satisfies an outcome only when the explicit reference is disc
 
 ### 8.1 Branch model
 
-The default repository branch model is `main`/`devel`. A different model requires an authorized, documented exception naming affected repositories, scope, reason, and approval. Temporary branches use the applicable purpose-based and time/scope controls in HL-STD-004 and the approved Stage 4.3.4 model. Branch naming remains governed by HL-STD-004.
+Unless an authorized and documented exception applies, governed primary repositories MUST use the approved default `main`/`devel` model, subject to the class, lifecycle, and applicability conditions in the Stage 4.3.4 model. `main` is the stable integration baseline and candidate source for an approved release; `devel` is the development and work-integration baseline. The default reviewed path is temporary work branch → `devel` → `main`, where those branches apply and the change category requires that path; it is not universal. Direct work on `devel`, direct change to `main`, and reduced models are permitted only under their approved category, review, authorization, and evidence conditions. Temporary branches are bounded by purpose, scope/time and authorization. Archived repositories incur no retroactive branch-creation obligation. Branch names remain governed by HL-STD-004. Source: [Stage 4.3.4 branch model](../analysis/branch_change_and_release_governance/branch_governance_model.md) and [change/release model](../analysis/branch_change_and_release_governance/change_review_and_release_model.md).
 
 ### 8.2 Change classification and review
 
@@ -269,7 +293,7 @@ Governed repositories MUST identify the responsibility for authentication contro
 
 ### 10.2 Credential and secret responsibility
 
-The applicable access model records the responsible secret-handling role and custody interface. Governance records contain non-secret identifiers and responsibility evidence, never secret values. A credential custodian does not replace the accountable owner, authentication responsibility, or operation-specific approval.
+The repository owner MUST ensure that responsibility for handling and safeguarding secrets appropriate to the repository access model is identified and evidenced. The record identifies the responsible role and custody interface without prescribing a storage product or platform feature. Governance records contain non-secret identifiers and responsibility evidence, never secret values. A credential custodian does not replace the accountable owner, authentication responsibility, or operation-specific approval.
 
 ### 10.3 Vulnerability and incident routing
 
@@ -319,7 +343,7 @@ In-place reactivation of a separate archival copy (CLS-007) is prohibited by LC-
 
 ### 12.5 Evidence and retention
 
-Retirement records MUST identify successor or maintenance disposition and retained evidence references. Evidence owner, type, scope, source, and limitation are recorded as applicable. Retention follows the applicable approved policy period; this standard creates no duration, deletion schedule, or universal storage mechanism.
+For each applicable governance evidence outcome, the record MUST identify an observable evidence type and evidence owner. Evidence MUST be retained for the period defined by applicable approved policy. No universal period is created. An absent or unknown retention basis is not verified retention satisfaction; record it as an evidence limitation and assess the obligation without treating it as NOT APPLICABLE. Retirement records also MUST identify successor or maintenance disposition and retained evidence references.
 
 ## 13. Compliance assessment and evidence
 
@@ -333,13 +357,13 @@ Applicable governance controls MUST identify an observable evidence type and evi
 
 ### 13.3 Assessment outcomes
 
-The assessor preserves raw evidence satisfaction separately from the normative result. Verified satisfaction of an applicable MUST or MUST NOT criterion is compliant when the prohibition is respected. A verified MUST or MUST NOT failure is non-compliant. A SHOULD departure is recorded as a departure or review-required outcome under its criterion. A MAY not selected is optional non-selection, not non-compliance. Insufficient evidence, unknown applicability, invalid context, conflict, and confirmed failure are not interchangeable.
+The assessor preserves applicability, raw criterion satisfaction, evidence quality and normative consequence separately. Outcomes distinguish verified mandatory satisfaction, verified mandatory failure, recommendation departure recorded, recommendation review required, optional outcome selected, optional outcome not selected, insufficient evidence, unresolved applicability, conflicting inputs, and invalid assessment context. A missing owner or owner record does not remove an applicable obligation. For MAY, a selected and satisfied criterion is recorded as selected/satisfied; a selected adverse outcome is recorded without mandatory non-compliance; non-selection is OPTIONAL_NOT_SELECTED. It is not recast as NOT APPLICABLE to a mandatory requirement.
 
 For MUST NOT, satisfaction means the prohibited condition was not present; an evidenced prohibited condition is failure. The assessor does not invert the result a second time. No unresolved result grants permission for an operation.
 
 ### 13.4 Findings and remediation
 
-A finding identifies the criterion, subject, evidence, result, responsible owner, and applicable disposition. Remediation is tied to the exact finding and action. Closure requires sufficient subject-bound evidence, reassessment against the owning criterion, and the applicable closure authority. An exception alone does not establish compliance or close a finding. Previous assessments remain traceable when a later reassessment supersedes their current result.
+A finding distinguishes CONFIRMED_NON_COMPLIANCE, INSUFFICIENT_EVIDENCE, RECOMMENDATION_DEPARTURE, and ASSESSMENT_CONFLICT. Remediation is tied to the exact finding and action. A confirmed mandatory failure closes only after the criterion is verified satisfied, including applicable retention conditions, and closure authority records the disposition. An evidence-gap finding may close after the evidence gap is verified resolved even if the evidence reveals confirmed failure, only when the corresponding linked confirmed finding remains open; this is not compliance. A recommendation finding may be resolved through the approved documented-departure treatment. A conflict requires verified reconciliation. An approved or activated exception alone cannot close a finding. These distinctions implement DER-CE-008 and the related approved closure rules; previous assessments remain traceable.
 
 ### 13.5 Evidence retention
 
@@ -353,19 +377,19 @@ The standard distinguishes manual review, checklist review, automated pull-reque
 
 ### 14.2 Enforcement maturity and activation lock
 
-Compliance enforcement maturity is separate from repository class and lifecycle. Maturity changes follow only the canonical source-to-target edges, readiness and evidence conditions in the approved Stage 4.3.7 model. A skipped edge or direct transition to mandatory enforcement without the approved prerequisites is not allowed. Mandatory enforcement requires explicit authorized decisions, scoped readiness and pilot evidence where specified, and the approved activation process.
+The canonical maturity states are DESIGN_ONLY_DISABLED, OBSERVATION, ADVISORY, PILOT, MANDATORY_AUTHORIZED and SUSPENDED. Forward progression is sequential through approved source-to-target edges; each change has scope-bound readiness assessment, explicit approval and authorization, and separate execution and post-verification. The MANDATORY_AUTHORIZED target is eligible only on the approved PILOT → MANDATORY_AUTHORIZED edge with recorded current maturity PILOT; verified, current pilot evidence matching the exact scope and control set; resolved applicable pilot-failure disposition; verified readiness and compatible baseline; and fresh explicit approval and authorization for that target. Direct SUSPENDED → MANDATORY_AUTHORIZED is prohibited. Recovery follows an allowed, authorized path and is not automatic enforcement activation. See the [approved enforcement model](../analysis/repository_compliance_and_enforcement/enforcement_and_exception_model.md).
 
 **ENFORCING MODE IS DISABLED.** This draft does not authorize a maturity transition, platform setting, workflow, branch rule, required check, or enforcement activation. Formal standard approval alone would not prove implementation or activate enforcement.
 
 ### 14.3 Exception lifecycle
 
-An exception identifies the owner criterion or control, reason, affected repository/resource and scope, accountable owner, evidence, authority, approval, validity or termination condition, and linked finding/remediation where applicable. Request, eligibility assessment, technical review, approval, activation eligibility, authorized activation, effectiveness, reassessment, and termination are distinct states or events under the approved model.
+An exception identifies the owner criterion or control, reason, affected repository/resource and exact scope, accountable owner, evidence, decision authority, approval, validity/termination condition, and linked finding/remediation where applicable. Eligibility is assessed before exception approval; an approved exception is assessed separately for activation eligibility, then requires authorized activation before it is effective. Request, eligibility, review, approval, activation eligibility, authorization, activation, current validity, reassessment and termination remain distinct. No actual operational exception is approved or activated by this standard.
 
 An approved but inactive, expired, revoked, rejected, or closed exception is not effective. An effective exception is bounded to its recorded scope; it does not turn insufficient evidence into compliance, close a finding, authorize another operation, override an approved prohibition, or create a new class or lifecycle transition.
 
 ### 14.4 Remediation and reassessment
 
-Remediation records the authorized corrective action, owner, scope, evidence, and review path. Reassessment applies the owner criterion to the same subject and verifies the corrective evidence. Exception review and finding closure remain distinct. A mandatory finding remains open until the criterion is verified as satisfied and the applicable closure authority records disposition.
+Remediation records the authorized corrective action, owner, scope, evidence, and review path. Reassessment applies the owner criterion to the same subject and verifies corrective evidence. Confirmed mandatory failures remain open until verified satisfaction and authorized closure. Evidence-gap closure follows §13.4 and cannot conceal a linked confirmed finding. Recommendation departure follows its approved documented-reason treatment; conflicts require reconciliation. Exception review, exception activation and finding closure remain distinct, and exception status alone never closes a finding.
 
 ### 14.5 Recovery
 
