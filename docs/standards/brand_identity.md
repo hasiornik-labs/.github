@@ -5,17 +5,21 @@
 | Field | Value |
 |---|---|
 | Document ID | HL-STD-001 |
-| Target version | 1.0.0 |
+| Version | 1.0.0 |
 | Draft revision | 01 |
-| Document status | DRAFT — READY FOR OWNER REVIEW |
-| Approval status | NOT APPROVED |
-| Effective status | NOT EFFECTIVE |
+| Approved source baseline | Draft Revision 01 with accepted corrections REV-BIS-001–003 |
+| Document status | APPROVED |
+| Approval status | APPROVED |
 | Owner | HASIORNIK LABS Organization Owner |
 | Authoritative reference | [HL-BRAND-GUIDE v1.0.0](../../brand/BRAND_IDENTITY_GUIDELINES.md) |
 | Prepared | 2026-12-23 |
+| Approval authority | HASIORNIK LABS Organization Owner |
+| Approval date | 2026-12-23 |
+| Effective date | Upon first authorized publication on main |
+| Enforcement status | DISABLED |
 | Primary language | English |
 
-This draft formalizes the already approved HASIORNIK LABS visual identity baseline. It does not replace or rename `HL-BRAND-GUIDE`, redesign the brand, approve a new identity, or establish production or operational compliance. The detailed visual specifications and accepted implementation defaults remain in the authoritative brand guide.
+This standard formalizes the already approved HASIORNIK LABS visual identity baseline. It does not replace or rename `HL-BRAND-GUIDE`, redesign the brand, or establish production or operational compliance. The detailed visual specifications and accepted implementation defaults remain in the authoritative brand guide. This standard becomes effective upon its first authorized publication on main. Formal approval does not constitute operational implementation, production acceptance, trademark clearance or enforcement activation.
 
 ## 1. Purpose and scope
 
@@ -77,7 +81,7 @@ The accepted clear-space and starting-size guidance in [HL-BRAND-GUIDE §2.1](..
 
 ## 7. Logo, icon, palette and typography references
 
-The logo, icon, palette and typography values are normative by reference to the accepted source guide, not duplicated here. In particular:
+The logo, icon, palette and typography values, roles and restrictions are controlled by reference to the accepted source guide, not duplicated here. A source recommendation, design default or starting point retains its source strength and does not become a universal mandatory requirement merely by being referenced. In particular:
 
 - primary logo colors and auxiliary UI color roles follow [HL-BRAND-GUIDE §3](../../brand/BRAND_IDENTITY_GUIDELINES.md);
 - type families, weights, fallback guidance and localized-text constraints follow [§4](../../brand/BRAND_IDENTITY_GUIDELINES.md); and
@@ -87,39 +91,45 @@ Orbitron is restricted to the English wordmark and suitable English display text
 
 ## 8. Visual accessibility and production verification
 
-The source guide's contrast ratios, accessibility targets, color-independent status guidance and typography limitations remain the accepted design baseline. Actual screens and outputs SHOULD be tested against the applicable accessibility criteria; a source ratio or draft clause is not evidence that a deployed application conforms.
+The source guide's contrast ratios, accessibility targets, color-independent status guidance and typography limitations remain the accepted design baseline. Where an application or output uses the brand identity, its actual screens and outputs MUST be tested against the applicable accessibility criteria before they are accepted as verified brand use. A source ratio or standard clause is not evidence that a deployed application conforms.
 
-Physical print, engraving, embroidery, hardware marking and other production processes MUST receive an appropriate proof before production claims are made. The accepted 32 px / 12 mm symbol starting point and 360 CSS px / 90 mm full-lockup starting point are starting guidance, not unconditional production minimums.
+Physical print, engraving, embroidery, hardware marking and other production processes MUST receive an appropriate proof before the physical output is accepted for production. The accepted 32 px / 12 mm symbol starting point and 360 CSS px / 90 mm full-lockup starting point are starting guidance, not unconditional production minimums.
 
 Independent trademark clearance, physical print/engraving proof and application-specific accessibility tests have not been performed. These limitations were accepted as non-blocking for the original brand identity baseline and remain open.
 
 ## 9. Brand asset management and version control
 
-The organization MUST preserve the accepted source artwork and its provenance when creating a brand release or derivative asset package. A proposed change SHOULD identify the affected asset, rationale, source version, compatibility or usage impact, verification evidence and owner decision. Existing accepted artwork MUST remain available for traceability.
+The organization MUST preserve the accepted master artwork and its provenance when creating or publishing a brand release or derivative asset package. Before a new brand version is published, the acceptance record MUST retain the version, change rationale, formal owner approval, review of affected variants and actual output, applicable font-licensing review, applicable accessibility verification, and previous accepted artifacts for traceability. A proposal may include additional preparation details, such as compatibility or usage impact, but those optional details do not replace the required publication and acceptance records.
 
 The current repository asset structure is the actual structure used by this draft. The historical central `.github/brand/` layout described in the source guide remains historical proposal evidence and is not asserted as implemented by HL-STD-001.
 
 ## 10. Change review and authorization
 
-Changes to the accepted brand identity require review by the applicable owner and formal approval under the relevant organizational governance path before they are represented as an approved brand baseline. Technical capability, a file change or a repository commit alone does not establish brand approval.
+Changes to the accepted brand identity require review by the applicable owner and formal approval under the relevant organizational governance path before they are published or represented as an approved brand baseline. The approval record identifies the affected version, rationale, reviewed variants/output, applicable licensing and accessibility verification, and retained prior artifacts. Technical capability, a file change or a repository commit alone does not establish brand approval.
 
-Changes affecting repository storage, ownership, access, release, publication or enforcement also follow the applicable HL-STD-003 and HL-STD-004 boundaries. This draft does not approve an operational exception, configure a repository, implement a workflow or activate enforcement.
+Changes affecting repository storage, ownership, access, release, publication or enforcement also follow the applicable HL-STD-003 and HL-STD-004 boundaries. This standard does not approve an operational exception, configure a repository, implement a workflow or activate enforcement.
 
 ## 11. Interfaces with other organization standards
 
 | Owner | Interface preserved |
 |---|---|
-| HL-STD-002 | Organization identity, public organization profile, official domain/website and public communication remain its responsibility. |
+| HL-STD-002 (planned) | Organization identity, public organization profile, official domain/website and public communication remain its planned portfolio responsibility; no detailed provision is effective here. |
 | HL-STD-003 | Repository/resource governance, ownership, compliance, exceptions and enforcement remain its responsibility. |
 | HL-STD-004 | Naming, identifiers and classification remain its responsibility. |
 | HL-STD-005–008 | Documentation, metadata, review/publication and consistency details remain planned and are not made effective here. |
 
-HL-STD-001 may reference these interfaces but does not create a public presence policy, rename software namespaces or existing projects, approve external trademark rights, establish legal status, or claim technical certification.
+HL-STD-001 may reference these interfaces but does not create a public presence policy, rename software namespaces or existing projects, approve external trademark rights, establish legal status, or claim technical certification. HL-STD-002 remains planned despite its approved identifier allocation.
 
 ## 12. Evidence limitations and acceptance boundary
 
-HL-STD-001 is **DRAFT — READY FOR OWNER REVIEW**, **NOT APPROVED** and **NOT EFFECTIVE**. The existing HL-BRAND-GUIDE v1.0.0 remains **APPROVED — ACCEPTED BRAND IDENTITY BASELINE** and Stage 4.1 remains CLOSED — APPROVED.
+HL-STD-001 is **APPROVED** but remains pending its first authorized publication on main. The existing HL-BRAND-GUIDE v1.0.0 remains **APPROVED — ACCEPTED BRAND IDENTITY BASELINE** and Stage 4.1 remains CLOSED — APPROVED.
 
-Preparing this draft does not establish production readiness, trademark registration, application-specific accessibility compliance, physical-output acceptance, or operational repository compliance. Those activities require separate evidence and authorization. Enforcing Mode remains DISABLED.
+Formal approval does not establish production readiness, trademark registration, application-specific accessibility compliance, physical-output acceptance, or operational repository compliance. Those activities require separate evidence and authorization. Enforcing Mode remains DISABLED.
 
 The source baseline preserves D-BRAND-001–013, including the accepted name, tagline, logo concept, palette, typography, artwork variants and implementation defaults. No Stage 4.1 decision is reopened, and no Draft Revision 02 is initiated by this document.
+
+### 12.1 Formal acceptance record
+
+The HASIORNIK LABS Organization Owner formally approved HL-STD-001, Brand Identity Standard v1.0.0, on 2026-12-23 after completion of REV-BIS-001–003. The accepted Draft Revision 01 working commit is `cfee3e9e2e14f29b8f31bc69a2c22c9452fb2fc2`. The authoritative source remains HL-BRAND-GUIDE v1.0.0, and D-BRAND-001–013, the accepted assets and all stated evidence limitations are preserved.
+
+The standard becomes effective upon its first authorized publication on main. Independent trademark clearance, physical print and engraving proof, and application-specific accessibility verification remain open and unperformed. This approval does not claim publication, production acceptance, operational implementation or enforcement activation.
