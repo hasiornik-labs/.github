@@ -6,11 +6,11 @@ This register distinguishes approved standards, existing approved organizational
 
 | Stage | Standard | Document ID | Version | Status | Portfolio responsibility | Authoritative source |
 |---|---|---|---|---|---|---|
-| 4.1 | [Brand Identity Standard](brand_identity.md) | HL-STD-001 | 1.0.0 | APPROVED — PUBLICATION ON MAIN PENDING | Visual identity, logos and brand assets, typography, color palette, visual accessibility and authorized brand usage. | [HL-BRAND-GUIDE v1.0.0](../../brand/BRAND_IDENTITY_GUIDELINES.md); approval date 2026-12-23; effective upon first authorized publication on main |
+| 4.1 | [Brand Identity Standard](brand_identity.md) | HL-STD-001 | 1.0.0 | APPROVED — EFFECTIVE | Visual identity, logos and brand assets, typography, color palette, visual accessibility and authorized brand usage. | [HL-BRAND-GUIDE v1.0.0](../../brand/BRAND_IDENTITY_GUIDELINES.md); approved 2026-12-23; published by merge `8f71b0dcd1733994f588510e4447648b4235ad51`; effective upon first authorized publication on main |
 | 4.3 | [Repository Governance Standard](repository_governance.md) | HL-STD-003 | 1.0.0 | APPROVED | Repository and shared-resource governance, classification/lifecycle, ownership, visibility, change/release, security, maintenance, retirement, compliance, exceptions and enforcement governance. | [HL-STD-003](repository_governance.md) and its approved Stage 4.3.1–4.3.8 source models |
 | 4.4 | [Naming Convention](naming_convention.md) | HL-STD-004 | 1.0.0 | APPROVED — ACCEPTED NAMING CONVENTION BASELINE | Names, identifiers, repository/project naming, classification taxonomy and technology-specific naming conventions. | [HL-STD-004](naming_convention.md) |
 
-All eight HL-STD-001–008 identifier allocations are formally approved in the acceptance record below. HL-STD-001, HL-STD-003 and HL-STD-004 are approved standard documents, with HL-STD-001 pending first authorized publication on main; HL-STD-002 and HL-STD-005–008 remain allocated, PLANNED and uncreated. Their approved ownership boundaries remain authoritative.
+All eight HL-STD-001–008 identifier allocations are formally approved in the acceptance record below. HL-STD-001, HL-STD-003 and HL-STD-004 are approved standard documents; HL-STD-002 is in draft formalization and HL-STD-005–008 remain allocated, PLANNED and uncreated. Their approved ownership boundaries remain authoritative.
 
 ## Existing approved organizational baselines
 
@@ -27,7 +27,7 @@ The Organization Owner approved these identifier allocations on 2026-12-23. Allo
 
 | Document ID | Standard title | Identifier allocation | Standard status | Responsibility boundary | Existing authoritative relationship |
 |---|---|---|---|---|---|
-| HL-STD-002 | Organization Identity and Public Presence Standard | APPROVED | PLANNED | Organizational identity, public organization profile, official domain and website, public communication principles, public-presence language policy and ownership of organization-level public resources. | [Public Organization Profile](../../profile/README.md) remains an approved resource; Stage 4.2 evidence is PARTIALLY VERIFIED and D-ORG-006 is unavailable locally. |
+| HL-STD-002 | Organization Identity and Public Presence Standard | APPROVED | DRAFT — NOT APPROVED — NOT EFFECTIVE | Organizational identity, public organization profile, official domain and website, public communication principles, public-presence language policy and ownership of organization-level public resources. | [Public Organization Profile](../../profile/README.md) remains an approved resource; [HL-STD-002 draft](organization_identity.md); Stage 4.2 evidence is PARTIALLY VERIFIED and D-ORG-006 is unavailable locally. |
 | HL-STD-005 | Documentation Standards | APPROVED | PLANNED | Documentation structure, documentation types, authoring requirements, required documentation content, organization and templates. | No standard document exists; future detailed ownership remains planned. |
 | HL-STD-006 | Terminology, Metadata and Versioning Standard | APPROVED | PLANNED | Terminology, controlled vocabulary, metadata, and document/artifact versioning. | No standard document exists; future detailed ownership remains planned. |
 | HL-STD-007 | Review, Maintenance and Publication Standard | APPROVED | PLANNED | Review, approval, maintenance, publication and document lifecycle responsibilities. | No standard document exists; future detailed ownership remains planned. |
@@ -44,7 +44,7 @@ These portfolio boundaries do not create normative requirements, transfer approv
 - Stages 4.5–4.8 retain their recorded planned status; no analytical work is treated as an approved or effective standard.
 - Enforcing Mode remains DISABLED.
 
-Formal adoption of HL-STD-002 or any other planned standard requires a separate explicit Organization Owner decision. HL-STD-001 is approved as a standard but remains pending first authorized publication on main.
+Formal adoption of HL-STD-002 or any other planned standard requires a separate explicit Organization Owner decision. HL-STD-001 is APPROVED and EFFECTIVE; its publication metadata is reconciled to merge `8f71b0dcd1733994f588510e4447648b4235ad51`.
 
 ## Formal identifier allocation acceptance
 
