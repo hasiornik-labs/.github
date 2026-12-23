@@ -575,3 +575,72 @@ The report itself had pre-correction SHA-256 `2230D25D7438D9024FCC5753A460D5DEF8
 ### Current status
 
 F01, F02 and F03 are resolved within authorized scope. The supplementary risk verification has one additional unresolved finding, so the final state is not an unconditional audit closure. Package A remains IN PROGRESS; A-R02.2, Package B and Stage 4.5.12 remain NOT AUTHORIZED/NOT STARTED; G1 remains PENDING VERIFICATION; F-REC-003 remains OPEN; HL-STD-005 remains PLANNED; Enforcing Mode remains DISABLED.
+
+## A-R02.1-FIX-AF01 - controlled correction and local verification
+
+**Date:** 2026-12-23. **Owner authorization:** `GO WITH RESTRICTIONS` for recovery and the AF01 correction; `GO — CONTROLLED REPORT UPDATE` for this report update. Neither authorization constitutes final package acceptance.
+
+**Recovery checkpoint:** `feature/documentation-standards`, HEAD `018feede62868990d3f8c790a1ed025a47ec7af0`. The owner supplied local Git output after replacing `risk_register.md`. The previous audit section above is retained as historical evidence, including its original FAIL result and checksums.
+
+The only risk-register change replaces `OPEN - pending verification and acceptance` with `OPEN — HISTORICAL BASELINE NOT RECOVERED; REPLACEMENT BASELINE PENDING VERIFICATION AND ACCEPTANCE` for F-REC-003. The finding AF01 is resolved; the underlying risk remains OPEN.
+
+### Local verification evidence
+
+| Check | Observed result | Status |
+|---|---|---|
+| VC-01 | feature/documentation-standards | PASS |
+| VC-02 | 018feede62868990d3f8c790a1ed025a47ec7af0 | PASS |
+| VC-03 | Only risk_register.md modified | PASS |
+| VC-04 | One insertion | PASS |
+| VC-05 | One deletion | PASS |
+| VC-06 | git diff --check produced no diagnostics | PASS |
+| VC-07 | F-REC-003 remains OPEN with required wording | PASS |
+| VC-08 | Local SHA-256 matches corrected artifact | PASS |
+
+### Configuration integrity
+
+| Artifact | Before AF01 | After AF01 |
+|---|---|---|
+| risk_register.md | a8916400b74e2c1c02d22f7006d117315ced5f5f6a8e536b6eceedf322b4eb96 | baea3e447c22bf46614b3167f5a1262db13cde6cc88e02e50af6e484efae1292 |
+
+The risk-register hash was independently reproduced from the supplied snapshot and corrected artifact. The local post-correction hash was reported by the owner and matches. The report update is append-only; earlier audit evidence is not rewritten. The remaining snapshot files are not modified by this update. Full local byte-level regression and authoritative A-AF input verification have not been repeated.
+
+### Quality gate follow-up
+
+| Gate | Follow-up result | Evidence |
+|---|---|---|
+| QG-DOC-AR021-FIX-07 | PASS | AF01 correction and VC-01 through VC-08 passed on owner-supplied local evidence. |
+| QG-DOC-AR021-FIX-08 | Historical PASS retained | The subsequent authorized risk-register change is separately recorded above; full final regression remains pending. |
+| QG-DOC-AR021-FIX-11 | NOT RUN | Final owner acceptance pending. |
+
+Other prior gate results remain historical; this follow-up does not claim a fresh full audit.
+
+**Current status:** A-R02.1-FIX-AF01 RESOLVED — VERIFIED; A-R02.1 PENDING FINAL AUDIT AND OWNER ACCEPTANCE. F-REC-003 OPEN; Package A IN PROGRESS; A-R02.2 and A-R02.3 NOT AUTHORIZED; Package B NOT AUTHORIZED; G1 PENDING VERIFICATION; G2 NOT READY; HL-STD-005 PLANNED; Stage 4.5.12 NOT STARTED; Enforcing Mode DISABLED. No REQ-DOC allocation, new normative decision, staging, commit, push or merge is authorized by this update.
+
+## R02.1 — owner risk disposition and closure readiness
+
+Date: 2026-12-23. Owner decisions FSR-D01–03 and CR-D01–03: approved option A. Revision 02.1 is accepted as a replacement analytical baseline with limitations, not as the recovered historical original. Local technical evidence: five input hashes, eight repository hashes, byte-identical reproduction, 19/19 tests under Python 3.10.11.
+
+CR-D01 approves corrected category D membership (AD-L-086 replaces CAND-DOC-0095); 56 distinct residual records accounted for (7 A, 34 RC-R05 C, 3 other C, 12 D). Accounting is not semantic closure. Preserve the 34 lineage records without asserting equivalence. ADP-073 and ADP-109 retain unresolved-result behavior; CAND-DOC-0069 remains temporary. O.3 corrections deferred to A-R02.3 and RTM encoding remediation to Package B.
+
+CR-D02 separates F-REC-003 closure, A-R02.1 acceptance and G1. G1 remains mandatory before implementation; no package-specific G1 prerequisite is inferred. Downstream entry criteria and authorizations remain separate. CR-D03 accepts residual historical provenance risk; original baseline NOT RECOVERED, EXP-004 OPEN. Review triggers and risk owner are recorded in risk_register.md.
+
+FC-03: PASS WITH LIMITATIONS. FC-04: owner disposition approved, controlled recording pending local verification. FC-06: owner gate clarification approved; unestablished downstream edges remain unestablished. FC-07: risk accepted, controlled recording pending local verification. FC-08: PENDING separate owner decision. No formal F-REC-003 or A-R02.1 closure, no normative activation, no frozen artifact changes, no REQ-DOC allocation, no D-DOC-061. G1 PENDING VERIFICATION; G2 NOT READY; Enforcing Mode DISABLED.
+
+Evidence: output/reports/stage_4.5.11/A-R02.1/R02.1_owner_acceptance and R02.1_frec003_closure_readiness; owner CR-D01–03 approval in conversation. Earlier sections remain historical evidence.
+
+## R02.1 — FC-08 formal recovery closure
+
+2026-12-23: Owner approved FC-08 / FREC-D01 option A. Local CU-01–10 verification passed (exit 0; four package hashes, two preimages and two resulting document hashes verified; empty staging; only two authorized documents modified; backup output/reports/document_backups/2026-12-23_16-08-27). Earlier pending-local-verification statements are historical and superseded. FC-01, FC-02, FC-07 and FC-08 PASS; FC-03 through FC-06 PASS WITH LIMITATIONS.
+
+F-REC-003: CLOSED — ACCEPTED REPLACEMENT BASELINE WITH LIMITATIONS. Historical original NOT RECOVERED; residual historical risk ACCEPTED; EXP-004 OPEN. Preserve 34 lineage records, 22 withdrawn asymmetries and temporary anchor CAND-DOC-0069. O.3 and RTM remediation remain deferred. Formal A-R02.1 acceptance PENDING; G1 PENDING VERIFICATION; G2 NOT READY; Enforcing Mode DISABLED. No downstream execution, normative activation, REQ-DOC allocation, D-DOC-061 or Git mutation authorized.
+
+## A-R02.1 — formal analytical acceptance (FAR-D01)
+
+Owner approved FAR-D01 option A on 2026-12-23, conditional on successful final local configuration preflight (11/11 reference hashes, expected branch and HEAD, empty staging and clean whitespace check). This record is effective only after that preflight and successful installation verification.
+
+A-R02.1: CLOSED — ACCEPTED ANALYTICAL BASELINE WITH LIMITATIONS. The three historical owner-acceptance gates QG-DOC-RTM-A-R02.1-10, QG-DOC-AR021-IMP-12 and QG-DOC-AR021-FIX-11 are satisfied for limited analytical acceptance upon successful installation; earlier NOT RUN entries remain historical. This is not a new independent full semantic audit.
+
+Population accounting: 126 proposals (112 candidates, 14 interfaces), 86 workpaper blocks, 61 historical reconciliations, 56 residual records. Prior partial semantic results remain unchanged. Preserve 34 RC-R05 lineage records, 22 withdrawn asymmetries and CAND-DOC-0069 temporary anchor. F-REC-003 CLOSED; historical original NOT RECOVERED; EXP-004 OPEN; historical risk ACCEPTED. O.3 corrections deferred to A-R02.3; RTM encoding remediation deferred to Package B. U01–U05 and other unresolved findings retain their existing dispositions.
+
+Package A remains IN PROGRESS. A-R02.2 entry criteria require separate verification; A-R02.3 and Package B are not started. G1 PENDING VERIFICATION; G2 NOT READY; HL-STD-005 PLANNED; Stage 4.5.12 NOT STARTED; Enforcing Mode DISABLED. No normative activation, REQ-DOC allocation, D-DOC-061, staging, commit, push or merge is authorized.
