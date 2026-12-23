@@ -3,7 +3,7 @@
 
 | Field | Value |
 |---|---|
-| Status | DRAFT — READY FOR OWNER REVIEW |
+| Status | APPROVED |
 | Date | 2026-12-23 |
 | Owner / approval authority | HASIORNIK LABS Organization Owner |
 | Repository | hasiornik-labs/.github |
@@ -78,3 +78,31 @@ All WP-01–06 accepted, canonical population verified, Package B rebuilt and ve
 
 ## 10. Owner review
 Proposed decision CMP-D01 (management only): approve Revision 01 and authorize WP-00 read-only configuration/entry review with report output; or return for revision. Approval does not authorize controlled imports, normative ID allocation, commit, push, merge, or later phases. Proposed repository location: `docs/analysis/documentation_requirements/completion_master_plan.md`. Installation and versioning require separate explicit authorization. Next action after approval: WP-00, then A-R02.2 entry authorization. No work package is claimed completed by preparing this plan.
+
+## 11. Owner acceptance and execution status
+
+| Decision | Disposition |
+|---|---|
+| CMP-D01 | APPROVED - OPTION A |
+| CMP-D02 | APPROVED - OPTION A |
+
+Completion Master Plan Revision 01 is formally approved.
+
+Published master plan baseline:
+`258d4e386e99360730250c81a55fdd0a039149f7`.
+
+The original entry commit and initial work package
+statuses are retained as historical evidence.
+
+Configuration verification confirmed the integrity
+of all eleven existing artifacts and all six frozen
+artifacts.
+
+The local execution checkpoint has been reconstructed.
+WP-00 closure remains subject to final verification.
+
+Next execution package: WP-01 / A-R02.2.
+
+G1: PENDING VERIFICATION.
+G2: NOT READY.
+Enforcing Mode: DISABLED.
