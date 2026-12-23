@@ -5,17 +5,21 @@
 | Field | Value |
 |---|---|
 | Document ID | HL-STD-002 |
-| Target version | 1.0.0 |
+| Version | 1.0.0 |
 | Draft revision | 01 |
-| Document status | DRAFT — READY FOR OWNER REVIEW |
-| Approval status | NOT APPROVED |
-| Effective status | NOT EFFECTIVE |
+| Approved source baseline | Draft Revision 01 with accepted corrections REV-OIP-001–002 |
+| Document status | APPROVED |
+| Approval status | APPROVED |
 | Owner | HASIORNIK LABS Organization Owner |
 | Authoritative baseline | Existing Public Organization Profile, approved brand identity baseline and applicable approved governance records |
 | Prepared | 2026-12-23 |
+| Approval authority | HASIORNIK LABS Organization Owner |
+| Approval date | 2026-12-23 |
+| Effective date | Upon first authorized publication on main |
+| Enforcement status | DISABLED |
 | Primary language | English |
 
-This draft formalizes the existing approved organization identity and public-presence baseline. It does not redesign the organization profile or website, create a new public presence policy, assert current external platform state, or constitute approval of HL-STD-002. Stage 4.2 remains declared CLOSED — APPROVED with local acceptance evidence PARTIALLY VERIFIED.
+This standard formalizes the existing approved organization identity and public-presence baseline. It does not redesign the organization profile or website, create a new public presence policy, or assert current external platform state. This standard becomes effective upon its first authorized publication on main. Formal approval does not constitute operational verification of public resources, platform configuration, domain ownership, website availability or enforcement activation. Stage 4.2 remains declared CLOSED — APPROVED with local acceptance evidence PARTIALLY VERIFIED.
 
 ## 1. Purpose and scope
 
@@ -25,9 +29,9 @@ It distinguishes organization identity from project identity, visual brand ident
 
 ## 2. Normative references and terminology
 
-The primary current source is the [Public Organization Profile](../../profile/README.md). Identity visual specifications remain in the approved [HL-BRAND-GUIDE v1.0.0](../../brand/BRAND_IDENTITY_GUIDELINES.md), and repository/resource governance remains in [HL-STD-003](repository_governance.md). Naming, identifiers and classification remain in [HL-STD-004](naming_convention.md).
+The Public Organization Profile is the source for the approved public description, public domain and website references, engineering domains and existing public-resource references. Identity visual specifications and the approved organizational nature, official name, tagline, language and communication principles are controlled by the approved [HL-BRAND-GUIDE v1.0.0](../../brand/BRAND_IDENTITY_GUIDELINES.md). Repository/resource governance remains in [HL-STD-003](repository_governance.md), and naming, identifiers and classification remain in [HL-STD-004](naming_convention.md). The approved and effective [HL-STD-001 Brand Identity Standard](brand_identity.md) owns the formal brand-identity interface.
 
-The Stage 4.3.8 integration records preserve the Stage 4.2 interface and [D-GOV-012](../analysis/repository_governance_integration/decision_register.md), whose accepted outcome is Stage 4.2 DECLARED CLOSED — APPROVED with local evidence PARTIALLY VERIFIED. No separate D-ORG-001–006 decision records were found in the repository during this formalization; missing historical records are not reconstructed here.
+The authoritative Stage 4.3.0 decision record for [D-GOV-012](../analysis/repository_governance_inventory/decision_register.md) preserves the Stage 4.2 outcome: DECLARED CLOSED — APPROVED with local evidence PARTIALLY VERIFIED. The Stage 4.3.8 integrated decision register also preserves [D-GOV-012](../analysis/repository_governance_integration/decision_register.md) and its evidence limitation. No separate D-ORG-001–006 decision records were found in the repository during this formalization; missing historical records are not reconstructed here.
 
 MUST, MUST NOT, SHOULD and MAY retain the meanings established by HL-STD-004 and the approved governance sources. Existing descriptive profile statements, aspirations and guidance are not strengthened into new mandatory requirements by this draft.
 
@@ -42,7 +46,11 @@ The approved identity facts are:
 - GitHub organization reference: **hasiornik-labs**; and
 - organization profile: [`profile/README.md`](../../profile/README.md).
 
-The approved public description is the text in the organization profile: HASIORNIK LABS is an independent technology laboratory focused on electronics, embedded systems, software engineering, robotics, automation, IoT and IT infrastructure, turning engineering ideas into practical technology through experimentation, development and continuous learning. The profile remains the authoritative source for that approved wording.
+The approved public description is quoted exactly from the [Public Organization Profile](../../profile/README.md):
+
+> HASIORNIK LABS is an independent technology laboratory focused on electronics, embedded systems, software engineering, robotics, automation, IoT and IT infrastructure. We turn engineering ideas into practical technology through experimentation, development and continuous learning.
+
+The profile remains the authoritative source for this wording; the quotation is not independently rewritten by HL-STD-002.
 
 This standard does not claim registered-company status, trademark rights, technical certification, franchise affiliation or commercial capabilities not established by evidence.
 
@@ -68,7 +76,7 @@ The approved profile references the following organization-level resources:
 |---|---|---|
 | GitHub organization | `hasiornik-labs` | Identity reference recorded in the approved profile; current account settings and permissions are not verified here. |
 | Organization repository | The repository containing the organization standards and profile baseline | This local repository is the source inspected for this draft; remote configuration and access permissions are not asserted. |
-| Public organization profile | [`profile/README.md`](../../profile/README.md) | Existing approved organizational resource; Stage 4.2 local acceptance evidence remains PARTIALLY VERIFIED. |
+| Public organization profile | [`profile/README.md`](../../profile/README.md) | Public description and organization-level resource reference from the existing approved profile; Stage 4.2 local acceptance evidence remains PARTIALLY VERIFIED under D-GOV-012. |
 | Official domain | [`https://hasiornik.com`](https://hasiornik.com) | Approved profile reference only; DNS, registration, hosting, HTTPS and current availability are not verified here. |
 | Official website repository | [`hasiornik-labs/hasiornik-labs.github.io`](https://github.com/hasiornik-labs/hasiornik-labs.github.io) | Existing profile reference; repository contents, deployment and permissions are not verified here. |
 
@@ -114,8 +122,12 @@ HL-STD-002 does not replace these standards, duplicate their detailed rules or m
 
 ## 12. Evidence limitations and acceptance boundary
 
-HL-STD-002 is **DRAFT — READY FOR OWNER REVIEW**, **NOT APPROVED** and **NOT EFFECTIVE**. The Public Organization Profile remains an existing approved organizational resource, but the historical Stage 4.2 acceptance evidence is only PARTIALLY VERIFIED locally and D-ORG-006 remains unavailable in this repository. Stage 4.2 is not reopened.
+HL-STD-002 is **APPROVED** but remains pending its first authorized publication on main. The Public Organization Profile remains an existing approved organizational resource, but the historical Stage 4.2 acceptance evidence is only PARTIALLY VERIFIED locally and D-ORG-006 remains unavailable in this repository. Stage 4.2 is not reopened.
 
-This draft does not verify current domain or hosting operations, website availability, organization-account permissions, trademark ownership, legal or commercial registration, technical certification or operational compliance. Enforcing Mode remains DISABLED.
+Formal approval does not verify current domain or hosting operations, website availability, organization-account permissions, trademark ownership, legal or commercial registration, technical certification or operational compliance. These limitations are accepted as non-blocking for standard approval, not as completed verification. Enforcing Mode remains DISABLED.
 
-Formal approval of HL-STD-002, if later granted, remains separate from the declared historical Stage 4.2 acceptance and from verification or implementation of public resources.
+### 12.1 Formal acceptance record
+
+The HASIORNIK LABS Organization Owner formally approved HL-STD-002, Organization Identity and Public Presence Standard v1.0.0, on 2026-12-23 after completion of REV-OIP-001–002. The accepted Draft Revision 01 working commit is `5f7f0ec6fd9a5a6dcf42715e394b45bc319b3616`. The authoritative sources are the existing Public Organization Profile, HL-BRAND-GUIDE v1.0.0, approved HL-STD-001 and D-GOV-012. The historical Stage 4.2 status, D-ORG-006 limitation and conditional QG-OIP-03/QG-OIP-05 results are preserved and accepted as non-blocking for this standard approval.
+
+The standard becomes effective upon its first authorized publication on main. This approval does not claim publication, operational verification of public resources, domain or hosting operation, website deployment or availability, platform access permissions, trademark or legal registration, operational compliance or enforcement activation.
