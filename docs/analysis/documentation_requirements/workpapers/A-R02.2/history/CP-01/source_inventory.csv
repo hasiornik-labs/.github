@@ -1,0 +1,88 @@
+block_id,start,end,heading,proposal_ids,semantic_status,heading_matches_source
+EIB-001,1896,1899,"# Sekcja E — ETAP 4.5.2 — pierwotny projekt metadanych, statusów i wersjonowania",,NOT_VERIFIED,True
+EIB-002,1900,1901,"# ETAP 4.5.2 — Documentation Metadata, Lifecycle Status and Versioning",,NOT_VERIFIED,True
+EIB-003,1902,1918,## 1. Stan repozytorium,,NOT_VERIFIED,True
+EIB-004,1919,1930,## 2. Profile dokumentacji i metadanych,,NOT_VERIFIED,True
+EIB-005,1931,1953,### Przyporządkowanie kategorii,,NOT_VERIFIED,True
+EIB-006,1954,1978,## 3. Słownik pól metadanych,EIP-187,NOT_VERIFIED,True
+EIB-007,1979,1989,## 3.1. Redundancja pól,,NOT_VERIFIED,True
+EIB-008,1990,1991,## 4. Format metadanych,,NOT_VERIFIED,True
+EIB-009,1992,2005,### Tabela Markdown,,NOT_VERIFIED,True
+EIB-010,2006,2020,### YAML Front Matter,,NOT_VERIFIED,True
+EIB-011,2021,2051,### Model hybrydowy,,NOT_VERIFIED,True
+EIB-012,2052,2071,## 5. Model identyfikatorów,,NOT_VERIFIED,True
+EIB-013,2072,2086,## 6. Statusy dokumentów formalnych,,NOT_VERIFIED,True
+EIB-014,2087,2103,## Dozwolone przejścia,,NOT_VERIFIED,True
+EIB-015,2104,2122,## 7. Cykl życia dokumentu,,NOT_VERIFIED,True
+EIB-016,2123,2130,## 8. Wersjonowanie,,NOT_VERIFIED,True
+EIB-017,2131,2142,### `MAJOR`,,NOT_VERIFIED,True
+EIB-018,2143,2153,### `MINOR`,,NOT_VERIFIED,True
+EIB-019,2154,2165,### `PATCH`,,NOT_VERIFIED,True
+EIB-020,2166,2176,### Wersje początkowe,,NOT_VERIFIED,True
+EIB-021,2177,2202,## 9. Historia rewizji i identyfikowalność,,NOT_VERIFIED,True
+EIB-022,2203,2216,## 10. Odpowiedzialność i akceptacja,,NOT_VERIFIED,True
+EIB-023,2217,2231,# 11. Walidacja przykładów,,NOT_VERIFIED,True
+EIB-024,2232,2245,## Scenariusze zmian,,NOT_VERIFIED,True
+EIB-025,2246,2247,# 12. Nowe decyzje wymagające akceptacji,,NOT_VERIFIED,True
+EIB-026,2248,2257,## D-DOC-022 — format metadanych,,NOT_VERIFIED,True
+EIB-027,2258,2267,## D-DOC-023 — profile metadanych,,NOT_VERIFIED,True
+EIB-028,2268,2277,## D-DOC-024 — identyfikatory dokumentów,,NOT_VERIFIED,True
+EIB-029,2278,2287,## D-DOC-025 — statusy formalne,,NOT_VERIFIED,True
+EIB-030,2288,2297,## D-DOC-026 — wersjonowanie `MAJOR.MINOR.PATCH`,,NOT_VERIFIED,True
+EIB-031,2298,2307,## D-DOC-027 — identyfikowalność baseline’u,,NOT_VERIFIED,True
+EIB-032,2308,2319,## D-DOC-028 — łączenie ról w projektach jednoosobowych,,NOT_VERIFIED,True
+EIB-033,2320,2335,# 13. Rejestr ryzyk,,NOT_VERIFIED,True
+EIB-034,2336,2358,# 14. Kryteria akceptacji ETAPU 4.5.2,,NOT_VERIFIED,True
+EIB-035,2359,2373,# 15. Weryfikacja zgodności,,NOT_VERIFIED,True
+EIB-036,2374,2385,# 16. Potwierdzenie ograniczeń,,NOT_VERIFIED,True
+EIB-037,2386,2387,## Rekomendacja końcowa,,NOT_VERIFIED,True
+EIB-038,2388,2396,# ETAP 4.5.2 — DESIGN COMPLETE — PENDING REVIEW,,NOT_VERIFIED,True
+EIB-039,2397,2400,# Sekcja F — ETAP 4.5.2 — raport końcowy przeglądu projektu,,NOT_VERIFIED,True
+EIB-040,2401,2402,# ETAP 4.5.2 — raport końcowy przeglądu projektu,,NOT_VERIFIED,True
+EIB-041,2403,2414,## 1. Stan repozytorium,,NOT_VERIFIED,True
+EIB-042,2415,2426,## 2. Decyzje D-DOC-022–028,,NOT_VERIFIED,True
+EIB-043,2427,2441,## 3. Rozwiązanie REV-4.5.2-001–008,,NOT_VERIFIED,True
+EIB-044,2442,2443,## 4. Profile i macierz metadanych,,NOT_VERIFIED,True
+EIB-045,2444,2453,### Profile,,NOT_VERIFIED,True
+EIB-046,2454,2493,### Macierz,,NOT_VERIFIED,True
+EIB-047,2494,2522,## 5. Słownik pól,EIP-156;EIP-157,NOT_VERIFIED,True
+EIB-048,2523,2550,## 6. Cykl życia dokumentu i wersji,,NOT_VERIFIED,True
+EIB-049,2551,2579,## 7. Wersjonowanie i akceptacja,EIP-173;EIP-174;EIP-175;EIP-176;EIP-177;EIP-178,NOT_VERIFIED,True
+EIB-050,2580,2609,## 8. Identyfikowalność baseline’u,,NOT_VERIFIED,True
+EIB-051,2610,2627,## 9. Tłumaczenia i szablony,EIP-158;EIP-179;EIP-180,NOT_VERIFIED,True
+EIB-052,2628,2643,## 10. Document ID,EIP-181;EIP-182;EIP-183;EIP-184;EIP-185;EIP-186,NOT_VERIFIED,True
+EIB-053,2644,2647,## 11. Walidacja scenariuszy,,NOT_VERIFIED,True
+EIB-054,2648,2659,### Siedem scenariuszy zmian,,NOT_VERIFIED,True
+EIB-055,2660,2674,### Dziesięć przypadków brzegowych,,NOT_VERIFIED,True
+EIB-056,2675,2695,## 12. Audyt końcowy,,NOT_VERIFIED,True
+EIB-057,2696,2712,## 13. Kryteria akceptacji,,NOT_VERIFIED,True
+EIB-058,2713,2724,## 14. Ryzyka i nowe decyzje,,NOT_VERIFIED,True
+EIB-059,2725,2739,## 15. Ograniczenia,,NOT_VERIFIED,True
+EIB-060,2740,2748,## Rekomendacja,,NOT_VERIFIED,True
+EIB-061,2749,2758,# Sekcja G — Akceptacje właściciela dotyczące ETAPU 4.5.2,,NOT_VERIFIED,True
+EIB-062,2759,2766,## Zakres wznowienia zadania,,NOT_VERIFIED,True
+EIB-063,2767,2770,# Sekcja H — Końcowy raport ETAPU 4.5.2 — Final Findings Resolution,,NOT_VERIFIED,True
+EIB-064,2771,2772,# ETAP 4.5.2 — Final Findings Resolution,,NOT_VERIFIED,True
+EIB-065,2773,2784,## 1. Weryfikacja materiałów,,NOT_VERIFIED,True
+EIB-066,2785,2796,## 2. Stan repozytorium,,NOT_VERIFIED,True
+EIB-067,2797,2808,## 3. Status REV-4.5.2-001–014,,NOT_VERIFIED,True
+EIB-068,2809,2825,## 4. Korekta słownika i macierzy,EIP-167,NOT_VERIFIED,True
+EIB-069,2826,2863,### Zaktualizowana macierz pól,EIP-001;EIP-002;EIP-003;EIP-004;EIP-005;EIP-006;EIP-007;EIP-008;EIP-009;EIP-010;EIP-011;EIP-012;EIP-013;EIP-014;EIP-015;EIP-016;EIP-017;EIP-018;EIP-019;EIP-020;EIP-021;EIP-022;EIP-023;EIP-024;EIP-025;EIP-026;EIP-027;EIP-028;EIP-029;EIP-030;EIP-031;EIP-032;EIP-033;EIP-034;EIP-035;EIP-036;EIP-037;EIP-038;EIP-039;EIP-040;EIP-041;EIP-042;EIP-043;EIP-044;EIP-045;EIP-046;EIP-047;EIP-048;EIP-049;EIP-050;EIP-051;EIP-052;EIP-053;EIP-054;EIP-055;EIP-056;EIP-057;EIP-058;EIP-059;EIP-060;EIP-061;EIP-062;EIP-063;EIP-064;EIP-065;EIP-066;EIP-067;EIP-068;EIP-069;EIP-070;EIP-071;EIP-072;EIP-073;EIP-074;EIP-075;EIP-076;EIP-077;EIP-078;EIP-079;EIP-080;EIP-081;EIP-082;EIP-083;EIP-084;EIP-085;EIP-086;EIP-087;EIP-088;EIP-089;EIP-090;EIP-091;EIP-092;EIP-093;EIP-094;EIP-095;EIP-096;EIP-097;EIP-098;EIP-099;EIP-100;EIP-101;EIP-102;EIP-103;EIP-104;EIP-105;EIP-106;EIP-107;EIP-108;EIP-109;EIP-110;EIP-111;EIP-112;EIP-113;EIP-114;EIP-115;EIP-116;EIP-117;EIP-118;EIP-119;EIP-120;EIP-121;EIP-122;EIP-123;EIP-124;EIP-125;EIP-126;EIP-127;EIP-128;EIP-129;EIP-130;EIP-131;EIP-132;EIP-133;EIP-134;EIP-135;EIP-136;EIP-137;EIP-138;EIP-139;EIP-140;EIP-141;EIP-142;EIP-143;EIP-144;EIP-145;EIP-146;EIP-147;EIP-148;EIP-149;EIP-150;EIP-151;EIP-152;EIP-153;EIP-154;EIP-155,NOT_VERIFIED,True
+EIB-070,2864,2876,## 5. Przywrócone i skorygowane pola,,NOT_VERIFIED,True
+EIB-071,2877,2897,### `draft_revision`,EIP-162;EIP-163;EIP-164;EIP-165;EIP-166,NOT_VERIFIED,True
+EIB-072,2898,2910,## 6. Słownik statusów tłumaczeń,EIP-168,NOT_VERIFIED,True
+EIB-073,2911,2931,## 7. Macierz przejść statusów,EIP-169;EIP-170;EIP-171;EIP-188;EIP-189;EIP-190;EIP-191;EIP-192;EIP-193;EIP-194;EIP-195,NOT_VERIFIED,True
+EIB-074,2932,2955,## 8. Akceptacja i traceability,EIP-172,NOT_VERIFIED,True
+EIB-075,2956,2957,## 9. Weryfikacja 27 scenariuszy,,NOT_VERIFIED,True
+EIB-076,2958,2974,### Dziesięć pierwotnych przykładów dokumentacji z sekcji E,,NOT_VERIFIED,True
+EIB-077,2975,2986,### Siedem pierwotnych scenariuszy zmian z sekcji E,,NOT_VERIFIED,True
+EIB-078,2987,3001,### Dziesięć dodatkowych przypadków brzegowych z sekcji F,,NOT_VERIFIED,True
+EIB-079,3002,3014,## 10. Kontrola wpływu na REV-001–008,,NOT_VERIFIED,True
+EIB-080,3015,3023,## 11. Zgodność,,NOT_VERIFIED,True
+EIB-081,3024,3034,## 12. Ryzyka,,NOT_VERIFIED,True
+EIB-082,3035,3047,## 13. Ograniczenia,,NOT_VERIFIED,True
+EIB-083,3048,3055,# Rekomendacja końcowa,,NOT_VERIFIED,True
+EIB-084,3056,3057,# Sekcja I — Formalna akceptacja ETAPU 4.5.2,,NOT_VERIFIED,True
+EIB-085,3058,3065,## I.1 — Decyzja właściciela projektu,,NOT_VERIFIED,True
+EIB-086,3066,3073,## I.2 — Trzy zatwierdzone doprecyzowania,EIP-159;EIP-160;EIP-161,NOT_VERIFIED,True
+EIB-087,3074,3085,## I.3 — Stan decyzji i ograniczeń,,NOT_VERIFIED,True

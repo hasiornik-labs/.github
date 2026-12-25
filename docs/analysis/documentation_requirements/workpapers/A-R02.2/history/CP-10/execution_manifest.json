@@ -1,0 +1,14 @@
+{
+  "status": "IN_PROGRESS",
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "prior_checks": {
+    "07": 5,
+    "09": 3
+  },
+  "draft_proposals": 223,
+  "new_draft_proposals": 18,
+  "corrected_pointer_groups": 2,
+  "source_excerpts_verified": 18,
+  "import_authorized": false,
+  "repository_modified": false
+}

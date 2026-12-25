@@ -1,0 +1,154 @@
+{
+  "status": "DRAFT",
+  "owner_decision": "WP01-D08 APPROVED OPTION A",
+  "checkpoints": [
+    {
+      "checkpoint": 1,
+      "archive_sha256": "73e59ceca5d90f3989e1229100cc85f46bef7139b26f4d532aca812798486468",
+      "verified_files": 7
+    },
+    {
+      "checkpoint": 2,
+      "archive_sha256": "ce8aff699abf6c13f691143b88859128a072888e17732695598694ec8c874891",
+      "verified_files": 4
+    },
+    {
+      "checkpoint": 3,
+      "archive_sha256": "471604cf655d9051548e74d941cf26ef7b61bba1becc910bdf1d4428fedec1c5",
+      "verified_files": 5
+    },
+    {
+      "checkpoint": 4,
+      "archive_sha256": "5ef43e4d5b865201b3dade6c2add9791a95472066a3d190fa26b5b5bf08ed4ba",
+      "verified_files": 3
+    },
+    {
+      "checkpoint": 5,
+      "archive_sha256": "5e24f0d50b6adede847b17af7c75d5839e1a664abc60f7f1313167b11b02cd90",
+      "verified_files": 5
+    },
+    {
+      "checkpoint": 6,
+      "archive_sha256": "4fc3652ae943a7bff20235f6aa994e9f0d5334f9804ac245853c9a2435b2ffd3",
+      "verified_files": 4
+    },
+    {
+      "checkpoint": 7,
+      "archive_sha256": "f2030e307157c796fd54a0d9b5b198d99d005ea08f659a56aa8545ace9d00648",
+      "verified_files": 5
+    },
+    {
+      "checkpoint": 8,
+      "archive_sha256": "efd7e95b2de9dc9b11ff2e923bd1bf318b47f7444d93edbf56d4fe0d538a5f02",
+      "verified_files": 4
+    },
+    {
+      "checkpoint": 9,
+      "archive_sha256": "e3cdf946e9c03eaa5aa9167aa47a4624b865a7d498bd6d9c9cbb38236c3d7dc9",
+      "verified_files": 3
+    },
+    {
+      "checkpoint": 10,
+      "archive_sha256": "6571a1f338d9098a6a5812bc85fac98579f60dd7b49bbb571d47a4829d6f5e75",
+      "verified_files": 4
+    },
+    {
+      "checkpoint": 11,
+      "archive_sha256": "b01637a1242f73014807f42e29527f97c1d8780cd5768a20643a7e0521aca92e",
+      "verified_files": 3
+    },
+    {
+      "checkpoint": 12,
+      "archive_sha256": "5f090176a6001563ce2bb9f49f23a309c07ec3296fe4a863fe772265ca595327",
+      "verified_files": 3
+    },
+    {
+      "checkpoint": 13,
+      "archive_sha256": "0b6bfbf6ee1f85f10c9d8542996df8ab6a345542d2ea83b3690d1bbbccb57ab4",
+      "verified_files": 4
+    },
+    {
+      "checkpoint": 14,
+      "archive_sha256": "09246fb6b9fa80317ac4bdbc201884e6b72f85dc1e6f1eeb6a572076acc89f5b",
+      "verified_files": 5
+    },
+    {
+      "checkpoint": 15,
+      "archive_sha256": "e45aad63486e8414a74c3a5c59733c884d05506ad0b280dc8ffe650472d024bb",
+      "verified_files": 5
+    },
+    {
+      "checkpoint": 16,
+      "archive_sha256": "7b684625028280ab95b60fbe3621273d2c7e80764733128c2de4b04d64a751df",
+      "verified_files": 3
+    },
+    {
+      "checkpoint": 17,
+      "archive_sha256": "3f12053c7772fe8821cfddeb35bed4ad4e9467244fa89e4e4035aa8e7d80b36a",
+      "verified_files": 4
+    },
+    {
+      "checkpoint": 18,
+      "archive_sha256": "83a26bffe4b161b572dc2cbc8c5b8559d1aee7f09939b1ac4575427623886a6b",
+      "verified_files": 3
+    },
+    {
+      "checkpoint": 19,
+      "archive_sha256": "9bf47cbd8f843204d18167cac6859dbba8679936458430cf23b09b57ed2bff3e",
+      "verified_files": 3
+    }
+  ],
+  "selected_files": {
+    "candidate_proposals.csv": [
+      14,
+      "candidate_register_updated.csv"
+    ],
+    "source_coverage_workpaper.csv": [
+      1,
+      "source_inventory.csv"
+    ],
+    "metadata_applicability.csv": [
+      15,
+      "matrix_cell_lineage.csv"
+    ],
+    "conditional_predicates.csv": [
+      16,
+      "profile_applicability_review.csv"
+    ],
+    "metadata_groups.csv": [
+      15,
+      "matrix_grouping.csv"
+    ],
+    "narrative_consolidation.csv": [
+      15,
+      "narrative_consolidation.csv"
+    ],
+    "historical_reconciliation.csv": [
+      17,
+      "historical_seed_review.csv"
+    ],
+    "deduplication_register.csv": [
+      17,
+      "cross_register_reconciliation.csv"
+    ],
+    "metadata_interface_reconciliation.csv": [
+      18,
+      "metadata_interface_reconciliation.csv"
+    ],
+    "narrative_domain_review.csv": [
+      19,
+      "narrative_domain_review.csv"
+    ],
+    "owner_decisions.csv": [
+      14,
+      "owner_decisions_applied.csv"
+    ],
+    "source_traceability_audit.csv": [
+      11,
+      "source_traceability_audit.csv"
+    ]
+  },
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "expected_head": "66179cafa4c365427de6366beda15103ccc78943",
+  "controlled_import_authorized": false
+}

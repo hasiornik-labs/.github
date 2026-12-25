@@ -1,0 +1,60 @@
+proposal_id,previous_statement,revised_statement,previous_reference,revised_reference,source_excerpt,status
+EIP-158,Allow template and translation metadata outside YAML when the profile does not require YAML.,"Translations shall identify translation_of, translation_version, translation_status and translation_date; template instances shall identify template_id and template_version. This information may be stored outside YAML when the profile does not require YAML.",2626,2612-2626,"Tłumaczenie musi wskazywać:
+
+- `translation_of`;
+- `translation_version`;
+- `translation_status`;
+- `translation_date`.
+
+Status `OUTDATED` jest wymagany, gdy wersja tłumaczenia nie odpowiada aktualnej wersji dokumentu źródłowego.
+
+Instancja szablonu musi wskazywać:
+
+- `template_id`;
+- `template_version`.
+
+Informacje te mogą być przechowywane poza YAML, gdy profil dokumentu nie wymaga nagłówka YAML.",DRAFT_CORRECTION_PENDING_REVIEW
+EIP-172,Keep the acceptance SHA external and avoid self-reference.,Keep acceptance commit SHA outside the approved document. Historical evidence identifies the commit containing approved content; administrative status changes do not invalidate that evidence.,2954,2582;2954,"Commit SHA nie jest umieszczany w zatwierdzanym dokumencie.
+---
+Nie występuje samoreferencja SHA. Historyczny dowód wskazuje commit zawierający zatwierdzoną treść, a administracyjna zmiana statusu nie unieważnia tego dowodu.",DRAFT_CORRECTION_PENDING_REVIEW
+EIP-178,Do not invent reviewers; disclose combined roles.,In a single-person project one real person may explicitly perform multiple roles; fictional reviewers shall not be created.,2576,2576,W projekcie jednoosobowym jedna rzeczywista osoba może jawnie pełnić kilka ról. Nie wolno tworzyć fikcyjnych recenzentów.,DRAFT_CORRECTION_PENDING_REVIEW
+EIP-187,Use UTC for automatic report dates; local Europe/Warsaw display may be additional.,Automatic report dates use UTC; user-facing dates may additionally include Europe/Warsaw local time. Cross-section reconciliation U02 remains open.,1977,1977,Daty automatyczne raportów stosują UTC. Daty prezentowane użytkownikowi mogą dodatkowo zawierać czas lokalny `Europe/Warsaw`.,DRAFT_CORRECTION_PENDING_REVIEW
+EIP-191,Allow SUPERSEDED or DEPRECATED subject to lifecycle conditions; subsequent review occurs in a separate version cycle and must not change the approved baseline.,"An approved version may become SUPERSEDED only after effective replacement, or DEPRECATED following a formal withdrawal decision. Review of a subsequent version occurs in a separate cycle without changing the current approved version status.",2918,2547;2918;3068,"`SUPERSEDED` można nadać dopiero po skutecznym zastąpieniu. `DEPRECATED` wymaga formalnej decyzji o wycofywaniu. `ARCHIVED` nadaje się po zakończeniu okresu utrzymania lub gdy dokument ma wyłącznie wartość historyczną.
+---
+| `APPROVED`        | `IN REVIEW`, `SUPERSEDED`, `DEPRECATED` |
+---
+1. Przejście `APPROVED → IN REVIEW` nie może zmieniać statusu obowiązującej zatwierdzonej wersji. Przegląd kolejnej wersji odbywa się w odrębnym cyklu.",DRAFT_CORRECTION_PENDING_REVIEW
+EIP-200,"Use full review for MAJOR, changed-scope review for MINOR, simplified review for PATCH, with documented acceptance in every case.","Every formal version requires acceptance evidence: MAJOR requires full review, change scope, impact, compliance result and formal acceptance; MINOR requires changed-scope review, impact and formal acceptance; PATCH requires simplified review, correction description and documented acceptance.",2570,2570-2574,"Każda formalna wersja wymaga dowodu akceptacji:
+
+- MAJOR — pełny przegląd, zakres zmian, wpływ, wynik zgodności i formalna akceptacja.
+- MINOR — przegląd zmienionego zakresu, wpływ i formalna akceptacja.
+- PATCH — uproszczony przegląd, opis korekty i udokumentowana akceptacja.",DRAFT_CORRECTION_PENDING_REVIEW
+EIP-203,Preserve the ordered acceptance workflow from draft through external baseline record.,Preserve the ordered acceptance workflow: DRAFT content; draft revisions; IN REVIEW then PROPOSED; commit exact candidate content; read full commit SHA; review and acceptance by a real approver; external evidence containing SHA; administrative APPROVED status; record approval and effective dates; identify baseline in external record.,2943-2952,2943-2952,"1. przygotowanie treści jako `DRAFT`;
+2. kolejne rewizje oznaczone `draft_revision`;
+3. przejście do `IN REVIEW`, a następnie `PROPOSED`;
+4. zapisanie dokładnej treści kandydata w commicie;
+5. odczyt pełnego SHA tego commita;
+6. przegląd i akceptacja przez rzeczywistego approvera;
+7. utworzenie zewnętrznego dowodu zawierającego SHA;
+8. administracyjne oznaczenie wersji jako `APPROVED`;
+9. zapisanie daty akceptacji i wejścia w życie;
+10. wskazanie baseline’u w zewnętrznym rekordzie.",DRAFT_CORRECTION_PENDING_REVIEW
+EIP-206,Document ID shall be stable ASCII with class-dependent format; document owner assigns it.,"Document ID shall be stable ASCII, use a class-dependent format, be unique within HASIORNIK LABS and be assigned by the document owner.",1958,1958;2632-2637,"| `Document ID`        | stabilny tekst ASCII, format zależny od klasy dokumentu | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | unikalny; nadawany przez właściciela dokumentu       |
+---
+- jest nadawany raz;
+- pozostaje niezmienny przez cały cykl życia dokumentu;
+- jest unikalny w HASIORNIK LABS;
+- nie zmienia się przy zmianie nazwy repozytorium;
+- nie zmienia się przy przeniesieniu katalogu lub repozytorium;
+- nie jest automatycznie wyprowadzany z nazwy projektu;",DRAFT_CORRECTION_PENDING_REVIEW
+EIP-212,Review date shall be later than effective date.,"Review Date is conditional for periodically reviewed documents and must be later than Effective Date. If Effective Date is unavailable, chronology cannot be verified; no default date is inferred.",1971,1971,| `Review Date`        | ISO 8601                                                | C — dla dokumentów okresowo przeglądanych                                    | musi być późniejsza od `Effective Date`              |,DRAFT_CORRECTION_PENDING_REVIEW
+EIP-222,Formal reviewer must exist before formal approval; separate field timing requires qualification.,"For F-FORMAL, a real reviewer (person or team) shall exist before formal approval. Other profile designations follow H.4; conditional triggers remain subject to resolution.",1965,1965;2838;2576,"| `Reviewer`           | osoba lub zespół                                        | `F-FORMAL`: M przed akceptacją; `F-TECHNICAL`: C; pozostałe: O/N/A           | musi istnieć przed formalnym zatwierdzeniem          |
+---
+| `reviewer`            | M        | C           | O      | O      | C          |
+---
+W projekcie jednoosobowym jedna rzeczywista osoba może jawnie pełnić kilka ról. Nie wolno tworzyć fikcyjnych recenzentów.",DRAFT_CORRECTION_PENDING_REVIEW
+EIP-223,Formal approver is required at APPROVED; combined roles are permitted.,"For F-FORMAL, an authorized approver is required at APPROVED. One real person may explicitly combine roles in a single-person project. Other profile designations follow H.4.",1966,1966;2839;2576,"| `Approver`           | osoba uprawniona do akceptacji                          | `F-FORMAL`: M przy `APPROVED`; `F-TECHNICAL`: C; pozostałe: O/N/A            | może łączyć role w projekcie jednoosobowym           |
+---
+| `approver`            | M        | C           | C      | N/A    | C          |
+---
+W projekcie jednoosobowym jedna rzeczywista osoba może jawnie pełnić kilka ról. Nie wolno tworzyć fikcyjnych recenzentów.",DRAFT_CORRECTION_PENDING_REVIEW

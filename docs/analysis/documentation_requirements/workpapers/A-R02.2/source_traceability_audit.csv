@@ -1,0 +1,280 @@
+proposal_id,original_reference,reviewed_reference,additional_references,excerpt,excerpt_integrity,reference_action,semantic_status
+EIP-001,2830,2830,,| `document_id`         | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-002,2830,2830,,| `document_id`         | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-003,2830,2830,,| `document_id`         | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-004,2830,2830,,| `document_id`         | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-005,2830,2830,,| `document_id`         | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-006,2831,2831,,| `title`               | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-007,2831,2831,,| `title`               | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-008,2831,2831,,| `title`               | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-009,2831,2831,,| `title`               | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-010,2831,2831,,| `title`               | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-011,2832,2832,,| `document_type`       | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-012,2832,2832,,| `document_type`       | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-013,2832,2832,,| `document_type`       | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-014,2832,2832,,| `document_type`       | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-015,2832,2832,,| `document_type`       | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-016,2833,2833,,| `version`             | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-017,2833,2833,,| `version`             | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-018,2833,2833,,| `version`             | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-019,2833,2833,,| `version`             | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-020,2833,2833,,| `version`             | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-021,2834,2834,,| `document_status`     | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-022,2834,2834,,| `document_status`     | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-023,2834,2834,,| `document_status`     | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-024,2834,2834,,| `document_status`     | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-025,2834,2834,,| `document_status`     | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-026,2835,2835,,| `profile`             | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-027,2835,2835,,| `profile`             | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-028,2835,2835,,| `profile`             | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-029,2835,2835,,| `profile`             | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-030,2835,2835,,| `profile`             | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-031,2836,2836,,| `owner`               | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-032,2836,2836,,| `owner`               | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-033,2836,2836,,| `owner`               | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-034,2836,2836,,| `owner`               | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-035,2836,2836,,| `owner`               | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-036,2837,2837,,| `author`              | M        | C           | O      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-037,2837,2837,,| `author`              | M        | C           | O      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-038,2837,2837,,| `author`              | M        | C           | O      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-039,2837,2837,,| `author`              | M        | C           | O      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-040,2837,2837,,| `author`              | M        | C           | O      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-041,2838,2838,,| `reviewer`            | M        | C           | O      | O      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-042,2838,2838,,| `reviewer`            | M        | C           | O      | O      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-043,2838,2838,,| `reviewer`            | M        | C           | O      | O      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-044,2838,2838,,| `reviewer`            | M        | C           | O      | O      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-045,2838,2838,,| `reviewer`            | M        | C           | O      | O      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-046,2839,2839,,| `approver`            | M        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-047,2839,2839,,| `approver`            | M        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-048,2839,2839,,| `approver`            | M        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-049,2839,2839,,| `approver`            | M        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-050,2839,2839,,| `approver`            | M        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-051,2840,2840,,| `created_date`        | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-052,2840,2840,,| `created_date`        | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-053,2840,2840,,| `created_date`        | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-054,2840,2840,,| `created_date`        | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-055,2840,2840,,| `created_date`        | M        | C           | O      | N/A    | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-056,2841,2841,,| `last_updated_date`   | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-057,2841,2841,,| `last_updated_date`   | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-058,2841,2841,,| `last_updated_date`   | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-059,2841,2841,,| `last_updated_date`   | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-060,2841,2841,,| `last_updated_date`   | M        | M           | C      | O      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-061,2842,2842,,| `approval_date`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-062,2842,2842,,| `approval_date`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-063,2842,2842,,| `approval_date`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-064,2842,2842,,| `approval_date`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-065,2842,2842,,| `approval_date`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-066,2843,2843,,| `effective_date`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-067,2843,2843,,| `effective_date`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-068,2843,2843,,| `effective_date`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-069,2843,2843,,| `effective_date`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-070,2843,2843,,| `effective_date`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-071,2844,2844,,| `review_date`         | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-072,2844,2844,,| `review_date`         | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-073,2844,2844,,| `review_date`         | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-074,2844,2844,,| `review_date`         | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-075,2844,2844,,| `review_date`         | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-076,2845,2845,,| `language`            | M        | C           | C      | C      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-077,2845,2845,,| `language`            | M        | C           | C      | C      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-078,2845,2845,,| `language`            | M        | C           | C      | C      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-079,2845,2845,,| `language`            | M        | C           | C      | C      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-080,2845,2845,,| `language`            | M        | C           | C      | C      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-081,2846,2846,,| `reference_document`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-082,2846,2846,,| `reference_document`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-083,2846,2846,,| `reference_document`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-084,2846,2846,,| `reference_document`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-085,2846,2846,,| `reference_document`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-086,2847,2847,,| `supersedes`          | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-087,2847,2847,,| `supersedes`          | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-088,2847,2847,,| `supersedes`          | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-089,2847,2847,,| `supersedes`          | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-090,2847,2847,,| `supersedes`          | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-091,2848,2848,,| `superseded_by`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-092,2848,2848,,| `superseded_by`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-093,2848,2848,,| `superseded_by`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-094,2848,2848,,| `superseded_by`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-095,2848,2848,,| `superseded_by`       | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-096,2849,2849,,| `draft_revision`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-097,2849,2849,,| `draft_revision`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-098,2849,2849,,| `draft_revision`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-099,2849,2849,,| `draft_revision`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-100,2849,2849,,| `draft_revision`      | C        | C           | C      | N/A    | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-101,2850,2850,,| `translation_of`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-102,2850,2850,,| `translation_of`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-103,2850,2850,,| `translation_of`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-104,2850,2850,,| `translation_of`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-105,2850,2850,,| `translation_of`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-106,2851,2851,,| `translation_version` | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-107,2851,2851,,| `translation_version` | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-108,2851,2851,,| `translation_version` | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-109,2851,2851,,| `translation_version` | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-110,2851,2851,,| `translation_version` | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-111,2852,2852,,| `translation_status`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-112,2852,2852,,| `translation_status`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-113,2852,2852,,| `translation_status`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-114,2852,2852,,| `translation_status`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-115,2852,2852,,| `translation_status`  | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-116,2853,2853,,| `translation_date`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-117,2853,2853,,| `translation_date`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-118,2853,2853,,| `translation_date`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-119,2853,2853,,| `translation_date`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-120,2853,2853,,| `translation_date`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-121,2854,2854,,| `template_id`         | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-122,2854,2854,,| `template_id`         | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-123,2854,2854,,| `template_id`         | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-124,2854,2854,,| `template_id`         | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-125,2854,2854,,| `template_id`         | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-126,2855,2855,,| `template_version`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-127,2855,2855,,| `template_version`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-128,2855,2855,,| `template_version`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-129,2855,2855,,| `template_version`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-130,2855,2855,,| `template_version`    | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-131,2856,2856,,| `repository`          | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-132,2856,2856,,| `repository`          | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-133,2856,2856,,| `repository`          | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-134,2856,2856,,| `repository`          | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-135,2856,2856,,| `repository`          | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-136,2857,2857,,| `path`                | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-137,2857,2857,,| `path`                | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-138,2857,2857,,| `path`                | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-139,2857,2857,,| `path`                | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-140,2857,2857,,| `path`                | M        | M           | M      | M      | M          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-141,2858,2858,,| `approval_evidence`   | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-142,2858,2858,,| `approval_evidence`   | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-143,2858,2858,,| `approval_evidence`   | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-144,2858,2858,,| `approval_evidence`   | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-145,2858,2858,,| `approval_evidence`   | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-146,2859,2859,,| `project_code`        | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-147,2859,2859,,| `project_code`        | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-148,2859,2859,,| `project_code`        | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-149,2859,2859,,| `project_code`        | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-150,2859,2859,,| `project_code`        | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-151,2860,2860,,| `component_code`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-152,2860,2860,,| `component_code`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-153,2860,2860,,| `component_code`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-154,2860,2860,,| `component_code`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-155,2860,2860,,| `component_code`      | C        | C           | C      | C      | C          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-156,2521,2521,,"YAML jest źródłem referencyjnym formalnych metadanych tylko tam, gdzie profil i format dokumentu tego wymagają. W przypadku konfliktu pierwszeństwo ma wymagany format artefaktu.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-157,2521,2521,,"YAML jest źródłem referencyjnym formalnych metadanych tylko tam, gdzie profil i format dokumentu tego wymagają. W przypadku konfliktu pierwszeństwo ma wymagany format artefaktu.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-158,2626,2612-2626,2521;2909,"Tłumaczenie musi wskazywać:
+
+- `translation_of`;
+- `translation_version`;
+- `translation_status`;
+- `translation_date`.
+
+Status `OUTDATED` jest wymagany, gdy wersja tłumaczenia nie odpowiada aktualnej wersji dokumentu źródłowego.
+
+Instancja szablonu musi wskazywać:
+
+- `template_id`;
+- `template_version`.
+
+Informacje te mogą być przechowywane poza YAML, gdy profil dokumentu nie wymaga nagłówka YAML.",PASS,EXPANDED,PENDING_FULL_REVIEW
+EIP-159,3068,3068,,1. Przejście `APPROVED → IN REVIEW` nie może zmieniać statusu obowiązującej zatwierdzonej wersji. Przegląd kolejnej wersji odbywa się w odrębnym cyklu.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-160,3069,3069,2891-2896,"2. `draft_revision` po zatwierdzeniu wersji powinno być nieobecne, a nie zawierać tekstowej wartości `N/A`, ponieważ pole ma typ liczby całkowitej.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-161,3070,3070,,"3. Wymagane informacje profilu `F-ROOT` mogą być pozyskiwane z kontekstu repozytorium lub zewnętrznych metadanych, bez narzucania nagłówka YAML.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-162,2891,2891,,- numer zaczyna się od `1`;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-163,2892,2892,,- zwiększa się przy każdej kolejnej rewizji tej samej wersji roboczej;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-164,2893,2893,,- odrzucona rewizja zachowuje swój numer i status `REJECTED`;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-165,2894,2894,,- historyczne rewizje nie są nadpisywane;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-166,2896,2896,,- MAJOR.MINOR.PATCH pozostaje niezależnym numerem wersji formalnej.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-167,2824,2824,,"`approval_evidence` ma status `C`, nie `M`: jest wymagane tylko wtedy, gdy wersja została formalnie zaakceptowana.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-168,2907,2907,,"Tłumaczenie musi identyfikować dokument źródłowy, jego wersję, status synchronizacji i datę tłumaczenia.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-169,2928,2928,,- `SUPERSEDED` następuje dopiero po skutecznym zastąpieniu;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-170,2929,2929,,- `approval_date` i `effective_date` są niezależnymi zdarzeniami;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-171,2930,2930,,- status wersji i status aktualnie obowiązującego baseline’u są rozdzielone.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-172,2954,2954,2582-2591,"Nie występuje samoreferencja SHA. Historyczny dowód wskazuje commit zawierający zatwierdzoną treść, a administracyjna zmiana statusu nie unieważnia tego dowodu.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-173,2570,2570-2574,,"Każda formalna wersja wymaga dowodu akceptacji:
+
+- MAJOR — pełny przegląd, zakres zmian, wpływ, wynik zgodności i formalna akceptacja.
+- MINOR — przegląd zmienionego zakresu, wpływ i formalna akceptacja.
+- PATCH — uproszczony przegląd, opis korekty i udokumentowana akceptacja.",PASS,EXPANDED,PENDING_FULL_REVIEW
+EIP-174,2553,2553,,"- **MAJOR** — zmiana obowiązków, wymagań lub kryteriów zgodności; także dodanie, usunięcie albo zmiana wymagania obowiązkowego.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-175,2554,2554,,- **MINOR** — rozszerzenie bez nowych obowiązków i bez zmiany istniejących wymagań.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-176,2555,2555,,- **PATCH** — korekta bez zmiany znaczenia normatywnego.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-177,2578,2578,,"Administracyjna aktualizacja statusu, np. `SUPERSEDED`, nie jest zmianą treści zatwierdzonej wersji i nie tworzy nowej wersji merytorycznej.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-178,2576,2576,,W projekcie jednoosobowym jedna rzeczywista osoba może jawnie pełnić kilka ról. Nie wolno tworzyć fikcyjnych recenzentów.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-179,2619,2619,,"Status `OUTDATED` jest wymagany, gdy wersja tłumaczenia nie odpowiada aktualnej wersji dokumentu źródłowego.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-180,2621,2621-2626,,"Instancja szablonu musi wskazywać:
+
+- `template_id`;
+- `template_version`.
+
+Informacje te mogą być przechowywane poza YAML, gdy profil dokumentu nie wymaga nagłówka YAML.",PASS,EXPANDED,PENDING_FULL_REVIEW
+EIP-181,2634,2634,,- jest unikalny w HASIORNIK LABS;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-182,2633,2633,,- pozostaje niezmienny przez cały cykl życia dokumentu;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-183,2635,2635,,- nie zmienia się przy zmianie nazwy repozytorium;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-184,2636,2636,,- nie zmienia się przy przeniesieniu katalogu lub repozytorium;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-185,2637,2637,,- nie jest automatycznie wyprowadzany z nazwy projektu;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-186,2640,2640,,"Zmiana nazwy lub lokalizacji wymaga aktualizacji metadanych i rekordu zarządczego, ale nie zmiany ID. Potencjalne kolizje wykrywa się przez porównanie nowego ID z organizacyjnym rejestrem lub przeglądem właścicielskim. Rejestr nie jest implementowany w tym etapie.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-187,1977,1977,,Daty automatyczne raportów stosują UTC. Daty prezentowane użytkownikowi mogą dodatkowo zawierać czas lokalny `Europe/Warsaw`.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-188,2915,2915,,"| `DRAFT`           | `IN REVIEW`, `REJECTED`, `ARCHIVED`     |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-189,2916,2916,,"| `IN REVIEW`       | `DRAFT`, `PROPOSED`, `REJECTED`         |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-190,2917,2917,,"| `PROPOSED`        | `APPROVED`, `DRAFT`, `REJECTED`         |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-191,2918,2918,3068;2547;2928,"| `APPROVED`        | `IN REVIEW`, `SUPERSEDED`, `DEPRECATED` |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-192,2919,2919,,| `SUPERSEDED`      | `ARCHIVED`                              |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-193,2920,2920,,"| `DEPRECATED`      | `IN REVIEW`, `ARCHIVED`                 |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-194,2921,2921,,"| `REJECTED`        | `DRAFT`, `ARCHIVED`                     |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-195,2922,2922,,| `ARCHIVED`        | brak przejścia merytorycznego           |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-196,2593,2593-2602,,"Minimalny rekord zewnętrzny zawiera:
+
+- Document ID;
+- wersję;
+- identyfikację repozytorium;
+- ścieżkę;
+- pełny commit SHA;
+- datę akceptacji;
+- rzeczywistą osobę zatwierdzającą;
+- odniesienie do dowodu akceptacji.",PASS,EXPANDED,PENDING_FULL_REVIEW
+EIP-197,2547,2547,,`SUPERSEDED` można nadać dopiero po skutecznym zastąpieniu. `DEPRECATED` wymaga formalnej decyzji o wycofywaniu. `ARCHIVED` nadaje się po zakończeniu okresu utrzymania lub gdy dokument ma wyłącznie wartość historyczną.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-198,2640,2640,,"Zmiana nazwy lub lokalizacji wymaga aktualizacji metadanych i rekordu zarządczego, ale nie zmiany ID. Potencjalne kolizje wykrywa się przez porównanie nowego ID z organizacyjnym rejestrem lub przeglądem właścicielskim. Rejestr nie jest implementowany w tym etapie.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-199,2604,2604-2608,,"Rozróżnia się:
+
+- historię rewizji dokumentu;
+- historię Git;
+- zewnętrzny dowód akceptacji.",PASS,EXPANDED,PENDING_FULL_REVIEW
+EIP-200,2570,2570-2574,,"Każda formalna wersja wymaga dowodu akceptacji:
+
+- MAJOR — pełny przegląd, zakres zmian, wpływ, wynik zgodności i formalna akceptacja.
+- MINOR — przegląd zmienionego zakresu, wpływ i formalna akceptacja.
+- PATCH — uproszczony przegląd, opis korekty i udokumentowana akceptacja.",PASS,EXPANDED,PENDING_FULL_REVIEW
+EIP-201,2927,2927,,- `REJECTED` nie unieważnia poprzedniego baseline’u;,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-202,2936-2939,2936-2939,,"- metadane dokumentu — dokument i jego YAML, jeśli profil go wymaga;
+- bieżący status wersji — zewnętrzny rekord lifecycle;
+- formalna akceptacja — zewnętrzny dowód akceptacji;
+- aktualny baseline — zewnętrzny rekord wskazujący wersję i commit SHA.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-203,2943-2952,2943-2952,,"1. przygotowanie treści jako `DRAFT`;
+2. kolejne rewizje oznaczone `draft_revision`;
+3. przejście do `IN REVIEW`, a następnie `PROPOSED`;
+4. zapisanie dokładnej treści kandydata w commicie;
+5. odczyt pełnego SHA tego commita;
+6. przegląd i akceptacja przez rzeczywistego approvera;
+7. utworzenie zewnętrznego dowodu zawierającego SHA;
+8. administracyjne oznaczenie wersji jako `APPROVED`;
+9. zapisanie daty akceptacji i wejścia w życie;
+10. wskazanie baseline’u w zewnętrznym rekordzie.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-204,2901-2905,2901-2905,,"
+- `SYNCHRONIZED`;
+- `TRANSLATION PENDING`;
+- `OUTDATED`;
+- `NOT APPLICABLE`.",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-205,2638,2638,,- zachowuje powiązanie z projektem i komponentem przez stabilne kody.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-206,1958,1958,,"| `Document ID`        | stabilny tekst ASCII, format zależny od klasy dokumentu | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | unikalny; nadawany przez właściciela dokumentu       |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-207,1959,1959,,| `Title`              | tekst UTF-8                                             | M dla wszystkich profili                                                     | zgodny z tytułem dokumentu; aktualizuje Author/Owner |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-208,1960,1960,,| `Document Type`      | zamknięta wartość słownikowa                            | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | wartość z zatwierdzonego katalogu typów              |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-209,1963,1963,,| `Owner`              | osoba lub stabilny zespół                               | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | właściciel odpowiada za aktualność                   |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-210,1967,1967,,"| `Created Date`       | ISO 8601, `YYYY-MM-DD`                                  | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-TEMPLATE`: M                             | niezmienna po utworzeniu                             |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-211,1969,1969,,| `Approval Date`      | ISO 8601                                                | C — wymagane dla dokumentu zatwierdzonego                                    | nie może poprzedzać utworzenia                       |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-212,1971,1971,,| `Review Date`        | ISO 8601                                                | C — dla dokumentów okresowo przeglądanych                                    | musi być późniejsza od `Effective Date`              |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-213,1981,1981,,- `Document ID` nie zastępuje nazwy pliku.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-214,1982,1982,,- `Version` nie zastępuje numeru wersji produktu.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-215,1983,1983,,- `Owner` nie zastępuje `Repository Maintainer`.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-216,1984,1984,,- `Approval Date` nie zastępuje daty commita.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-217,1985,1985,,- `Reference Document` nie zastępuje linku do źródła.,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-218,2506,2506,,"| `language`            | BCP 47 string | np. `en`, `pl-PL`                                                                | autor                  |",PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-219,2510,2510,,| `repository`          | string        | identyfikator repozytorium                                                       | właściciel             |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-220,2511,2511,,| `path`                | string        | ścieżka w zatwierdzonym repozytorium                                             | autor                  |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-221,2872,2872,,| `last_updated_date` | date    | data ostatniej aktualizacji treści lub metadanych                                                       |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-222,1965,1965,2576;2838,| `Reviewer`           | osoba lub zespół                                        | `F-FORMAL`: M przed akceptacją; `F-TECHNICAL`: C; pozostałe: O/N/A           | musi istnieć przed formalnym zatwierdzeniem          |,PASS,RETAINED,PENDING_FULL_REVIEW
+EIP-223,1966,1966,2576;2839,| `Approver`           | osoba uprawniona do akceptacji                          | `F-FORMAL`: M przy `APPROVED`; `F-TECHNICAL`: C; pozostałe: O/N/A            | może łączyć role w projekcie jednoosobowym           |,PASS,RETAINED,PENDING_FULL_REVIEW

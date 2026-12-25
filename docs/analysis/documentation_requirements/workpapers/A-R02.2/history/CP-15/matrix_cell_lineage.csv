@@ -1,0 +1,156 @@
+proposal_id,group_id,field,profile,designation,source_line,condition,owner_decision,disposition,original_statement
+EIP-001,META-GROUP-01,document_id,F-FORMAL,M,2830,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires document_id.
+EIP-002,META-GROUP-01,document_id,F-TECHNICAL,C,2830,Formal management triggers the field.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires document_id when the applicable condition holds.
+EIP-003,META-GROUP-01,document_id,F-USER,O,2830,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER permits optional document_id.
+EIP-004,META-GROUP-01,document_id,F-ROOT,N/A,2830,,,MATRIX_TRANSCRIPTION_VERIFIED,document_id is not applicable under F-ROOT.
+EIP-005,META-GROUP-01,document_id,F-TEMPLATE,M,2830,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires document_id.
+EIP-006,META-GROUP-02,title,F-FORMAL,M,2831,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires title.
+EIP-007,META-GROUP-02,title,F-TECHNICAL,M,2831,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TECHNICAL requires title.
+EIP-008,META-GROUP-02,title,F-USER,M,2831,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER requires title.
+EIP-009,META-GROUP-02,title,F-ROOT,M,2831,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT requires title.
+EIP-010,META-GROUP-02,title,F-TEMPLATE,M,2831,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires title.
+EIP-011,META-GROUP-03,document_type,F-FORMAL,M,2832,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires document_type.
+EIP-012,META-GROUP-03,document_type,F-TECHNICAL,M,2832,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TECHNICAL requires document_type.
+EIP-013,META-GROUP-03,document_type,F-USER,C,2832,Matrix specifies C; field definition does not establish a complete applicability trigger.,WP01-D01,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-USER requires document_type when the applicable condition holds.
+EIP-014,META-GROUP-03,document_type,F-ROOT,O,2832,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT permits optional document_type.
+EIP-015,META-GROUP-03,document_type,F-TEMPLATE,M,2832,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires document_type.
+EIP-016,META-GROUP-04,version,F-FORMAL,M,2833,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires version.
+EIP-017,META-GROUP-04,version,F-TECHNICAL,C,2833,Formal management triggers the field.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires version when the applicable condition holds.
+EIP-018,META-GROUP-04,version,F-USER,O,2833,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER permits optional version.
+EIP-019,META-GROUP-04,version,F-ROOT,N/A,2833,,,MATRIX_TRANSCRIPTION_VERIFIED,version is not applicable under F-ROOT.
+EIP-020,META-GROUP-04,version,F-TEMPLATE,M,2833,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires version.
+EIP-021,META-GROUP-05,document_status,F-FORMAL,M,2834,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires document_status.
+EIP-022,META-GROUP-05,document_status,F-TECHNICAL,C,2834,Formal management triggers the field.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires document_status when the applicable condition holds.
+EIP-023,META-GROUP-05,document_status,F-USER,O,2834,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER permits optional document_status.
+EIP-024,META-GROUP-05,document_status,F-ROOT,N/A,2834,,,MATRIX_TRANSCRIPTION_VERIFIED,document_status is not applicable under F-ROOT.
+EIP-025,META-GROUP-05,document_status,F-TEMPLATE,M,2834,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires document_status.
+EIP-026,META-GROUP-06,profile,F-FORMAL,M,2835,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires profile.
+EIP-027,META-GROUP-06,profile,F-TECHNICAL,M,2835,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TECHNICAL requires profile.
+EIP-028,META-GROUP-06,profile,F-USER,M,2835,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER requires profile.
+EIP-029,META-GROUP-06,profile,F-ROOT,M,2835,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT requires profile.
+EIP-030,META-GROUP-06,profile,F-TEMPLATE,M,2835,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires profile.
+EIP-031,META-GROUP-07,owner,F-FORMAL,M,2836,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires owner.
+EIP-032,META-GROUP-07,owner,F-TECHNICAL,M,2836,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TECHNICAL requires owner.
+EIP-033,META-GROUP-07,owner,F-USER,C,2836,Matrix specifies C; field definition does not establish a complete applicability trigger.,WP01-D02,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-USER requires owner when the applicable condition holds.
+EIP-034,META-GROUP-07,owner,F-ROOT,O,2836,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT permits optional owner.
+EIP-035,META-GROUP-07,owner,F-TEMPLATE,M,2836,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires owner.
+EIP-036,META-GROUP-08,author,F-FORMAL,M,2837,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires author.
+EIP-037,META-GROUP-08,author,F-TECHNICAL,C,2837,Matrix specifies C; field definition does not establish a complete applicability trigger.,WP01-D03,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-TECHNICAL requires author when the applicable condition holds.
+EIP-038,META-GROUP-08,author,F-USER,O,2837,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER permits optional author.
+EIP-039,META-GROUP-08,author,F-ROOT,O,2837,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT permits optional author.
+EIP-040,META-GROUP-08,author,F-TEMPLATE,M,2837,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires author.
+EIP-041,META-GROUP-09,reviewer,F-FORMAL,M,2838,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires reviewer.
+EIP-042,META-GROUP-09,reviewer,F-TECHNICAL,C,2838,Formal approval requires review; exact separate reviewer-field trigger for this profile remains unspecified.,WP01-D04,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-TECHNICAL requires reviewer when the applicable condition holds.
+EIP-043,META-GROUP-09,reviewer,F-USER,O,2838,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER permits optional reviewer.
+EIP-044,META-GROUP-09,reviewer,F-ROOT,O,2838,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT permits optional reviewer.
+EIP-045,META-GROUP-09,reviewer,F-TEMPLATE,C,2838,Formal approval requires review; exact separate reviewer-field trigger for this profile remains unspecified.,WP01-D04,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-TEMPLATE requires reviewer when the applicable condition holds.
+EIP-046,META-GROUP-10,approver,F-FORMAL,M,2839,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires approver.
+EIP-047,META-GROUP-10,approver,F-TECHNICAL,C,2839,Formal acceptance requires a real authorized approver; no fictional identity. H.4 extends C to this profile. Earlier assignment before acceptance remains unspecified.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires approver when the applicable condition holds.
+EIP-048,META-GROUP-10,approver,F-USER,C,2839,Formal acceptance requires a real authorized approver; no fictional identity. H.4 extends C to this profile. Earlier assignment before acceptance remains unspecified.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires approver when the applicable condition holds.
+EIP-049,META-GROUP-10,approver,F-ROOT,N/A,2839,,,MATRIX_TRANSCRIPTION_VERIFIED,approver is not applicable under F-ROOT.
+EIP-050,META-GROUP-10,approver,F-TEMPLATE,C,2839,Formal acceptance requires a real authorized approver; no fictional identity. H.4 extends C to this profile. Earlier assignment before acceptance remains unspecified.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires approver when the applicable condition holds.
+EIP-051,META-GROUP-11,created_date,F-FORMAL,M,2840,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires created_date.
+EIP-052,META-GROUP-11,created_date,F-TECHNICAL,C,2840,Matrix specifies C; field definition does not establish a complete applicability trigger.,WP01-D05,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-TECHNICAL requires created_date when the applicable condition holds.
+EIP-053,META-GROUP-11,created_date,F-USER,O,2840,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER permits optional created_date.
+EIP-054,META-GROUP-11,created_date,F-ROOT,N/A,2840,,,MATRIX_TRANSCRIPTION_VERIFIED,created_date is not applicable under F-ROOT.
+EIP-055,META-GROUP-11,created_date,F-TEMPLATE,M,2840,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires created_date.
+EIP-056,META-GROUP-12,last_updated_date,F-FORMAL,M,2841,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires last_updated_date.
+EIP-057,META-GROUP-12,last_updated_date,F-TECHNICAL,M,2841,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TECHNICAL requires last_updated_date.
+EIP-058,META-GROUP-12,last_updated_date,F-USER,C,2841,Matrix specifies C; field definition does not establish a complete applicability trigger.,WP01-D06,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-USER requires last_updated_date when the applicable condition holds.
+EIP-059,META-GROUP-12,last_updated_date,F-ROOT,O,2841,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT permits optional last_updated_date.
+EIP-060,META-GROUP-12,last_updated_date,F-TEMPLATE,M,2841,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires last_updated_date.
+EIP-061,META-GROUP-13,approval_date,F-FORMAL,C,2842,Formal acceptance; do not require before acceptance.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires approval_date when the applicable condition holds.
+EIP-062,META-GROUP-13,approval_date,F-TECHNICAL,C,2842,Formal acceptance; do not require before acceptance.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires approval_date when the applicable condition holds.
+EIP-063,META-GROUP-13,approval_date,F-USER,C,2842,Formal acceptance; do not require before acceptance.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires approval_date when the applicable condition holds.
+EIP-064,META-GROUP-13,approval_date,F-ROOT,N/A,2842,,,MATRIX_TRANSCRIPTION_VERIFIED,approval_date is not applicable under F-ROOT.
+EIP-065,META-GROUP-13,approval_date,F-TEMPLATE,C,2842,Formal acceptance; do not require before acceptance.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires approval_date when the applicable condition holds.
+EIP-066,META-GROUP-14,effective_date,F-FORMAL,C,2843,Required for a specified effective date; normative baseline requires effective date before use. Approval and effectiveness are independent. Do not infer immediate effectiveness.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires effective_date when the applicable condition holds.
+EIP-067,META-GROUP-14,effective_date,F-TECHNICAL,C,2843,Required for a specified effective date; normative baseline requires effective date before use. Approval and effectiveness are independent. Do not infer immediate effectiveness.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires effective_date when the applicable condition holds.
+EIP-068,META-GROUP-14,effective_date,F-USER,C,2843,Required for a specified effective date; normative baseline requires effective date before use. Approval and effectiveness are independent. Do not infer immediate effectiveness.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires effective_date when the applicable condition holds.
+EIP-069,META-GROUP-14,effective_date,F-ROOT,N/A,2843,,,MATRIX_TRANSCRIPTION_VERIFIED,effective_date is not applicable under F-ROOT.
+EIP-070,META-GROUP-14,effective_date,F-TEMPLATE,C,2843,Required for a specified effective date; normative baseline requires effective date before use. Approval and effectiveness are independent. Do not infer immediate effectiveness.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires effective_date when the applicable condition holds.
+EIP-071,META-GROUP-15,review_date,F-FORMAL,C,2844,Periodic review trigger; H allows planned or completed review date.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires review_date when the applicable condition holds.
+EIP-072,META-GROUP-15,review_date,F-TECHNICAL,C,2844,Periodic review trigger; H allows planned or completed review date.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires review_date when the applicable condition holds.
+EIP-073,META-GROUP-15,review_date,F-USER,C,2844,Periodic review trigger; H allows planned or completed review date.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires review_date when the applicable condition holds.
+EIP-074,META-GROUP-15,review_date,F-ROOT,N/A,2844,,,MATRIX_TRANSCRIPTION_VERIFIED,review_date is not applicable under F-ROOT.
+EIP-075,META-GROUP-15,review_date,F-TEMPLATE,C,2844,Periodic review trigger; H allows planned or completed review date.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires review_date when the applicable condition holds.
+EIP-076,META-GROUP-16,language,F-FORMAL,M,2845,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires language.
+EIP-077,META-GROUP-16,language,F-TECHNICAL,C,2845,"BCP 47 defines value format, not presence trigger. F-ROOT context allowance does not establish trigger.",WP01-D07,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-TECHNICAL requires language when the applicable condition holds.
+EIP-078,META-GROUP-16,language,F-USER,C,2845,"BCP 47 defines value format, not presence trigger. F-ROOT context allowance does not establish trigger.",WP01-D07,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-USER requires language when the applicable condition holds.
+EIP-079,META-GROUP-16,language,F-ROOT,C,2845,"BCP 47 defines value format, not presence trigger. F-ROOT context allowance does not establish trigger.",WP01-D07,OWNER_APPROVED_B_TRIGGER_UNRESOLVED,F-ROOT requires language when the applicable condition holds.
+EIP-080,META-GROUP-16,language,F-TEMPLATE,M,2845,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires language.
+EIP-081,META-GROUP-17,reference_document,F-FORMAL,C,2846,Translation or dependent document; does not replace source link.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires reference_document when the applicable condition holds.
+EIP-082,META-GROUP-17,reference_document,F-TECHNICAL,C,2846,Translation or dependent document; does not replace source link.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires reference_document when the applicable condition holds.
+EIP-083,META-GROUP-17,reference_document,F-USER,C,2846,Translation or dependent document; does not replace source link.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires reference_document when the applicable condition holds.
+EIP-084,META-GROUP-17,reference_document,F-ROOT,C,2846,Translation or dependent document; does not replace source link.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires reference_document when the applicable condition holds.
+EIP-085,META-GROUP-17,reference_document,F-TEMPLATE,C,2846,Translation or dependent document; does not replace source link.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires reference_document when the applicable condition holds.
+EIP-086,META-GROUP-18,supersedes,F-FORMAL,C,2847,Replacement of previous version.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires supersedes when the applicable condition holds.
+EIP-087,META-GROUP-18,supersedes,F-TECHNICAL,C,2847,Replacement of previous version.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires supersedes when the applicable condition holds.
+EIP-088,META-GROUP-18,supersedes,F-USER,C,2847,Replacement of previous version.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires supersedes when the applicable condition holds.
+EIP-089,META-GROUP-18,supersedes,F-ROOT,N/A,2847,,,MATRIX_TRANSCRIPTION_VERIFIED,supersedes is not applicable under F-ROOT.
+EIP-090,META-GROUP-18,supersedes,F-TEMPLATE,C,2847,Replacement of previous version.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires supersedes when the applicable condition holds.
+EIP-091,META-GROUP-19,superseded_by,F-FORMAL,C,2848,Actual effective replacement.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires superseded_by when the applicable condition holds.
+EIP-092,META-GROUP-19,superseded_by,F-TECHNICAL,C,2848,Actual effective replacement.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires superseded_by when the applicable condition holds.
+EIP-093,META-GROUP-19,superseded_by,F-USER,C,2848,Actual effective replacement.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires superseded_by when the applicable condition holds.
+EIP-094,META-GROUP-19,superseded_by,F-ROOT,N/A,2848,,,MATRIX_TRANSCRIPTION_VERIFIED,superseded_by is not applicable under F-ROOT.
+EIP-095,META-GROUP-19,superseded_by,F-TEMPLATE,C,2848,Actual effective replacement.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires superseded_by when the applicable condition holds.
+EIP-096,META-GROUP-20,draft_revision,F-FORMAL,C,2849,Draft revision of same version; positive integer starting at 1; absent after approval.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires draft_revision when the applicable condition holds.
+EIP-097,META-GROUP-20,draft_revision,F-TECHNICAL,C,2849,Draft revision of same version; positive integer starting at 1; absent after approval.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires draft_revision when the applicable condition holds.
+EIP-098,META-GROUP-20,draft_revision,F-USER,C,2849,Draft revision of same version; positive integer starting at 1; absent after approval.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires draft_revision when the applicable condition holds.
+EIP-099,META-GROUP-20,draft_revision,F-ROOT,N/A,2849,,,MATRIX_TRANSCRIPTION_VERIFIED,draft_revision is not applicable under F-ROOT.
+EIP-100,META-GROUP-20,draft_revision,F-TEMPLATE,C,2849,Draft revision of same version; positive integer starting at 1; absent after approval.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires draft_revision when the applicable condition holds.
+EIP-101,META-GROUP-21,translation_of,F-FORMAL,C,2850,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires translation_of when the applicable condition holds.
+EIP-102,META-GROUP-21,translation_of,F-TECHNICAL,C,2850,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires translation_of when the applicable condition holds.
+EIP-103,META-GROUP-21,translation_of,F-USER,C,2850,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires translation_of when the applicable condition holds.
+EIP-104,META-GROUP-21,translation_of,F-ROOT,C,2850,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires translation_of when the applicable condition holds.
+EIP-105,META-GROUP-21,translation_of,F-TEMPLATE,C,2850,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires translation_of when the applicable condition holds.
+EIP-106,META-GROUP-22,translation_version,F-FORMAL,C,2851,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires translation_version when the applicable condition holds.
+EIP-107,META-GROUP-22,translation_version,F-TECHNICAL,C,2851,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires translation_version when the applicable condition holds.
+EIP-108,META-GROUP-22,translation_version,F-USER,C,2851,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires translation_version when the applicable condition holds.
+EIP-109,META-GROUP-22,translation_version,F-ROOT,C,2851,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires translation_version when the applicable condition holds.
+EIP-110,META-GROUP-22,translation_version,F-TEMPLATE,C,2851,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires translation_version when the applicable condition holds.
+EIP-111,META-GROUP-23,translation_status,F-FORMAL,C,2852,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires translation_status when the applicable condition holds.
+EIP-112,META-GROUP-23,translation_status,F-TECHNICAL,C,2852,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires translation_status when the applicable condition holds.
+EIP-113,META-GROUP-23,translation_status,F-USER,C,2852,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires translation_status when the applicable condition holds.
+EIP-114,META-GROUP-23,translation_status,F-ROOT,C,2852,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires translation_status when the applicable condition holds.
+EIP-115,META-GROUP-23,translation_status,F-TEMPLATE,C,2852,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires translation_status when the applicable condition holds.
+EIP-116,META-GROUP-24,translation_date,F-FORMAL,C,2853,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires translation_date when the applicable condition holds.
+EIP-117,META-GROUP-24,translation_date,F-TECHNICAL,C,2853,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires translation_date when the applicable condition holds.
+EIP-118,META-GROUP-24,translation_date,F-USER,C,2853,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires translation_date when the applicable condition holds.
+EIP-119,META-GROUP-24,translation_date,F-ROOT,C,2853,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires translation_date when the applicable condition holds.
+EIP-120,META-GROUP-24,translation_date,F-TEMPLATE,C,2853,Translation or synchronized localization; F-ROOT may use external metadata.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires translation_date when the applicable condition holds.
+EIP-121,META-GROUP-25,template_id,F-FORMAL,C,2854,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires template_id when the applicable condition holds.
+EIP-122,META-GROUP-25,template_id,F-TECHNICAL,C,2854,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires template_id when the applicable condition holds.
+EIP-123,META-GROUP-25,template_id,F-USER,C,2854,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires template_id when the applicable condition holds.
+EIP-124,META-GROUP-25,template_id,F-ROOT,C,2854,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires template_id when the applicable condition holds.
+EIP-125,META-GROUP-25,template_id,F-TEMPLATE,C,2854,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires template_id when the applicable condition holds.
+EIP-126,META-GROUP-26,template_version,F-FORMAL,C,2855,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires template_version when the applicable condition holds.
+EIP-127,META-GROUP-26,template_version,F-TECHNICAL,C,2855,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires template_version when the applicable condition holds.
+EIP-128,META-GROUP-26,template_version,F-USER,C,2855,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires template_version when the applicable condition holds.
+EIP-129,META-GROUP-26,template_version,F-ROOT,C,2855,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires template_version when the applicable condition holds.
+EIP-130,META-GROUP-26,template_version,F-TEMPLATE,C,2855,Instance of central template; external representation allowed when YAML not required.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires template_version when the applicable condition holds.
+EIP-131,META-GROUP-27,repository,F-FORMAL,M,2856,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires repository.
+EIP-132,META-GROUP-27,repository,F-TECHNICAL,M,2856,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TECHNICAL requires repository.
+EIP-133,META-GROUP-27,repository,F-USER,M,2856,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER requires repository.
+EIP-134,META-GROUP-27,repository,F-ROOT,M,2856,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT requires repository.
+EIP-135,META-GROUP-27,repository,F-TEMPLATE,M,2856,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires repository.
+EIP-136,META-GROUP-28,path,F-FORMAL,M,2857,,,MATRIX_TRANSCRIPTION_VERIFIED,F-FORMAL requires path.
+EIP-137,META-GROUP-28,path,F-TECHNICAL,M,2857,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TECHNICAL requires path.
+EIP-138,META-GROUP-28,path,F-USER,M,2857,,,MATRIX_TRANSCRIPTION_VERIFIED,F-USER requires path.
+EIP-139,META-GROUP-28,path,F-ROOT,M,2857,,,MATRIX_TRANSCRIPTION_VERIFIED,F-ROOT requires path.
+EIP-140,META-GROUP-28,path,F-TEMPLATE,M,2857,,,MATRIX_TRANSCRIPTION_VERIFIED,F-TEMPLATE requires path.
+EIP-141,META-GROUP-29,approval_evidence,F-FORMAL,C,2858,Formal acceptance; external evidence reference.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires approval_evidence when the applicable condition holds.
+EIP-142,META-GROUP-29,approval_evidence,F-TECHNICAL,C,2858,Formal acceptance; external evidence reference.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires approval_evidence when the applicable condition holds.
+EIP-143,META-GROUP-29,approval_evidence,F-USER,C,2858,Formal acceptance; external evidence reference.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires approval_evidence when the applicable condition holds.
+EIP-144,META-GROUP-29,approval_evidence,F-ROOT,C,2858,Formal acceptance; external evidence reference.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires approval_evidence when the applicable condition holds.
+EIP-145,META-GROUP-29,approval_evidence,F-TEMPLATE,C,2858,Formal acceptance; external evidence reference.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires approval_evidence when the applicable condition holds.
+EIP-146,META-GROUP-30,project_code,F-FORMAL,C,2859,Specific project scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires project_code when the applicable condition holds.
+EIP-147,META-GROUP-30,project_code,F-TECHNICAL,C,2859,Specific project scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires project_code when the applicable condition holds.
+EIP-148,META-GROUP-30,project_code,F-USER,C,2859,Specific project scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires project_code when the applicable condition holds.
+EIP-149,META-GROUP-30,project_code,F-ROOT,C,2859,Specific project scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires project_code when the applicable condition holds.
+EIP-150,META-GROUP-30,project_code,F-TEMPLATE,C,2859,Specific project scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires project_code when the applicable condition holds.
+EIP-151,META-GROUP-31,component_code,F-FORMAL,C,2860,Specific component scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-FORMAL requires component_code when the applicable condition holds.
+EIP-152,META-GROUP-31,component_code,F-TECHNICAL,C,2860,Specific component scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TECHNICAL requires component_code when the applicable condition holds.
+EIP-153,META-GROUP-31,component_code,F-USER,C,2860,Specific component scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-USER requires component_code when the applicable condition holds.
+EIP-154,META-GROUP-31,component_code,F-ROOT,C,2860,Specific component scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-ROOT requires component_code when the applicable condition holds.
+EIP-155,META-GROUP-31,component_code,F-TEMPLATE,C,2860,Specific component scope.,,SOURCE_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING,F-TEMPLATE requires component_code when the applicable condition holds.

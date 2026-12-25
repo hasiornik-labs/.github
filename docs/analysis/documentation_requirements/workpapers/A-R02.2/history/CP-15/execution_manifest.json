@@ -1,0 +1,10 @@
+{
+  "status": "IN_PROGRESS",
+  "matrix_cells": 155,
+  "field_groups": 31,
+  "narrative_proposals": 68,
+  "proposed_containments": 8,
+  "provisional_units": 91,
+  "import_authorized": false,
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0"
+}

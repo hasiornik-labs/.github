@@ -1,0 +1,125 @@
+proposal_id,statement,reference,source_excerpt,source_semantic_result,review_note,cross_register_status
+EIP-156,Use YAML as the canonical metadata source only where the profile and artifact format require it.,2521,"YAML jest źródłem referencyjnym formalnych metadanych tylko tam, gdzie profil i format dokumentu tego wymagają. W przypadku konfliktu pierwszeństwo ma wymagany format artefaktu.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-157,Preserve the required artifact format when it conflicts with YAML.,2521,"YAML jest źródłem referencyjnym formalnych metadanych tylko tam, gdzie profil i format dokumentu tego wymagają. W przypadku konfliktu pierwszeństwo ma wymagany format artefaktu.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-158,Allow template and translation metadata outside YAML when the profile does not require YAML.,2612-2626,"Tłumaczenie musi wskazywać:
+
+- `translation_of`;
+- `translation_version`;
+- `translation_status`;
+- `translation_date`.
+
+Status `OUTDATED` jest wymagany, gdy wersja tłumaczenia nie odpowiada aktualnej wersji dokumentu źródłowego.
+
+Instancja szablonu musi wskazywać:
+
+- `template_id`;
+- `template_version`.
+
+Informacje te mogą być przechowywane poza YAML, gdy profil dokumentu nie wymaga nagłówka YAML.",QUALIFICATION_REQUIRED,2626 explicitly covers template instances; translation representation requires separate support from 2521 and 2612–2619. Split or qualify.,NOT_FULLY_VERIFIED
+EIP-159,Keep the approved version unchanged when a subsequent version enters review.,3068,1. Przejście `APPROVED → IN REVIEW` nie może zmieniać statusu obowiązującej zatwierdzonej wersji. Przegląd kolejnej wersji odbywa się w odrębnym cyklu.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-160,Omit draft_revision after approval.,3069,"2. `draft_revision` po zatwierdzeniu wersji powinno być nieobecne, a nie zawierać tekstowej wartości `N/A`, ponieważ pole ma typ liczby całkowitej.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-161,Allow required F-ROOT information from repository context or external metadata without mandating YAML.,3070,"3. Wymagane informacje profilu `F-ROOT` mogą być pozyskiwane z kontekstu repozytorium lub zewnętrznych metadanych, bez narzucania nagłówka YAML.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-162,Start draft_revision at 1.,2891,- numer zaczyna się od `1`;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-163,Increment draft_revision for each revision of the same draft version.,2892,- zwiększa się przy każdej kolejnej rewizji tej samej wersji roboczej;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-164,Preserve the number and REJECTED status of rejected revisions.,2893,- odrzucona rewizja zachowuje swój numer i status `REJECTED`;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-165,Do not overwrite historical revisions.,2894,- historyczne rewizje nie są nadpisywane;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-166,Keep formal version numbering independent of draft_revision.,2896,- MAJOR.MINOR.PATCH pozostaje niezależnym numerem wersji formalnej.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-167,Require approval_evidence only after formal acceptance.,2824,"`approval_evidence` ma status `C`, nie `M`: jest wymagane tylko wtedy, gdy wersja została formalnie zaakceptowana.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-168,"Identify source document, source version, synchronization status and translation date.",2907,"Tłumaczenie musi identyfikować dokument źródłowy, jego wersję, status synchronizacji i datę tłumaczenia.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-169,Mark a version SUPERSEDED only after effective replacement.,2928,- `SUPERSEDED` następuje dopiero po skutecznym zastąpieniu;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-170,Treat approval and effective dates as independent events.,2929,- `approval_date` i `effective_date` są niezależnymi zdarzeniami;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-171,Distinguish version status from current baseline status.,2930,- status wersji i status aktualnie obowiązującego baseline’u są rozdzielone.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-172,Keep the acceptance SHA external and avoid self-reference.,2954,"Nie występuje samoreferencja SHA. Historyczny dowód wskazuje commit zawierający zatwierdzoną treść, a administracyjna zmiana statusu nie unieważnia tego dowodu.",QUALIFICATION_REQUIRED,Add explicit external evidence and administrative status update does not invalidate historical proof; see 2582 and 2954.,NOT_FULLY_VERIFIED
+EIP-173,Require documented acceptance for every formal version.,2570-2574,"Każda formalna wersja wymaga dowodu akceptacji:
+
+- MAJOR — pełny przegląd, zakres zmian, wpływ, wynik zgodności i formalna akceptacja.
+- MINOR — przegląd zmienionego zakresu, wpływ i formalna akceptacja.
+- PATCH — uproszczony przegląd, opis korekty i udokumentowana akceptacja.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-174,"Use MAJOR for any change to obligations, requirements or compliance criteria, including addition, removal or change of mandatory requirements.",2553,"- **MAJOR** — zmiana obowiązków, wymagań lub kryteriów zgodności; także dodanie, usunięcie albo zmiana wymagania obowiązkowego.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-175,Use MINOR for extensions without new obligations or changed requirements.,2554,- **MINOR** — rozszerzenie bez nowych obowiązków i bez zmiany istniejących wymagań.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-176,Use PATCH only for corrections without normative meaning changes.,2555,- **PATCH** — korekta bez zmiany znaczenia normatywnego.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-177,Do not create a new substantive version solely for administrative status updates.,2578,"Administracyjna aktualizacja statusu, np. `SUPERSEDED`, nie jest zmianą treści zatwierdzonej wersji i nie tworzy nowej wersji merytorycznej.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-178,Do not invent reviewers; disclose combined roles.,2576,W projekcie jednoosobowym jedna rzeczywista osoba może jawnie pełnić kilka ról. Nie wolno tworzyć fikcyjnych recenzentów.,QUALIFICATION_REQUIRED,Combined roles expressly permitted in single-person projects; retain scope and actual person requirement.,NOT_FULLY_VERIFIED
+EIP-179,Mark translations OUTDATED when their source version differs from the current source.,2619,"Status `OUTDATED` jest wymagany, gdy wersja tłumaczenia nie odpowiada aktualnej wersji dokumentu źródłowego.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-180,Identify template_id and template_version for template instances.,2621-2626,"Instancja szablonu musi wskazywać:
+
+- `template_id`;
+- `template_version`.
+
+Informacje te mogą być przechowywane poza YAML, gdy profil dokumentu nie wymaga nagłówka YAML.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-181,Ensure organization-wide Document ID uniqueness.,2634,- jest unikalny w HASIORNIK LABS;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-182,Keep Document ID stable throughout its lifecycle.,2633,- pozostaje niezmienny przez cały cykl życia dokumentu;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-183,Keep Document ID unchanged when a repository is renamed.,2635,- nie zmienia się przy zmianie nazwy repozytorium;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-184,Keep Document ID unchanged when a document is relocated.,2636,- nie zmienia się przy przeniesieniu katalogu lub repozytorium;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-185,Do not derive Document ID automatically from project name.,2637,- nie jest automatycznie wyprowadzany z nazwy projektu;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-186,Check potential ID collisions against the organization register or owner review.,2640,"Zmiana nazwy lub lokalizacji wymaga aktualizacji metadanych i rekordu zarządczego, ale nie zmiany ID. Potencjalne kolizje wykrywa się przez porównanie nowego ID z organizacyjnym rejestrem lub przeglądem właścicielskim. Rejestr nie jest implementowany w tym etapie.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-187,Use UTC for automatic report dates; local Europe/Warsaw display may be additional.,1977,Daty automatyczne raportów stosują UTC. Daty prezentowane użytkownikowi mogą dodatkowo zawierać czas lokalny `Europe/Warsaw`.,QUALIFICATION_REQUIRED,Source supports UTC; U02 cross-section reconciliation remains open.,NOT_FULLY_VERIFIED
+EIP-188,"Apply the source transition rule: `DRAFT` -> `IN REVIEW`, `REJECTED`, `ARCHIVED`",2915,"| `DRAFT`           | `IN REVIEW`, `REJECTED`, `ARCHIVED`     |",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-189,"Apply the source transition rule: `IN REVIEW` -> `DRAFT`, `PROPOSED`, `REJECTED`",2916,"| `IN REVIEW`       | `DRAFT`, `PROPOSED`, `REJECTED`         |",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-190,"Apply the source transition rule: `PROPOSED` -> `APPROVED`, `DRAFT`, `REJECTED`",2917,"| `PROPOSED`        | `APPROVED`, `DRAFT`, `REJECTED`         |",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-191,Allow SUPERSEDED or DEPRECATED subject to lifecycle conditions; subsequent review occurs in a separate version cycle and must not change the approved baseline.,2918,"| `APPROVED`        | `IN REVIEW`, `SUPERSEDED`, `DEPRECATED` |",QUALIFICATION_REQUIRED,I.2 overrides literal transition; distinguish next version cycle and effective replacement/withdrawal conditions.,NOT_FULLY_VERIFIED
+EIP-192,Apply the source transition rule: `SUPERSEDED` -> `ARCHIVED`,2919,| `SUPERSEDED`      | `ARCHIVED`                              |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-193,"Apply the source transition rule: `DEPRECATED` -> `IN REVIEW`, `ARCHIVED`",2920,"| `DEPRECATED`      | `IN REVIEW`, `ARCHIVED`                 |",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-194,"Apply the source transition rule: `REJECTED` -> `DRAFT`, `ARCHIVED`",2921,"| `REJECTED`        | `DRAFT`, `ARCHIVED`                     |",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-195,ARCHIVED has no substantive transition.,2922,| `ARCHIVED`        | brak przejścia merytorycznego           |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-196,"Record external traceability with Document ID, version, repository, path, full commit SHA, approval date, actual approver and evidence reference.",2593-2602,"Minimalny rekord zewnętrzny zawiera:
+
+- Document ID;
+- wersję;
+- identyfikację repozytorium;
+- ścieżkę;
+- pełny commit SHA;
+- datę akceptacji;
+- rzeczywistą osobę zatwierdzającą;
+- odniesienie do dowodu akceptacji.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-197,Require formal withdrawal decision before DEPRECATED.,2547,`SUPERSEDED` można nadać dopiero po skutecznym zastąpieniu. `DEPRECATED` wymaga formalnej decyzji o wycofywaniu. `ARCHIVED` nadaje się po zakończeniu okresu utrzymania lub gdy dokument ma wyłącznie wartość historyczną.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-198,Update metadata and governance record after rename or relocation without changing ID.,2640,"Zmiana nazwy lub lokalizacji wymaga aktualizacji metadanych i rekordu zarządczego, ale nie zmiany ID. Potencjalne kolizje wykrywa się przez porównanie nowego ID z organizacyjnym rejestrem lub przeglądem właścicielskim. Rejestr nie jest implementowany w tym etapie.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-199,"Distinguish revision history, Git history and external approval evidence.",2604-2608,"Rozróżnia się:
+
+- historię rewizji dokumentu;
+- historię Git;
+- zewnętrzny dowód akceptacji.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-200,"Use full review for MAJOR, changed-scope review for MINOR, simplified review for PATCH, with documented acceptance in every case.",2570-2574,"Każda formalna wersja wymaga dowodu akceptacji:
+
+- MAJOR — pełny przegląd, zakres zmian, wpływ, wynik zgodności i formalna akceptacja.
+- MINOR — przegląd zmienionego zakresu, wpływ i formalna akceptacja.
+- PATCH — uproszczony przegląd, opis korekty i udokumentowana akceptacja.",QUALIFICATION_REQUIRED,"Missing MAJOR change scope, impact and conformity result; MINOR impact; PATCH correction description. Retain all evidence obligations.",NOT_FULLY_VERIFIED
+EIP-201,A rejected version does not invalidate the preceding approved baseline.,2927,- `REJECTED` nie unieważnia poprzedniego baseline’u;,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-202,"Distinguish reference authorities for metadata, current version status, formal acceptance and current baseline.",2936-2939,"- metadane dokumentu — dokument i jego YAML, jeśli profil go wymaga;
+- bieżący status wersji — zewnętrzny rekord lifecycle;
+- formalna akceptacja — zewnętrzny dowód akceptacji;
+- aktualny baseline — zewnętrzny rekord wskazujący wersję i commit SHA.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-203,Preserve the ordered acceptance workflow from draft through external baseline record.,2943-2952,"1. przygotowanie treści jako `DRAFT`;
+2. kolejne rewizje oznaczone `draft_revision`;
+3. przejście do `IN REVIEW`, a następnie `PROPOSED`;
+4. zapisanie dokładnej treści kandydata w commicie;
+5. odczyt pełnego SHA tego commita;
+6. przegląd i akceptacja przez rzeczywistego approvera;
+7. utworzenie zewnętrznego dowodu zawierającego SHA;
+8. administracyjne oznaczenie wersji jako `APPROVED`;
+9. zapisanie daty akceptacji i wejścia w życie;
+10. wskazanie baseline’u w zewnętrznym rekordzie.",QUALIFICATION_REQUIRED,"Compound workflow; enumerate all ten steps as acceptance evidence, not merely a generic ordering statement.",NOT_FULLY_VERIFIED
+EIP-204,"Use the approved translation status vocabulary SYNCHRONIZED, TRANSLATION PENDING, OUTDATED, NOT APPLICABLE.",2901-2905,"
+- `SYNCHRONIZED`;
+- `TRANSLATION PENDING`;
+- `OUTDATED`;
+- `NOT APPLICABLE`.",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-205,Preserve project and component linkage through stable codes.,2638,- zachowuje powiązanie z projektem i komponentem przez stabilne kody.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-206,Document ID shall be stable ASCII with class-dependent format; document owner assigns it.,1958,"| `Document ID`        | stabilny tekst ASCII, format zależny od klasy dokumentu | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | unikalny; nadawany przez właściciela dokumentu       |",QUALIFICATION_REQUIRED,Uniqueness is separately covered by EIP-181; stable ID overlaps EIP-182. Preserve assignment and ASCII/class format.,NOT_FULLY_VERIFIED
+EIP-207,Title shall be UTF-8 and match the document title; author or owner updates it.,1959,| `Title`              | tekst UTF-8                                             | M dla wszystkich profili                                                     | zgodny z tytułem dokumentu; aktualizuje Author/Owner |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-208,Document type shall use the approved closed type catalog.,1960,| `Document Type`      | zamknięta wartość słownikowa                            | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | wartość z zatwierdzonego katalogu typów              |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-209,Document owner is responsible for currency.,1963,| `Owner`              | osoba lub stabilny zespół                               | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | właściciel odpowiada za aktualność                   |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-210,Created date shall use ISO 8601 YYYY-MM-DD and remain unchanged after creation.,1967,"| `Created Date`       | ISO 8601, `YYYY-MM-DD`                                  | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-TEMPLATE`: M                             | niezmienna po utworzeniu                             |",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-211,Approval date shall not precede creation.,1969,| `Approval Date`      | ISO 8601                                                | C — wymagane dla dokumentu zatwierdzonego                                    | nie może poprzedzać utworzenia                       |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-212,Review date shall be later than effective date.,1971,| `Review Date`        | ISO 8601                                                | C — dla dokumentów okresowo przeglądanych                                    | musi być późniejsza od `Effective Date`              |,QUALIFICATION_REQUIRED,"Chronology supported; applicability where effective date exists needs clarification, do not invent a default date.",NOT_FULLY_VERIFIED
+EIP-213,Document ID does not replace filename.,1981,- `Document ID` nie zastępuje nazwy pliku.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-214,Document version does not replace product version.,1982,- `Version` nie zastępuje numeru wersji produktu.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-215,Document owner does not replace repository maintainer.,1983,- `Owner` nie zastępuje `Repository Maintainer`.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-216,Approval date does not replace commit date.,1984,- `Approval Date` nie zastępuje daty commita.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-217,Reference document does not replace source link.,1985,- `Reference Document` nie zastępuje linku do źródła.,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-218,Language value shall use BCP 47; presence condition remains separate.,2506,"| `language`            | BCP 47 string | np. `en`, `pl-PL`                                                                | autor                  |",SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-219,Repository metadata identifies the repository.,2510,| `repository`          | string        | identyfikator repozytorium                                                       | właściciel             |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-220,Path metadata identifies the path in the approved repository.,2511,| `path`                | string        | ścieżka w zatwierdzonym repozytorium                                             | autor                  |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-221,Last updated date records the latest content or metadata update.,2872,| `last_updated_date` | date    | data ostatniej aktualizacji treści lub metadanych                                                       |,SUPPORTED_AS_STATED,Statement is supported by cited text; completeness and cross-register uniqueness are separate checks.,NOT_FULLY_VERIFIED
+EIP-222,Formal reviewer must exist before formal approval; separate field timing requires qualification.,1965,| `Reviewer`           | osoba lub zespół                                        | `F-FORMAL`: M przed akceptacją; `F-TECHNICAL`: C; pozostałe: O/N/A           | musi istnieć przed formalnym zatwierdzeniem          |,QUALIFICATION_REQUIRED,E.3 timing applies to formal review; H.4 final profile designations govern. Do not infer universal reviewer presence.,NOT_FULLY_VERIFIED
+EIP-223,Formal approver is required at APPROVED; combined roles are permitted.,1966,| `Approver`           | osoba uprawniona do akceptacji                          | `F-FORMAL`: M przy `APPROVED`; `F-TECHNICAL`: C; pozostałe: O/N/A            | może łączyć role w projekcie jednoosobowym           |,QUALIFICATION_REQUIRED,E.3 timing applies to F-FORMAL; H.4 supersedes earlier profile designations; do not extend to all profiles.,NOT_FULLY_VERIFIED

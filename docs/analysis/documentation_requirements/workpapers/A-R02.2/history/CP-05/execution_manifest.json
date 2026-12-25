@@ -1,0 +1,13 @@
+{
+  "status": "PARTIAL_ANALYTICAL_CHECKPOINT",
+  "proposals": 205,
+  "historical_records": 218,
+  "pair_comparisons": 44690,
+  "conditional_cells": 90,
+  "predicate_status": {
+    "GENERAL_TRIGGER_SUPPORTED_PROFILE_SEMANTICS_PENDING": 80,
+    "OWNER_INTERPRETATION_REQUIRED": 10
+  },
+  "register_baseline": "19e9209",
+  "import_status": "NOT_AUTHORIZED"
+}

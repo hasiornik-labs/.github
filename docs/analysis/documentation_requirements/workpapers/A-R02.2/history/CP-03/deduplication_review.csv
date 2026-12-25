@@ -1,0 +1,8 @@
+proposal,related,disposition,rationale,source_lines,status
+EIP-159,EIP-191,RETAIN_DISTINCT,159 protects approved baseline; 191 governs permitted lifecycle transitions.,2918;3068,PROPOSED_NO_IMPORT
+EIP-167,matrix,SHARED_PREDICATE,All five approval_evidence cells use formal acceptance trigger; retain profile applicability separately.,2824;2858;2875,PROPOSED_NO_IMPORT
+EIP-168,matrix,COMPOSITE_RULE,Translation identification combines four distinct fields; retain field applicability and link composite obligation.,2907-2909,PROPOSED_NO_IMPORT
+EIP-180,matrix,COMPOSITE_RULE,Template instance identification combines two fields; retain profile applicability.,2489;2621-2626,PROPOSED_NO_IMPORT
+EIP-183,EIP-182,SPECIALIZATION,Repository rename is explicit instance of stable ID; preserve source trace.,2633-2635,PROPOSED_NO_IMPORT
+EIP-184,EIP-182,SPECIALIZATION,Relocation is explicit instance of stable ID; preserve source trace.,2633-2636,PROPOSED_NO_IMPORT
+EIP-200,EIP-173,SPECIALIZATION,Review scope differs by version class; general acceptance rule remains.,2570-2574,PROPOSED_NO_IMPORT

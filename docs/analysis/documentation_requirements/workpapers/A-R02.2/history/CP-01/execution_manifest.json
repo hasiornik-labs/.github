@@ -1,0 +1,12 @@
+{
+  "status": "IN_PROGRESS",
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "matrix_cells_verified": 155,
+  "inventory_blocks": 87,
+  "proposals": 200,
+  "historical_candidates_retrieved": 7,
+  "conditional_predicates_verified": 0,
+  "archive_commit": "19e9209",
+  "repository_modified": false,
+  "import_authorized": false
+}

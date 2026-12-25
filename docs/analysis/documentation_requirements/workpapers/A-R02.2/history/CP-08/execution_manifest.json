@@ -1,0 +1,9 @@
+{
+  "checkpoint": 8,
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "matrix_classifications_checked": 155,
+  "potential_coverage_gaps": 18,
+  "existing_proposals": 205,
+  "import_authorized": false,
+  "full_semantic_review_complete": false
+}

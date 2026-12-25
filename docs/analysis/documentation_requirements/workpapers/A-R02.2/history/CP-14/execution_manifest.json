@@ -1,0 +1,10 @@
+{
+  "owner_decisions": 7,
+  "affected_cells": 10,
+  "conditional_cells_verified_against_matrix": 90,
+  "proposals": 223,
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "import_authorized": false,
+  "repository_modified": false,
+  "semantic_review": "PENDING"
+}

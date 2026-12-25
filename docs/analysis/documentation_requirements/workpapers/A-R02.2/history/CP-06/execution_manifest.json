@@ -1,0 +1,10 @@
+{
+  "checkpoint": 6,
+  "status": "PARTIAL",
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "historical_register_commit": "19e9209",
+  "owner_questions": 10,
+  "reviewed_proposals": 11,
+  "reviewed_pairs": 15,
+  "import": "NOT_AUTHORIZED"
+}

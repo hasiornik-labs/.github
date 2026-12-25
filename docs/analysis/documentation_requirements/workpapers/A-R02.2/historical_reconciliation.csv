@@ -1,0 +1,8 @@
+candidate_id,statement,linked_units,status
+CAND-DOC-0022,Hybrid metadata model uses YAML front matter with special-artifact exceptions.,EIP-156;EIP-157;EIP-161,PARTIAL_RECONCILIATION
+CAND-DOC-0023,Metadata profiles include F-FORMAL F-TECHNICAL F-USER F-ROOT and F-TEMPLATE.,,PENDING
+CAND-DOC-0024,Document IDs are organizationally unique and persistent.,EIP-206,PARTIAL_RECONCILIATION
+CAND-DOC-0025,Formal document status is distinct from version lifecycle.,EIP-191;EIP-171,PARTIAL_RECONCILIATION
+CAND-DOC-0026,Document versions use MAJOR.MINOR.PATCH semantics.,EIP-174;EIP-175;EIP-176,PARTIAL_RECONCILIATION
+CAND-DOC-0027,Full commit SHA is recorded in an external baseline record without self-reference.,EIP-172;EIP-196,PARTIAL_RECONCILIATION
+CAND-DOC-0028,Single-person projects may explicitly combine roles.,EIP-178,PARTIAL_RECONCILIATION
