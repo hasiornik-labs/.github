@@ -1,0 +1,31 @@
+﻿{
+    "base_candidate_sha256":  "de7258bcbe9111c9a208f40380496fec1c702c5cd1042a5935d938f102b9dac3",
+    "effective_candidate_sha256":  "96d60473246782dcf13a0f7341dbd601248be1b31bdc256445072ad70139bc95",
+    "base_predicate_sha256":  "38ebc2c964ceeb30897b9877736cb52b427ac8c7b05e9c0ed1d4f1ed8e461f35",
+    "effective_predicate_sha256":  "ec6151ac9078f0fecc93b3cc9053849e5f4f23491efc1999bef793c31a5f499d",
+    "prior_delta_package":  "2026-12-31_22-09-36",
+    "prior_candidate_sha256":  "ea1e555f4ebad10771bcbdaeac97700bd1e285c2037244532f20a1c8655dcf01",
+    "prior_predicate_sha256":  "2c2b5cfb08b6ddce6c647f54afb728b86cfcd141b430e6487e463ae4ab51d647",
+    "candidate_override_ids":  [
+                                   "EIP-047",
+                                   "EIP-048",
+                                   "EIP-050",
+                                   "EIP-160",
+                                   "EIP-204"
+                               ],
+    "predicate_override_ids":  [
+                                   "EIP-047",
+                                   "EIP-048",
+                                   "EIP-050",
+                                   "EIP-096",
+                                   "EIP-097",
+                                   "EIP-098",
+                                   "EIP-100"
+                               ],
+    "candidate_override_count":  5,
+    "predicate_override_count":  7,
+    "linked_proposal_supplement_count":  45,
+    "integrated_design_supplement_count":  21,
+    "proposed_residual_supplement_count":  13,
+    "precedence":  "base 20:00 + verified prior owner-decision overlay + exact reviewer repairs; linked supplements do not allocate canonical IDs"
+}
