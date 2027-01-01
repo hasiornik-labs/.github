@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "profile": "auto",
+  "catalog_directory": "docs/analysis/documentation_requirements",
+  "enforcement_mode": "DISABLED",
+  "unknown_condition_status": "UNRESOLVED",
+  "manual_review_status": "MANUAL_REVIEW",
+  "report_timezone": "Europe/Warsaw",
+  "technical_chronology": "UTC"
+}
