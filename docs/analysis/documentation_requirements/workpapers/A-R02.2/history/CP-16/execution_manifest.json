@@ -1,0 +1,12 @@
+{
+  "checkpoint": 16,
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "counts": {
+    "PROFILE_TRIGGER_SUPPORTED": 69,
+    "OWNER_B_UNRESOLVED": 10,
+    "QUALIFIED_TRIGGER_SUPPORTED": 11
+  },
+  "repository_modified": false,
+  "import_authorized": false,
+  "independent_review": false
+}

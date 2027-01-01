@@ -1,0 +1,10 @@
+{
+  "checkpoint": 7,
+  "status": "PARTIAL",
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "conditional_cells": 90,
+  "owner_questions": 10,
+  "candidates": 205,
+  "targeted_review_count": 11,
+  "import": "NOT_AUTHORIZED"
+}

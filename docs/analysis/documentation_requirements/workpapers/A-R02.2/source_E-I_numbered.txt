@@ -1,0 +1,1190 @@
+1896: # Sekcja E — ETAP 4.5.2 — pierwotny projekt metadanych, statusów i wersjonowania
+1897: 
+1898: Oryginalny plik: `Wklejony Markdown(3).md`. Poniżej pełna treść pliku.
+1899: 
+1900: # ETAP 4.5.2 — Documentation Metadata, Lifecycle Status and Versioning
+1901: 
+1902: ## 1. Stan repozytorium
+1903: 
+1904: - Repozytorium: `hasiornik-labs/.github`
+1905: - Gałąź: `devel`
+1906: - HEAD: `24dc0f26498b64d9e9346df6dd2188cd2efafa04`
+1907: - Upstream: `origin/devel`
+1908: - Status Git: czysty
+1909: - Brak zmian staged, unstaged i untracked
+1910: - Brak nowych plików i katalogów
+1911: - Brak commitów, tagów, push i zmiany gałęzi
+1912: 
+1913: ETAP 4.5.1 pozostaje zatwierdzonym baseline’em projektowym. `HL-STD-005` nadal ma status `PENDING VERIFICATION`.
+1914: 
+1915: Istniejące dokumenty nie zostały zmodyfikowane.
+1916: 
+1917: ---
+1918: 
+1919: ## 2. Profile dokumentacji i metadanych
+1920: 
+1921: Zgodnie z `D-DOC-002` nie każdy Markdown wymaga formalnego nagłówka metadanych.
+1922: 
+1923: | Profil        | Zakres                                                                                                                              | Poziom formalizacji                       |
+1924: | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+1925: | `F-FORMAL`    | standardy, polityki, specyfikacje, wymagania, formalna architektura, ADR, raporty audytowe i akceptacyjne, `LICENSE`, `SECURITY.md` | pełny                                     |
+1926: | `F-TECHNICAL` | techniczna dokumentacja komponentów i uproszczona architektura                                                                      | kontrolowany                              |
+1927: | `F-USER`      | instrukcje użytkownika, `CHANGELOG.md`, `CONTRIBUTING.md`                                                                           | uproszczony                               |
+1928: | `F-ROOT`      | `README.md`, `AGENTS.md`                                                                                                            | minimalny                                 |
+1929: | `F-TEMPLATE`  | szablony wielokrotnego wykorzystania                                                                                                | pełny dla szablonu, zmienne dla instancji |
+1930: 
+1931: ### Przyporządkowanie kategorii
+1932: 
+1933: | Kategoria                 | Profil                                            |
+1934: | ------------------------- | ------------------------------------------------- |
+1935: | Standardy organizacyjne   | `F-FORMAL`                                        |
+1936: | Polityki                  | `F-FORMAL`                                        |
+1937: | Specyfikacje              | `F-FORMAL`                                        |
+1938: | Wymagania                 | `F-FORMAL`                                        |
+1939: | Dokumentacja architektury | `F-FORMAL` lub `F-TECHNICAL`, zależnie od poziomu |
+1940: | ADR i rekordy decyzji     | `F-FORMAL`                                        |
+1941: | Raporty audytowe          | `F-FORMAL`                                        |
+1942: | Raporty akceptacyjne      | `F-FORMAL`                                        |
+1943: | Instrukcje użytkownika    | `F-USER`                                          |
+1944: | `README.md`               | `F-ROOT`                                          |
+1945: | `AGENTS.md`               | `F-ROOT`                                          |
+1946: | `CHANGELOG.md`            | `F-USER`                                          |
+1947: | `CONTRIBUTING.md`         | `F-USER`                                          |
+1948: | `SECURITY.md`             | `F-FORMAL`                                        |
+1949: | `LICENSE`                 | `F-FORMAL`                                        |
+1950: | Szablony dokumentacji     | `F-TEMPLATE`                                      |
+1951: 
+1952: ---
+1953: 
+1954: ## 3. Słownik pól metadanych
+1955: 
+1956: | Pole                 | Typ i format                                            | Obowiązkowość                                                                | Walidacja / odpowiedzialność                         |
+1957: | -------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------- |
+1958: | `Document ID`        | stabilny tekst ASCII, format zależny od klasy dokumentu | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | unikalny; nadawany przez właściciela dokumentu       |
+1959: | `Title`              | tekst UTF-8                                             | M dla wszystkich profili                                                     | zgodny z tytułem dokumentu; aktualizuje Author/Owner |
+1960: | `Document Type`      | zamknięta wartość słownikowa                            | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | wartość z zatwierdzonego katalogu typów              |
+1961: | `Version`            | `MAJOR.MINOR.PATCH`                                     | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | zgodna z polityką wersjonowania                      |
+1962: | `Status`             | wartość z lifecycle dokumentu                           | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | tylko dozwolone przejścia                            |
+1963: | `Owner`              | osoba lub stabilny zespół                               | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | właściciel odpowiada za aktualność                   |
+1964: | `Author`             | osoba lub identyfikowalny autor                         | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: O; `F-TEMPLATE`: M   | nie wolno używać fikcyjnych osób                     |
+1965: | `Reviewer`           | osoba lub zespół                                        | `F-FORMAL`: M przed akceptacją; `F-TECHNICAL`: C; pozostałe: O/N/A           | musi istnieć przed formalnym zatwierdzeniem          |
+1966: | `Approver`           | osoba uprawniona do akceptacji                          | `F-FORMAL`: M przy `APPROVED`; `F-TECHNICAL`: C; pozostałe: O/N/A            | może łączyć role w projekcie jednoosobowym           |
+1967: | `Created Date`       | ISO 8601, `YYYY-MM-DD`                                  | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-TEMPLATE`: M                             | niezmienna po utworzeniu                             |
+1968: | `Last Updated Date`  | ISO 8601                                                | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | aktualizuje Author/Owner                             |
+1969: | `Approval Date`      | ISO 8601                                                | C — wymagane dla dokumentu zatwierdzonego                                    | nie może poprzedzać utworzenia                       |
+1970: | `Effective Date`     | ISO 8601                                                | C — wymagane dla dokumentu normatywnego                                      | wymagane przed użyciem jako baseline                 |
+1971: | `Review Date`        | ISO 8601                                                | C — dla dokumentów okresowo przeglądanych                                    | musi być późniejsza od `Effective Date`              |
+1972: | `Language`           | kod ISO 639-1, np. `en`, `pl`                           | `F-FORMAL`: M; pozostałe: C/O                                                | `en` jest językiem referencyjnym                     |
+1973: | `Reference Document` | Document ID i opcjonalnie ścieżka                       | C                                                                            | wymagane dla tłumaczeń i dokumentów zależnych        |
+1974: | `Supersedes`         | Document ID + opcjonalnie wersja                        | C                                                                            | wskazuje bezpośrednio zastępowany dokument           |
+1975: | `Superseded By`      | Document ID + wersja                                    | C                                                                            | uzupełniane po zastąpieniu dokumentu                 |
+1976: 
+1977: Daty automatyczne raportów stosują UTC. Daty prezentowane użytkownikowi mogą dodatkowo zawierać czas lokalny `Europe/Warsaw`.
+1978: 
+1979: ## 3.1. Redundancja pól
+1980: 
+1981: - `Document ID` nie zastępuje nazwy pliku.
+1982: - `Version` nie zastępuje numeru wersji produktu.
+1983: - `Owner` nie zastępuje `Repository Maintainer`.
+1984: - `Approval Date` nie zastępuje daty commita.
+1985: - `Reference Document` nie zastępuje linku do źródła.
+1986: - `Superseded By` można pominąć do czasu faktycznego zastąpienia dokumentu.
+1987: 
+1988: ---
+1989: 
+1990: ## 4. Format metadanych
+1991: 
+1992: ### Tabela Markdown
+1993: 
+1994: Zalety:
+1995: 
+1996: - zgodna z istniejącymi dokumentami organizacyjnymi;
+1997: - czytelna dla człowieka;
+1998: - nie wymaga dodatkowego parsera.
+1999: 
+2000: Wady:
+2001: 
+2002: - trudniejsza walidacja;
+2003: - brak jednolitego typu wartości;
+2004: - podatność na błędy redakcyjne.
+2005: 
+2006: ### YAML Front Matter
+2007: 
+2008: Zalety:
+2009: 
+2010: - dobry format maszynowy;
+2011: - łatwa walidacja;
+2012: - przyjazny agentom AI i narzędziom dokumentacyjnym;
+2013: - wyraźne typy i pola.
+2014: 
+2015: Wady:
+2016: 
+2017: - istniejące dokumenty nie używają tego formatu;
+2018: - wymaga migracji lub tolerowania starszych dokumentów;
+2019: - niektóre proste przeglądarki Markdown prezentują go mniej wygodnie.
+2020: 
+2021: ### Model hybrydowy
+2022: 
+2023: Rekomendacja:
+2024: 
+2025: - YAML Front Matter jest canonical source metadanych formalnych;
+2026: - tabela Markdown może być opcjonalnym widokiem dla człowieka;
+2027: - tabela nie może być niezależnym drugim źródłem danych;
+2028: - `F-ROOT` i proste dokumenty użytkowe nie wymagają YAML Front Matter;
+2029: - istniejące dokumenty migrują stopniowo, bez automatycznego nadpisywania.
+2030: 
+2031: Przykład projektowy:
+2032: 
+2033: ```
+2034: ---
+2035: document_id: HL-STD-005
+2036: title: HASIORNIK LABS Documentation Standard
+2037: document_type: organizational_standard
+2038: version: 0.1.0
+2039: status: DRAFT
+2040: owner: project-owner
+2041: author: author-id
+2042: language: en
+2043: created_date: 2026-12-20
+2044: last_updated_date: 2026-12-20
+2045: ---
+2046: ```
+2047: 
+2048: To jest przykład projektowy, nie implementacja ani zatwierdzony szablon.
+2049: 
+2050: ---
+2051: 
+2052: ## 5. Model identyfikatorów
+2053: 
+2054: Document ID jest stabilny przy zmianie wersji, nazwy pliku i lokalizacji.
+2055: 
+2056: | Klasa                  | Proponowany wzorzec                   | Przykład                     |
+2057: | ---------------------- | ------------------------------------- | ---------------------------- |
+2058: | Standard organizacyjny | `HL-STD-NNN`                          | `HL-STD-005`                 |
+2059: | Dokument projektu      | `HL-DOC-<PROJECT>-<NNN>`              | `HL-DOC-DEVICE-MANAGER-001`  |
+2060: | Specyfikacja           | `HL-SPEC-<PROJECT>-<NNN>`             | `HL-SPEC-DEVICE-MANAGER-001` |
+2061: | Architektura           | `HL-ARCH-<PROJECT>-<NNN>`             | `HL-ARCH-DEVICE-MANAGER-001` |
+2062: | Raport                 | `HL-RPT-<PROJECT>-<TYPE>-<NNN>`       | `HL-RPT-DEVICE-AUDIT-001`    |
+2063: | Komponent              | `HL-COMP-<PROJECT>-<COMPONENT>-<NNN>` | `HL-COMP-DEVICE-SERIAL-001`  |
+2064: | Decyzja                | istniejący system decyzji             | `D-DOC-*`, `ADR-*`           |
+2065: 
+2066: Szczegółowa numeracja ADR i raportów pozostaje zakresem ETAPÓW 4.5.5 i 4.5.6.
+2067: 
+2068: Nie nadano nowych formalnych identyfikatorów. `HL-STD-005` pozostaje `PENDING VERIFICATION`.
+2069: 
+2070: ---
+2071: 
+2072: ## 6. Statusy dokumentów formalnych
+2073: 
+2074: | Status       | Definicja                         | Obowiązywanie                  | Odpowiedzialność  |
+2075: | ------------ | --------------------------------- | ------------------------------ | ----------------- |
+2076: | `DRAFT`      | dokument tworzony                 | nie obowiązuje                 | Author            |
+2077: | `IN REVIEW`  | dokument podlega przeglądowi      | nie obowiązuje                 | Author / Reviewer |
+2078: | `PROPOSED`   | propozycja gotowa do decyzji      | nie obowiązuje normatywnie     | Owner             |
+2079: | `APPROVED`   | formalnie zatwierdzony dokument   | obowiązuje od `Effective Date` | Approver          |
+2080: | `SUPERSEDED` | zastąpiony nowszym dokumentem     | historycznie obowiązywał       | Owner             |
+2081: | `DEPRECATED` | wycofywany, ale jeszcze zachowany | ograniczone obowiązywanie      | Owner / Approver  |
+2082: | `ARCHIVED`   | zachowany historycznie            | nie obowiązuje                 | Owner             |
+2083: | `REJECTED`   | odrzucony projekt                 | nie obowiązuje                 | Approver / Owner  |
+2084: 
+2085: Status dokumentu nie jest statusem repozytorium, decyzji, etapu, audytu ani publikacji.
+2086: 
+2087: ## Dozwolone przejścia
+2088: 
+2089: | Z            | Dozwolone                               |
+2090: | ------------ | --------------------------------------- |
+2091: | `DRAFT`      | `IN REVIEW`, `REJECTED`, `ARCHIVED`     |
+2092: | `IN REVIEW`  | `DRAFT`, `PROPOSED`, `REJECTED`         |
+2093: | `PROPOSED`   | `APPROVED`, `DRAFT`, `REJECTED`         |
+2094: | `APPROVED`   | `IN REVIEW`, `SUPERSEDED`, `DEPRECATED` |
+2095: | `SUPERSEDED` | `ARCHIVED`                              |
+2096: | `DEPRECATED` | `IN REVIEW`, `ARCHIVED`                 |
+2097: | `REJECTED`   | `DRAFT`, `ARCHIVED`                     |
+2098: | `ARCHIVED`   | brak przejścia merytorycznego           |
+2099: 
+2100: Reaktywacja dokumentu z `ARCHIVED` wymaga utworzenia nowego cyklu dokumentu lub formalnej decyzji właściciela.
+2101: 
+2102: ---
+2103: 
+2104: ## 7. Cykl życia dokumentu
+2105: 
+2106: 1. Utworzenie `DRAFT`.
+2107: 2. Przegląd merytoryczny `IN REVIEW`.
+2108: 3. Obsługa uwag i powrót do `DRAFT`, jeśli wymagany.
+2109: 4. Przedstawienie propozycji `PROPOSED`.
+2110: 5. Akceptacja przez uprawnionego `Approver`.
+2111: 6. Ustanowienie `APPROVED`.
+2112: 7. Nadanie `Effective Date`.
+2113: 8. Publikacja w określonej lokalizacji.
+2114: 9. Przegląd okresowy.
+2115: 10. Aktualizacja i ponowna akceptacja.
+2116: 11. Zastąpienie przez nowszy dokument albo przejście do `DEPRECATED`.
+2117: 12. Archiwizacja.
+2118: 
+2119: Zatwierdzona treść nie może być modyfikowana niejawnie. Każda zmiana zatwierdzonego dokumentu wymaga nowej wersji, wpisu rewizji i oceny potrzeby ponownej akceptacji.
+2120: 
+2121: ---
+2122: 
+2123: ## 8. Wersjonowanie
+2124: 
+2125: Rekomendowany schemat:
+2126: 
+2127: ```
+2128: MAJOR.MINOR.PATCH
+2129: ```
+2130: 
+2131: ### `MAJOR`
+2132: 
+2133: Stosować przy:
+2134: 
+2135: - zmianie obowiązkowych wymagań;
+2136: - zmianie zakresu normatywnego;
+2137: - niekompatybilnej zmianie struktury;
+2138: - usunięciu lub zmianie istniejącego obowiązku;
+2139: - zmianie wpływającej na zgodność istniejących repozytoriów.
+2140: 
+2141: Wymaga ponownej formalnej akceptacji.
+2142: 
+2143: ### `MINOR`
+2144: 
+2145: Stosować przy:
+2146: 
+2147: - dodaniu nowych, kompatybilnych reguł;
+2148: - dodaniu opcjonalnych sekcji;
+2149: - rozszerzeniu przykładów;
+2150: - doprecyzowaniu bez zmiany obowiązków.
+2151: 
+2152: Wymaga przeglądu właściciela; formalna akceptacja zależy od wpływu.
+2153: 
+2154: ### `PATCH`
+2155: 
+2156: Stosować przy:
+2157: 
+2158: - korektach literówek;
+2159: - poprawkach linków;
+2160: - korektach formatowania;
+2161: - zmianach metadanych bez zmiany znaczenia;
+2162: - poprawkach technicznych bez zmiany wymagań.
+2163: 
+2164: Jeśli korekta zmienia znaczenie normatywne, nie może być `PATCH`.
+2165: 
+2166: ### Wersje początkowe
+2167: 
+2168: - pierwszy projekt: `0.1.0`;
+2169: - kolejne projekty przed akceptacją: `0.x.y`;
+2170: - pierwsza formalnie zatwierdzona wersja: rekomendowane `1.0.0`;
+2171: - istniejące dokumenty `1.0.0`, takie jak `HL-BRAND-GUIDE` i `HL-STD-004`, zachowują swoje wersje.
+2172: 
+2173: Wersja dokumentu jest niezależna od wersji produktu, firmware, aplikacji i szablonu centralnego.
+2174: 
+2175: ---
+2176: 
+2177: ## 9. Historia rewizji i identyfikowalność
+2178: 
+2179: Minimalny rejestr rewizji dokumentu:
+2180: 
+2181: | Pole              | Wymaganie                             |
+2182: | ----------------- | ------------------------------------- |
+2183: | Version           | M dla dokumentu formalnego            |
+2184: | Date              | M, ISO 8601                           |
+2185: | Author            | M                                     |
+2186: | Description       | M                                     |
+2187: | Related Decisions | C                                     |
+2188: | Approval Status   | M dla zmian formalnych                |
+2189: | Approval Evidence | C, wymagane przy formalnej akceptacji |
+2190: | Repository Commit | M dla zatwierdzonego baseline’u       |
+2191: 
+2192: Zatwierdzona wersja musi być możliwa do powiązania z:
+2193: 
+2194: - konkretnym commit SHA;
+2195: - opcjonalnym tagiem;
+2196: - datą akceptacji;
+2197: - decyzją lub rekordem zatwierdzenia.
+2198: 
+2199: Historia Git pozostaje źródłem technicznej historii zmian. Rejestr rewizji dokumentu opisuje znaczenie zmian i nie powinien dublować całego logu Git.
+2200: 
+2201: ---
+2202: 
+2203: ## 10. Odpowiedzialność i akceptacja
+2204: 
+2205: | Rola                  | Odpowiedzialność                                                   |
+2206: | --------------------- | ------------------------------------------------------------------ |
+2207: | Document Owner        | zakres, aktualność, lifecycle i przeglądy                          |
+2208: | Author                | przygotowanie i aktualizacja treści                                |
+2209: | Reviewer              | przegląd merytoryczny i techniczny                                 |
+2210: | Approver              | formalna akceptacja i zmiana statusu                               |
+2211: | Repository Maintainer | przechowywanie dokumentu, PR, historia i integralność repozytorium |
+2212: 
+2213: W projekcie jednoosobowym role mogą być połączone. Połączenie ról musi być jawne; nie należy tworzyć fikcyjnych recenzentów lub zatwierdzających.
+2214: 
+2215: ---
+2216: 
+2217: # 11. Walidacja przykładów
+2218: 
+2219: | Przykład                | Profil                       | Metadane                                   | Status początkowy         | Wersjonowanie                                         |
+2220: | ----------------------- | ---------------------------- | ------------------------------------------ | ------------------------- | ----------------------------------------------------- |
+2221: | Standard organizacyjny  | `F-FORMAL`                   | pełne                                      | `DRAFT`                   | `0.1.0`, potem `1.0.0`                                |
+2222: | Specyfikacja techniczna | `F-FORMAL`                   | pełne                                      | `IN REVIEW`               | `MAJOR/MINOR/PATCH`                                   |
+2223: | Architektura monorepo   | `F-FORMAL` lub `F-TECHNICAL` | pełne albo kontrolowane                    | `DRAFT`                   | zależnie od wpływu                                    |
+2224: | Dokumentacja Arduino    | `F-TECHNICAL`                | kontrolowane                               | `APPROVED` po przeglądzie | opcjonalne, jeśli dokument jest formalnie utrzymywany |
+2225: | ADR                     | `F-FORMAL`                   | pełne                                      | `PROPOSED`                | zmiana treści przez nową rewizję                      |
+2226: | Raport audytowy         | `F-FORMAL`                   | pełne                                      | `IN REVIEW`               | wersja raportu niezależna od produktu                 |
+2227: | Raport akceptacyjny     | `F-FORMAL`                   | pełne                                      | `APPROVED`                | baseline audytowy                                     |
+2228: | `README.md`             | `F-ROOT`                     | minimalne lub brak formalnego front matter | użytkowy                  | zwykle bez wersji                                     |
+2229: | `AGENTS.md`             | `F-ROOT`                     | minimalne                                  | obowiązujący instruktaż   | wersja opcjonalna                                     |
+2230: | Tłumaczenie polskie     | profil źródła                | `Reference Document` obowiązkowe           | `DRAFT` lub `APPROVED`    | musi wskazywać wersję źródła                          |
+2231: 
+2232: ## Scenariusze zmian
+2233: 
+2234: | Zmiana                           | Status / wersja                                |
+2235: | -------------------------------- | ---------------------------------------------- |
+2236: | Utworzenie projektu dokumentu    | `DRAFT`, `0.1.0`                               |
+2237: | Pierwsza formalna akceptacja     | `APPROVED`, `1.0.0`                            |
+2238: | Korekta redakcyjna               | `PATCH`, bez zmiany wymagań                    |
+2239: | Dodanie kompatybilnego wymagania | `MINOR`, ocena akceptacji                      |
+2240: | Niekompatybilna zmiana wymagania | `MAJOR`, ponowna akceptacja                    |
+2241: | Zastąpienie dokumentu            | stary `SUPERSEDED`, nowy dokument z własnym ID |
+2242: | Wycofanie i archiwizacja         | `DEPRECATED`, następnie `ARCHIVED`             |
+2243: 
+2244: ---
+2245: 
+2246: # 12. Nowe decyzje wymagające akceptacji
+2247: 
+2248: ## D-DOC-022 — format metadanych
+2249: 
+2250: - **Kontekst:** potrzebny jest format czytelny i walidowalny.
+2251: - **Warianty:** tabela Markdown, YAML Front Matter, model hybrydowy.
+2252: - **Rekomendacja:** model hybrydowy z YAML jako źródłem canonical dla dokumentów formalnych.
+2253: - **Uzasadnienie:** najlepsza walidacja przy zachowaniu czytelności.
+2254: - **Konsekwencje:** migracja istniejących dokumentów będzie stopniowa.
+2255: - **Wpływ:** zgodny z `D-DOC-002` i istniejącymi dokumentami.
+2256: - **Prace bez decyzji:** projektowanie może być kontynuowane; implementacja nie.
+2257: 
+2258: ## D-DOC-023 — profile metadanych
+2259: 
+2260: - **Kontekst:** różne dokumenty mają różny poziom formalności.
+2261: - **Warianty:** jeden nagłówek dla wszystkich, profile, brak wspólnego modelu.
+2262: - **Rekomendacja:** pięć profili: `F-FORMAL`, `F-TECHNICAL`, `F-USER`, `F-ROOT`, `F-TEMPLATE`.
+2263: - **Uzasadnienie:** ogranicza formalizację bez utraty kontroli.
+2264: - **Konsekwencje:** walidacja musi uwzględniać typ dokumentu.
+2265: - **Wpływ:** zgodny z `D-DOC-002` i ETAPEM 4.5.1.
+2266: - **Prace bez decyzji:** tak.
+2267: 
+2268: ## D-DOC-024 — identyfikatory dokumentów
+2269: 
+2270: - **Kontekst:** Document ID musi być stabilny względem nazwy i lokalizacji.
+2271: - **Warianty:** identyfikatory oparte o ścieżkę, repozytorium albo niezależny klucz.
+2272: - **Rekomendacja:** niezależny, jawny klucz z prefiksem klasy dokumentu.
+2273: - **Uzasadnienie:** zmiana lokalizacji nie zmienia tożsamości dokumentu.
+2274: - **Konsekwencje:** potrzebny będzie centralny rejestr kolizji.
+2275: - **Wpływ:** zgodny z `HL-STD-004`.
+2276: - **Prace bez decyzji:** tak, ale nie należy nadawać formalnych ID.
+2277: 
+2278: ## D-DOC-025 — statusy formalne
+2279: 
+2280: - **Kontekst:** potrzebne jest rozróżnienie projektu, akceptacji, wycofania i archiwizacji.
+2281: - **Warianty:** jeden status uniwersalny, statusy formalne i statusy domenowe, osobne systemy.
+2282: - **Rekomendacja:** statusy formalne tylko dla dokumentów kontrolowanych; statusy decyzji i repozytoriów pozostają odrębne.
+2283: - **Uzasadnienie:** zapobiega mieszaniu lifecycle dokumentu z lifecycle repozytorium.
+2284: - **Konsekwencje:** różne artefakty mogą mieć różne statusy.
+2285: - **Wpływ:** zgodny z ETAPEM 4.5.1.
+2286: - **Prace bez decyzji:** tak.
+2287: 
+2288: ## D-DOC-026 — wersjonowanie `MAJOR.MINOR.PATCH`
+2289: 
+2290: - **Kontekst:** wymagane są jednoznaczne reguły zmian.
+2291: - **Warianty:** SemVer-like, data wydania, numer rewizji Git.
+2292: - **Rekomendacja:** `MAJOR.MINOR.PATCH` dla dokumentów formalnych.
+2293: - **Uzasadnienie:** rozróżnia wpływ normatywny zmian.
+2294: - **Konsekwencje:** potrzebna będzie ocena, czy zmiana wymaga ponownej akceptacji.
+2295: - **Wpływ:** zgodny z wersjami `1.0.0` istniejących baseline’ów.
+2296: - **Prace bez decyzji:** tak.
+2297: 
+2298: ## D-DOC-027 — identyfikowalność baseline’u
+2299: 
+2300: - **Kontekst:** zatwierdzona wersja musi być odtwarzalna.
+2301: - **Warianty:** commit SHA, tag, link do PR, kombinacja dowodów.
+2302: - **Rekomendacja:** commit SHA obowiązkowy; tag i link do PR opcjonalne.
+2303: - **Uzasadnienie:** SHA jest dostępny niezależnie od polityki tagowania.
+2304: - **Konsekwencje:** raport akceptacyjny musi przechowywać SHA.
+2305: - **Wpływ:** zgodny z zasadą traceability wcześniejszych baseline’ów.
+2306: - **Prace bez decyzji:** tak.
+2307: 
+2308: ## D-DOC-028 — łączenie ról w projektach jednoosobowych
+2309: 
+2310: - **Kontekst:** organizacja może realizować projekty przez jedną osobę.
+2311: - **Warianty:** wymagać rozdzielenia ról, dopuszczać łączenie, tworzyć role techniczne.
+2312: - **Rekomendacja:** dopuszczać łączenie ról z jawnym zapisem.
+2313: - **Uzasadnienie:** nie tworzy fikcyjnej kontroli.
+2314: - **Konsekwencje:** niezależność review może być ograniczona i powinna być jawna.
+2315: - **Wpływ:** zgodny z zasadą evidence-based i brakiem fikcyjnych osób.
+2316: - **Prace bez decyzji:** tak.
+2317: 
+2318: ---
+2319: 
+2320: # 13. Rejestr ryzyk
+2321: 
+2322: | Ryzyko                                             | Status                        | Ograniczenie                                               |
+2323: | -------------------------------------------------- | ----------------------------- | ---------------------------------------------------------- |
+2324: | Nadmierna formalizacja README i prostych projektów | kontrolowane                  | profile `F-ROOT` i `F-USER`                                |
+2325: | Niespójność wersji źródła i tłumaczenia            | otwarte                       | `Reference Document`, wersja źródła, status synchronizacji |
+2326: | Niejawna zmiana zatwierdzonego dokumentu           | kontrolowane                  | nowa wersja, historia rewizji, commit SHA                  |
+2327: | Duplikowanie tabeli i YAML                         | średnie                       | YAML jako jedno źródło canonical                           |
+2328: | Kolizje Document ID                                | otwarte                       | późniejszy rejestr identyfikatorów                         |
+2329: | Mieszanie statusów dokumentu i repozytorium        | kontrolowane                  | osobne słowniki statusów                                   |
+2330: | Brak rozdzielenia autora i zatwierdzającego        | kontrolowane                  | jawne łączenie ról                                         |
+2331: | Niespójne wersjonowanie istniejących dokumentów    | otwarte                       | migracja stopniowa                                         |
+2332: | Brak dostępności `HL-STD-005`                      | otwarte, nieblokujące projekt | status `PENDING VERIFICATION`                              |
+2333: 
+2334: ---
+2335: 
+2336: # 14. Kryteria akceptacji ETAPU 4.5.2
+2337: 
+2338: ETAP 4.5.2 będzie kompletny, gdy:
+2339: 
+2340: 1. zdefiniowano profile metadanych dla wszystkich kategorii dokumentacji;
+2341: 2. określono obowiązkowość i walidację każdego pola;
+2342: 3. rozdzielono dokumenty formalne, techniczne, użytkowe, root i szablony;
+2343: 4. wybrano canonical format metadanych;
+2344: 5. Document ID jest niezależny od nazwy i lokalizacji;
+2345: 6. statusy dokumentów są odrębne od statusów repozytoriów, decyzji i etapów;
+2346: 7. zdefiniowano dozwolone przejścia lifecycle;
+2347: 8. zdefiniowano `MAJOR`, `MINOR` i `PATCH`;
+2348: 9. zapisano zasady pierwszej akceptacji i ponownej akceptacji;
+2349: 10. zatwierdzony baseline można powiązać z commit SHA;
+2350: 11. określono odpowiedzialność Owner, Author, Reviewer, Approver i Maintainer;
+2351: 12. dopuszczono jawne łączenie ról;
+2352: 13. przeanalizowano wszystkie wymagane przykłady i scenariusze zmian;
+2353: 14. model pozostaje zgodny z ETAPEM 4.5.1;
+2354: 15. możliwa jest późniejsza automatyczna walidacja;
+2355: 16. nie naruszono istniejących standardów ani decyzji.
+2356: 
+2357: ---
+2358: 
+2359: # 15. Weryfikacja zgodności
+2360: 
+2361: | Baseline / decyzje        | Wynik                                                        |
+2362: | ------------------------- | ------------------------------------------------------------ |
+2363: | `HL-BRAND-GUIDE`          | PASS — angielski pozostaje językiem referencyjnym            |
+2364: | `HL-STD-004`              | PASS — zachowano nazewnictwo i stabilność identyfikatorów    |
+2365: | `D-BRAND-001–013`         | PASS — brak zmian                                            |
+2366: | `NC-001–013`              | PASS — brak konfliktu z konwencjami                          |
+2367: | `D-DOC-001–021`           | PASS — zachowano język, traceability, migrację i wyjątki     |
+2368: | `REV-4.5.1-001–011`       | PASS — profile i lifecycle są zgodne z zatwierdzonym modelem |
+2369: | `HL-STD-005`              | PASS warunkowy — zachowano `PENDING VERIFICATION`            |
+2370: | Zakres ETAPÓW 4.5.3–4.5.8 | PASS — nie przejęto ich szczegółowej implementacji           |
+2371: 
+2372: ---
+2373: 
+2374: # 16. Potwierdzenie ograniczeń
+2375: 
+2376: - Nie utworzono ani nie zmodyfikowano plików.
+2377: - Nie utworzono katalogów.
+2378: - Nie zaimplementowano schematów, szablonów ani walidatorów.
+2379: - Nie zmodyfikowano istniejących standardów.
+2380: - Nie zainstalowano zależności.
+2381: - Nie zmieniono gałęzi.
+2382: - Nie wykonano commitów, tagów ani push.
+2383: - Nie rozpoczęto ETAPU 4.5.3.
+2384: - ETAP 4.5.2 nie został formalnie zamknięty.
+2385: 
+2386: ## Rekomendacja końcowa
+2387: 
+2388: # ETAP 4.5.2 — DESIGN COMPLETE — PENDING REVIEW
+2389: 
+2390: Rekomendacja: **GO do formalnego przeglądu projektu ETAPU 4.5.2**.
+2391: 
+2392: Decyzje `D-DOC-022–028` wymagają akceptacji właściciela przed implementacją.
+2393: 
+2394: 
+2395: ---
+2396: 
+2397: # Sekcja F — ETAP 4.5.2 — raport końcowy przeglądu projektu
+2398: 
+2399: Oryginalny plik: `Wklejony Markdown(4).md`. Poniżej pełna treść pliku.
+2400: 
+2401: # ETAP 4.5.2 — raport końcowy przeglądu projektu
+2402: 
+2403: ## 1. Stan repozytorium
+2404: 
+2405: - Repozytorium: `hasiornik-labs/.github`
+2406: - Gałąź: `devel`
+2407: - Stan: czysty, bez zmian roboczych
+2408: - Synchronizacja: `devel...origin/devel`
+2409: - HEAD: `24dc0f26498b64d9e9346df6dd2188cd2efafa04`
+2410: - Commit: `docs(standards): define organization-wide naming conventions`
+2411: - Weryfikacja po zakończeniu: stan niezmieniony
+2412: 
+2413: Repozytorium nie zawiera materiałów ETAPU 4.5.1/4.5.2, wcześniejszych dziesięciu przykładów ani siedmiu scenariuszy. Poniższy raport jest zatem poprawionym projektem analitycznym, opartym na przekazanych decyzjach i istniejących baseline’ach.
+2414: 
+2415: ## 2. Decyzje D-DOC-022–028
+2416: 
+2417: | ID        | Decyzja                                                                               | Status   |
+2418: | --------- | ------------------------------------------------------------------------------------- | -------- |
+2419: | D-DOC-022 | Hybrydowy model metadanych z YAML Front Matter i wyjątkami dla artefaktów specjalnych | APPROVED |
+2420: | D-DOC-023 | Profile F-FORMAL, F-TECHNICAL, F-USER, F-ROOT, F-TEMPLATE                             | APPROVED |
+2421: | D-DOC-024 | Organizacyjnie unikalne, trwałe Document ID                                           | APPROVED |
+2422: | D-DOC-025 | Formalny status dokumentu niezależny od cyklu wersji                                  | APPROVED |
+2423: | D-DOC-026 | Wersjonowanie MAJOR.MINOR.PATCH                                                       | APPROVED |
+2424: | D-DOC-027 | Pełny commit SHA w zewnętrznym rekordzie baseline’u                                   | APPROVED |
+2425: | D-DOC-028 | Jawne łączenie ról w projektach jednoosobowych                                        | APPROVED |
+2426: 
+2427: ## 3. Rozwiązanie REV-4.5.2-001–008
+2428: 
+2429: | ID      | Rozwiązanie                                                                               | Wynik    |
+2430: | ------- | ----------------------------------------------------------------------------------------- | -------- |
+2431: | REV-001 | LICENSE i podobne artefakty zachowują oryginalny format; metadane zarządcze są zewnętrzne | RESOLVED |
+2432: | REV-002 | Każde pole macierzy ma dokładnie M, C, O albo N/A; warunki C są zdefiniowane              | RESOLVED |
+2433: | REV-003 | Tożsamość dokumentu, wersja, baseline i publikacja są rozdzielone                         | RESOLVED |
+2434: | REV-004 | MAJOR/MINOR/PATCH mają jednoznaczne kryteria i odrębne oznaczenie wersji roboczych        | RESOLVED |
+2435: | REV-005 | Każda nowa formalna wersja wymaga udokumentowanej akceptacji                              | RESOLVED |
+2436: | REV-006 | Commit SHA jest wyłącznie w zewnętrznym rekordzie, bez samoreferencji                     | RESOLVED |
+2437: | REV-007 | Tłumaczenia i instancje szablonów mają identyfikowalne źródła                             | RESOLVED |
+2438: | REV-008 | Document ID jest stabilny i unikalny w całej organizacji                                  | RESOLVED |
+2439: 
+2440: „RESOLVED” oznacza kompletność projektu normatywnego. Nie oznacza jeszcze wdrożenia ani formalnego zamknięcia etapu.
+2441: 
+2442: ## 4. Profile i macierz metadanych
+2443: 
+2444: ### Profile
+2445: 
+2446: - **F-FORMAL** — standardy, polityki, procedury, decyzje i formalne wytyczne.
+2447: - **F-TECHNICAL** — architektury, instrukcje techniczne, dokumentacja inżynierska.
+2448: - **F-USER** — instrukcje użytkownika, przewodniki i materiały operacyjne.
+2449: - **F-ROOT** — README i dokumenty wejściowe katalogów/repozytoriów.
+2450: - **F-TEMPLATE** — centralne szablony dokumentów.
+2451: 
+2452: `LICENSE`, wymagane pliki platformowe i inne artefakty specjalnego przeznaczenia korzystają z wyjątku formatu. Nie otrzymują wymuszonego YAML Front Matter.
+2453: 
+2454: ### Macierz
+2455: 
+2456: | Pole                  | F-FORMAL | F-TECHNICAL | F-USER | F-ROOT | F-TEMPLATE |
+2457: | --------------------- | -------- | ----------- | ------ | ------ | ---------- |
+2458: | `document_id`         | M        | C           | C      | C      | M          |
+2459: | `title`               | M        | M           | M      | M      | M          |
+2460: | `version`             | M        | C           | C      | N/A    | M          |
+2461: | `document_status`     | M        | C           | C      | N/A    | M          |
+2462: | `profile`             | M        | M           | M      | M      | M          |
+2463: | `owner`               | M        | M           | M      | C      | M          |
+2464: | `project_code`        | C        | C           | C      | C      | C          |
+2465: | `component_code`      | C        | C           | C      | C      | C          |
+2466: | `language`            | M        | M           | M      | C      | M          |
+2467: | `created_date`        | M        | M           | M      | N/A    | M          |
+2468: | `approval_date`       | C        | C           | C      | N/A    | C          |
+2469: | `effective_date`      | C        | C           | C      | N/A    | C          |
+2470: | `repository`          | M        | M           | M      | M      | M          |
+2471: | `path`                | M        | M           | M      | M      | M          |
+2472: | `supersedes`          | C        | C           | C      | N/A    | C          |
+2473: | `translation_of`      | C        | C           | C      | N/A    | C          |
+2474: | `translation_version` | C        | C           | C      | N/A    | C          |
+2475: | `translation_status`  | C        | C           | C      | N/A    | C          |
+2476: | `translation_date`    | C        | C           | C      | N/A    | C          |
+2477: | `template_id`         | C        | C           | C      | N/A    | C          |
+2478: | `template_version`    | C        | C           | C      | N/A    | C          |
+2479: | `approval_evidence`   | M        | C           | C      | N/A    | M          |
+2480: 
+2481: Warunki pól `C`:
+2482: 
+2483: - `document_id`, `version`, status, akceptacja i wejście w życie: wymagane, gdy dokument jest formalnie zarządzany.
+2484: - `project_code`, `component_code`: wymagane, gdy dokument dotyczy konkretnego projektu lub komponentu.
+2485: - `approval_date`: wymagane po akceptacji formalnej.
+2486: - `effective_date`: wymagane, gdy dokument ma określony termin wejścia w życie.
+2487: - `supersedes`: wymagane przy zastępowaniu poprzedniej wersji.
+2488: - pola tłumaczeniowe: wymagane wyłącznie dla tłumaczenia lub synchronizowanej lokalizacji.
+2489: - pola szablonu: wymagane dla dokumentu utworzonego z centralnego szablonu.
+2490: - `approval_evidence`: wymagane dla zatwierdzonych formalnych wersji.
+2491: 
+2492: Wartości komórek są jednoznaczne: `M` Mandatory, `C` Conditional, `O` Optional, `N/A` Not Applicable. Nie stosuje się kombinacji typu `O/N/A` ani `C/O`.
+2493: 
+2494: ## 5. Słownik pól
+2495: 
+2496: | Klucz                 | Typ / format  | Walidacja                                                                        | Odpowiedzialność       |
+2497: | --------------------- | ------------- | -------------------------------------------------------------------------------- | ---------------------- |
+2498: | `document_id`         | string        | stabilny, unikalny organizacyjnie                                                | właściciel dokumentu   |
+2499: | `title`               | string        | opisowy, zgodny z HL-STD-004                                                     | autor                  |
+2500: | `version`             | string        | `MAJOR.MINOR.PATCH`                                                              | właściciel wersji      |
+2501: | `document_status`     | enum          | DRAFT, IN REVIEW, PROPOSED, APPROVED, REJECTED, SUPERSEDED, DEPRECATED, ARCHIVED | właściciel             |
+2502: | `profile`             | enum          | jeden z pięciu profili                                                           | autor/właściciel       |
+2503: | `owner`               | string        | rzeczywista osoba lub organizacja                                                | właściciel             |
+2504: | `project_code`        | string        | stabilny kod projektu                                                            | właściciel projektu    |
+2505: | `component_code`      | string        | stabilny kod komponentu                                                          | właściciel komponentu  |
+2506: | `language`            | BCP 47 string | np. `en`, `pl-PL`                                                                | autor                  |
+2507: | `created_date`        | date          | ISO 8601                                                                         | autor                  |
+2508: | `approval_date`       | date          | ISO 8601; tylko po akceptacji                                                    | zatwierdzający         |
+2509: | `effective_date`      | date          | ISO 8601; może być przyszła                                                      | właściciel/akceptujący |
+2510: | `repository`          | string        | identyfikator repozytorium                                                       | właściciel             |
+2511: | `path`                | string        | ścieżka w zatwierdzonym repozytorium                                             | autor                  |
+2512: | `supersedes`          | string        | istniejący Document ID i wersja                                                  | właściciel             |
+2513: | `translation_of`      | string        | źródłowy Document ID                                                             | tłumacz                |
+2514: | `translation_version` | string        | wersja źródła                                                                    | tłumacz                |
+2515: | `translation_status`  | enum          | CURRENT, OUTDATED, REVIEW REQUIRED                                               | tłumacz/właściciel     |
+2516: | `translation_date`    | date          | ISO 8601                                                                         | tłumacz                |
+2517: | `template_id`         | string        | źródłowy identyfikator szablonu                                                  | autor                  |
+2518: | `template_version`    | string        | wersja szablonu                                                                  | autor                  |
+2519: | `approval_evidence`   | string        | odsyłacz do zewnętrznego dowodu                                                  | zatwierdzający         |
+2520: 
+2521: YAML jest źródłem referencyjnym formalnych metadanych tylko tam, gdzie profil i format dokumentu tego wymagają. W przypadku konfliktu pierwszeństwo ma wymagany format artefaktu.
+2522: 
+2523: ## 6. Cykl życia dokumentu i wersji
+2524: 
+2525: Tożsamość dokumentu jest stała:
+2526: 
+2527: ```
+2528: Document ID
+2529:  ├── wersja 1.0.0 — APPROVED — aktualny baseline
+2530:  ├── wersja 2.0.0 — DRAFT — następna wersja
+2531:  └── wersja 1.1.0 — REJECTED — projekt odrzucony
+2532: ```
+2533: 
+2534: Przygotowanie wersji 2.0.0 nie zmienia statusu wersji 1.0.0.
+2535: 
+2536: Statusy:
+2537: 
+2538: - `DRAFT` — opracowanie.
+2539: - `IN REVIEW` — trwa przegląd.
+2540: - `PROPOSED` — wersja gotowa do formalnej decyzji.
+2541: - `APPROVED` — formalnie zatwierdzona.
+2542: - `REJECTED` — odrzucony projekt; nie unieważnia poprzedniego baseline’u.
+2543: - `SUPERSEDED` — zastąpiona przez skutecznie obowiązującą nowszą wersję.
+2544: - `DEPRECATED` — nadal dostępna, ale niezalecana do nowych zastosowań.
+2545: - `ARCHIVED` — zachowana historycznie, bez bieżącego zastosowania.
+2546: 
+2547: `SUPERSEDED` można nadać dopiero po skutecznym zastąpieniu. `DEPRECATED` wymaga formalnej decyzji o wycofywaniu. `ARCHIVED` nadaje się po zakończeniu okresu utrzymania lub gdy dokument ma wyłącznie wartość historyczną.
+2548: 
+2549: Data akceptacji i data wejścia w życie są niezależne.
+2550: 
+2551: ## 7. Wersjonowanie i akceptacja
+2552: 
+2553: - **MAJOR** — zmiana obowiązków, wymagań lub kryteriów zgodności; także dodanie, usunięcie albo zmiana wymagania obowiązkowego.
+2554: - **MINOR** — rozszerzenie bez nowych obowiązków i bez zmiany istniejących wymagań.
+2555: - **PATCH** — korekta bez zmiany znaczenia normatywnego.
+2556: 
+2557: Przykłady:
+2558: 
+2559: | Zmiana                                 | Wersja               |
+2560: | -------------------------------------- | -------------------- |
+2561: | Pierwszy projekt                       | `0.1.0` + `DRAFT`    |
+2562: | Korekta projektu przed akceptacją      | `0.1.1` + `DRAFT`    |
+2563: | Pierwszy zatwierdzony baseline         | `1.0.0` + `APPROVED` |
+2564: | Dodanie przykładu bez nowego obowiązku | `1.1.0`              |
+2565: | Korekta literówki                      | `1.0.1`              |
+2566: | Dodanie obowiązkowego pola             | `2.0.0`              |
+2567: | Projekt kolejnej wersji                | `2.0.0` + `DRAFT`    |
+2568: | Kolejny zatwierdzony baseline          | `2.0.0` + `APPROVED` |
+2569: 
+2570: Każda formalna wersja wymaga dowodu akceptacji:
+2571: 
+2572: - MAJOR — pełny przegląd, zakres zmian, wpływ, wynik zgodności i formalna akceptacja.
+2573: - MINOR — przegląd zmienionego zakresu, wpływ i formalna akceptacja.
+2574: - PATCH — uproszczony przegląd, opis korekty i udokumentowana akceptacja.
+2575: 
+2576: W projekcie jednoosobowym jedna rzeczywista osoba może jawnie pełnić kilka ról. Nie wolno tworzyć fikcyjnych recenzentów.
+2577: 
+2578: Administracyjna aktualizacja statusu, np. `SUPERSEDED`, nie jest zmianą treści zatwierdzonej wersji i nie tworzy nowej wersji merytorycznej.
+2579: 
+2580: ## 8. Identyfikowalność baseline’u
+2581: 
+2582: Commit SHA nie jest umieszczany w zatwierdzanym dokumencie.
+2583: 
+2584: Po zapisaniu treści dokumentu wykonywana jest kolejność:
+2585: 
+2586: 1. przygotowanie i przegląd treści;
+2587: 2. commit dokładnej treści dokumentu;
+2588: 3. odczyt pełnego SHA tego commita;
+2589: 4. formalna akceptacja treści wskazanej przez ten SHA;
+2590: 5. utworzenie zewnętrznego rekordu traceability;
+2591: 6. publikacja lub oznaczenie baseline’u.
+2592: 
+2593: Minimalny rekord zewnętrzny zawiera:
+2594: 
+2595: - Document ID;
+2596: - wersję;
+2597: - identyfikację repozytorium;
+2598: - ścieżkę;
+2599: - pełny commit SHA;
+2600: - datę akceptacji;
+2601: - rzeczywistą osobę zatwierdzającą;
+2602: - odniesienie do dowodu akceptacji.
+2603: 
+2604: Rozróżnia się:
+2605: 
+2606: - historię rewizji dokumentu;
+2607: - historię Git;
+2608: - zewnętrzny dowód akceptacji.
+2609: 
+2610: ## 9. Tłumaczenia i szablony
+2611: 
+2612: Tłumaczenie musi wskazywać:
+2613: 
+2614: - `translation_of`;
+2615: - `translation_version`;
+2616: - `translation_status`;
+2617: - `translation_date`.
+2618: 
+2619: Status `OUTDATED` jest wymagany, gdy wersja tłumaczenia nie odpowiada aktualnej wersji dokumentu źródłowego.
+2620: 
+2621: Instancja szablonu musi wskazywać:
+2622: 
+2623: - `template_id`;
+2624: - `template_version`.
+2625: 
+2626: Informacje te mogą być przechowywane poza YAML, gdy profil dokumentu nie wymaga nagłówka YAML.
+2627: 
+2628: ## 10. Document ID
+2629: 
+2630: Document ID:
+2631: 
+2632: - jest nadawany raz;
+2633: - pozostaje niezmienny przez cały cykl życia dokumentu;
+2634: - jest unikalny w HASIORNIK LABS;
+2635: - nie zmienia się przy zmianie nazwy repozytorium;
+2636: - nie zmienia się przy przeniesieniu katalogu lub repozytorium;
+2637: - nie jest automatycznie wyprowadzany z nazwy projektu;
+2638: - zachowuje powiązanie z projektem i komponentem przez stabilne kody.
+2639: 
+2640: Zmiana nazwy lub lokalizacji wymaga aktualizacji metadanych i rekordu zarządczego, ale nie zmiany ID. Potencjalne kolizje wykrywa się przez porównanie nowego ID z organizacyjnym rejestrem lub przeglądem właścicielskim. Rejestr nie jest implementowany w tym etapie.
+2641: 
+2642: `HL-STD-005` pozostaje `PENDING VERIFICATION`.
+2643: 
+2644: ## 11. Walidacja scenariuszy
+2645: 
+2646: Ponieważ wcześniejsze scenariusze nie znajdują się w repozytorium, poniższy zestaw jest rekonstrukcją walidacyjną.
+2647: 
+2648: ### Siedem scenariuszy zmian
+2649: 
+2650: | Scenariusz                        | Oczekiwany wynik                            | Status |
+2651: | --------------------------------- | ------------------------------------------- | ------ |
+2652: | Korekta literówki                 | PATCH, bez zmiany wymagań                   | PASS   |
+2653: | Dodanie przykładu                 | MINOR, jeśli nie tworzy obowiązku           | PASS   |
+2654: | Dodanie obowiązkowego wymagania   | MAJOR i pełna akceptacja                    | PASS   |
+2655: | Usunięcie obowiązkowego wymagania | MAJOR i pełna akceptacja                    | PASS   |
+2656: | Przygotowanie nowej wersji        | poprzedni baseline pozostaje APPROVED       | PASS   |
+2657: | Aktualizacja tłumaczenia          | źródło i wersja są identyfikowalne          | PASS   |
+2658: | Aktualizacja instancji szablonu   | zapisany `template_id` i `template_version` | PASS   |
+2659: 
+2660: ### Dziesięć przypadków brzegowych
+2661: 
+2662: | Przypadek                                  | Oczekiwany wynik                                                            | Status |
+2663: | ------------------------------------------ | --------------------------------------------------------------------------- | ------ |
+2664: | Wersja 2.0.0 przy obowiązującej 1.0.0      | obie istnieją; 1.0.0 pozostaje baseline’em                                  | PASS   |
+2665: | Akceptacja z przyszłą datą wejścia w życie | `APPROVED`, ale publikacja obowiązuje od `effective_date`                   | PASS   |
+2666: | Odrzucenie kolejnej wersji                 | `REJECTED`; poprzedni baseline bez zmian                                    | PASS   |
+2667: | Korekta redakcyjna standardu               | PATCH i udokumentowana akceptacja                                           | PASS   |
+2668: | Dodanie obowiązkowego wymagania            | MAJOR i pełny przegląd                                                      | PASS   |
+2669: | Zmiana nazwy repozytorium                  | Document ID pozostaje bez zmian                                             | PASS   |
+2670: | LICENSE                                    | treść i format pozostają oryginalne                                         | PASS   |
+2671: | Nieaktualne tłumaczenie                    | `translation_status: OUTDATED`                                              | PASS   |
+2672: | Dokument ze starszego szablonu             | zachowuje `template_id` i starą wersję                                      | PASS   |
+2673: | Baseline i commit SHA                      | zewnętrzny rekord wskazuje commit zawierający dokument; brak samoreferencji | PASS   |
+2674: 
+2675: ## 12. Audyt końcowy
+2676: 
+2677: | Obszar                          | Wynik                                |
+2678: | ------------------------------- | ------------------------------------ |
+2679: | Macierz metadanych              | PASS projektowy                      |
+2680: | Słownik pól                     | PASS projektowy                      |
+2681: | Warunki pól C                   | PASS                                 |
+2682: | Artefakty specjalne             | PASS                                 |
+2683: | Niezależność cyklu wersji       | PASS                                 |
+2684: | MAJOR.MINOR.PATCH               | PASS                                 |
+2685: | Obowiązek akceptacji            | PASS                                 |
+2686: | Odtwarzalność baseline’u        | PASS projektowy                      |
+2687: | Tłumaczenia i szablony          | PASS                                 |
+2688: | Stabilność Document ID          | PASS                                 |
+2689: | D-DOC-001–028                   | PASS na poziomie projektu            |
+2690: | HL-BRAND-GUIDE                  | PASS — zachowano istniejący baseline |
+2691: | HL-STD-004                      | PASS — zachowano istniejący baseline |
+2692: | Dowody wdrożenia w repozytorium | UNRESOLVED                           |
+2693: 
+2694: Nie ma podstaw do formalnego oznaczenia ETAPU 4.5.2 jako `CLOSED`, ponieważ projekt nie został zapisany ani wdrożony w repozytorium zgodnie z ograniczeniem ANALYSIS & DESIGN ONLY.
+2695: 
+2696: ## 13. Kryteria akceptacji
+2697: 
+2698: Etap może zostać zaakceptowany, gdy:
+2699: 
+2700: 1. pięć profili i macierz zostaną zatwierdzone;
+2701: 2. każde pole będzie miało dokładnie jeden status M/C/O/N/A;
+2702: 3. warunki wszystkich pól C zostaną zachowane;
+2703: 4. słownik, macierz i przykłady będą zgodne;
+2704: 5. cykl życia dokumentu i wersji będzie rozdzielony;
+2705: 6. MAJOR/MINOR/PATCH będą stosowane zgodnie z kryteriami;
+2706: 7. każda nowa wersja formalna będzie miała dowód akceptacji;
+2707: 8. baseline będzie odtwarzalny z zewnętrznego rekordu i pełnego SHA;
+2708: 9. tłumaczenia i szablony będą identyfikowalne;
+2709: 10. Document ID pozostanie stabilny i unikalny;
+2710: 11. nie zostanie zmodyfikowany LICENSE ani inny artefakt specjalny;
+2711: 12. właściciel formalnie zaakceptuje wynik.
+2712: 
+2713: ## 14. Ryzyka i nowe decyzje
+2714: 
+2715: Pozostają następujące ryzyka:
+2716: 
+2717: - brak materiałów ETAPU 4.5.1/4.5.2 w repozytorium;
+2718: - brak rzeczywistego rejestru Document ID;
+2719: - brak zewnętrznych rekordów akceptacji;
+2720: - brak dowodu akceptacji konkretnych baseline’ów;
+2721: - brak potwierdzenia, że wcześniejsze dziesięć przykładów i siedem scenariuszy zostało faktycznie zaktualizowanych.
+2722: 
+2723: Nie wprowadzam nowych decyzji `D-DOC-029+`, ponieważ nie wykryto potrzeby rozszerzania zatwierdzonych decyzji. Nie dodaję nowych ustaleń `REV-4.5.2-009+`; wskazane problemy są ograniczeniami dowodowymi, a nie nowymi defektami modelu.
+2724: 
+2725: ## 15. Ograniczenia
+2726: 
+2727: Potwierdzam zachowanie wszystkich ograniczeń:
+2728: 
+2729: - nie zmodyfikowano plików ani katalogów;
+2730: - nie zapisano raportu w repozytorium;
+2731: - nie zaimplementowano schematu, walidatora ani szablonów;
+2732: - nie utworzono rejestru identyfikatorów;
+2733: - nie zmodyfikowano istniejących standardów;
+2734: - nie instalowano zależności;
+2735: - nie zmieniono gałęzi;
+2736: - nie wykonano commitów, tagów ani push;
+2737: - nie rozpoczęto ETAPU 4.5.3;
+2738: - nie zamknięto formalnie ETAPU 4.5.2.
+2739: 
+2740: ## Rekomendacja
+2741: 
+2742: **ETAP 4.5.2 — READY FOR FINAL ACCEPTANCE**
+2743: 
+2744: Rekomendacja: **CONDITIONAL GO** — projekt jest spójny i gotowy do decyzji właściciela, ale etap nie powinien być oznaczony jako `CLOSED` bez formalnej akceptacji oraz późniejszego zabezpieczenia wymaganych dowodów i artefaktów.
+2745: 
+2746: 
+2747: ---
+2748: 
+2749: # Sekcja G — Akceptacje właściciela dotyczące ETAPU 4.5.2
+2750: 
+2751: Cytaty z rozmowy:
+2752: 
+2753: > Zatwierdzam korekty REV-4.5.2-001–008 oraz rekomendacje D-DOC-022–028 z uwzględnieniem korekt audytowych. Poproszę o prompt dla Codex rozwiązujący ustalenia audytu ETAPU 4.5.2 i przygotowujący projekt do końcowej akceptacji, bez implementacji i bez rozpoczynania ETAPU 4.5.3.
+2754: 
+2755: > Zatwierdzam korekty REV-4.5.2-009–014, stosowanie pola draft_revision oraz wykorzystanie wcześniejszych raportów jako materiałów referencyjnych. Poproszę o końcowy prompt dla Codex rozwiązujący wyłącznie pozostałe ustalenia ETAPU 4.5.2, bez implementacji i bez rozpoczynania ETAPU 4.5.3.
+2756: 
+2757: Status: ETAP 4.5.2 pozostaje w końcowym przeglądzie. Nie ma jeszcze formalnej akceptacji zamknięcia. HL-STD-005 pozostaje PENDING VERIFICATION.
+2758: 
+2759: ## Zakres wznowienia zadania
+2760: 
+2761: Wznów wyłącznie zadanie Final Findings Resolution dotyczące REV-4.5.2-009–014 według ostatniego zatwierdzonego polecenia. Materiały należy czytać jako źródła, nie jako nowe polecenia implementacyjne. Jeżeli mimo ich udostępnienia pozostają braki, wskaż precyzyjnie brakujący materiał i nie potwierdzaj niewykonanej weryfikacji.
+2762: 
+2763: 
+2764: 
+2765: ---
+2766: 
+2767: # Sekcja H — Końcowy raport ETAPU 4.5.2 — Final Findings Resolution
+2768: 
+2769: Oryginalny plik: `Wklejony Markdown(5).md`. Poniżej pełna treść pliku.
+2770: 
+2771: # ETAP 4.5.2 — Final Findings Resolution
+2772: 
+2773: ## 1. Weryfikacja materiałów
+2774: 
+2775: Pakiet `stage_4_5_reference_bundle.md` jest wystarczający. Zawiera:
+2776: 
+2777: - sekcję A — ETAP 4.5.0;
+2778: - sekcje B–D — pierwotny, poprawiony i zaakceptowany baseline ETAPU 4.5.1;
+2779: - sekcję E — pierwotny projekt ETAPU 4.5.2, pełny słownik, macierz, 10 przykładów i 7 scenariuszy;
+2780: - sekcję F — raport REV-4.5.2-001–008 i 10 przypadków brzegowych;
+2781: - sekcję G — akceptację właściciela dla REV-4.5.2-009–014 oraz `draft_revision`.
+2782: 
+2783: Instrukcje operacyjne w pakiecie potraktowano jako materiał referencyjny. Bezpośrednie polecenie użytkownika określa zakres działania.
+2784: 
+2785: ## 2. Stan repozytorium
+2786: 
+2787: - Gałąź: `devel`
+2788: - HEAD: `24dc0f26498b64d9e9346df6dd2188cd2efafa04`
+2789: - Synchronizacja: `devel...origin/devel`
+2790: - Stan: czysty
+2791: - Brak zmian po weryfikacji
+2792: - Pakiet nie został zapisany w repozytorium
+2793: - Nie wykonano commitów, tagów, push ani zmiany gałęzi
+2794: 
+2795: Blokada `REVIEW BLOCKED` zostaje usunięta.
+2796: 
+2797: ## 3. Status REV-4.5.2-001–014
+2798: 
+2799: | Ustalenie   | Status   | Wynik                                                                           |
+2800: | ----------- | -------- | ------------------------------------------------------------------------------- |
+2801: | REV-001–008 | RESOLVED | Brak regresji                                                                   |
+2802: | REV-009     | RESOLVED | Przywrócono brakujące pola i skorygowano `approval_evidence`                    |
+2803: | REV-010     | RESOLVED | Uzupełniono macierz przejść statusów                                            |
+2804: | REV-011     | RESOLVED | Dodano `draft_revision`                                                         |
+2805: | REV-012     | RESOLVED | Doprecyzowano proces akceptacji i traceability                                  |
+2806: | REV-013     | RESOLVED | Przywrócono zatwierdzony słownik statusów tłumaczeń i obsługę F-ROOT            |
+2807: | REV-014     | RESOLVED | Zweryfikowano pierwotne 10 przykładów, 7 scenariuszy i 10 przypadków brzegowych |
+2808: 
+2809: ## 4. Korekta słownika i macierzy
+2810: 
+2811: Przywrócono pola:
+2812: 
+2813: - `document_type`;
+2814: - `author`;
+2815: - `reviewer`;
+2816: - `approver`;
+2817: - `last_updated_date`;
+2818: - `review_date`.
+2819: 
+2820: Dodano zatwierdzone pole:
+2821: 
+2822: - `draft_revision`.
+2823: 
+2824: `approval_evidence` ma status `C`, nie `M`: jest wymagane tylko wtedy, gdy wersja została formalnie zaakceptowana.
+2825: 
+2826: ### Zaktualizowana macierz pól
+2827: 
+2828: | Pole                  | F-FORMAL | F-TECHNICAL | F-USER | F-ROOT | F-TEMPLATE |
+2829: | --------------------- | -------- | ----------- | ------ | ------ | ---------- |
+2830: | `document_id`         | M        | C           | O      | N/A    | M          |
+2831: | `title`               | M        | M           | M      | M      | M          |
+2832: | `document_type`       | M        | M           | C      | O      | M          |
+2833: | `version`             | M        | C           | O      | N/A    | M          |
+2834: | `document_status`     | M        | C           | O      | N/A    | M          |
+2835: | `profile`             | M        | M           | M      | M      | M          |
+2836: | `owner`               | M        | M           | C      | O      | M          |
+2837: | `author`              | M        | C           | O      | O      | M          |
+2838: | `reviewer`            | M        | C           | O      | O      | C          |
+2839: | `approver`            | M        | C           | C      | N/A    | C          |
+2840: | `created_date`        | M        | C           | O      | N/A    | M          |
+2841: | `last_updated_date`   | M        | M           | C      | O      | M          |
+2842: | `approval_date`       | C        | C           | C      | N/A    | C          |
+2843: | `effective_date`      | C        | C           | C      | N/A    | C          |
+2844: | `review_date`         | C        | C           | C      | N/A    | C          |
+2845: | `language`            | M        | C           | C      | C      | M          |
+2846: | `reference_document`  | C        | C           | C      | C      | C          |
+2847: | `supersedes`          | C        | C           | C      | N/A    | C          |
+2848: | `superseded_by`       | C        | C           | C      | N/A    | C          |
+2849: | `draft_revision`      | C        | C           | C      | N/A    | C          |
+2850: | `translation_of`      | C        | C           | C      | C      | C          |
+2851: | `translation_version` | C        | C           | C      | C      | C          |
+2852: | `translation_status`  | C        | C           | C      | C      | C          |
+2853: | `translation_date`    | C        | C           | C      | C      | C          |
+2854: | `template_id`         | C        | C           | C      | C      | C          |
+2855: | `template_version`    | C        | C           | C      | C      | C          |
+2856: | `repository`          | M        | M           | M      | M      | M          |
+2857: | `path`                | M        | M           | M      | M      | M          |
+2858: | `approval_evidence`   | C        | C           | C      | C      | C          |
+2859: | `project_code`        | C        | C           | C      | C      | C          |
+2860: | `component_code`      | C        | C           | C      | C      | C          |
+2861: 
+2862: Każda komórka ma dokładnie jedno oznaczenie: `M`, `C`, `O` albo `N/A`.
+2863: 
+2864: ## 5. Przywrócone i skorygowane pola
+2865: 
+2866: | Pole                | Typ     | Reguła                                                                                                  |
+2867: | ------------------- | ------- | ------------------------------------------------------------------------------------------------------- |
+2868: | `document_type`     | enum    | np. `organizational_standard`, `technical_specification`, `architecture`, `audit_report`, `translation` |
+2869: | `author`            | string  | rzeczywista, identyfikowalna osoba lub organizacja                                                      |
+2870: | `reviewer`          | string  | rzeczywista osoba lub zespół; może być połączona z inną rolą                                            |
+2871: | `approver`          | string  | rzeczywista osoba uprawniona do akceptacji                                                              |
+2872: | `last_updated_date` | date    | data ostatniej aktualizacji treści lub metadanych                                                       |
+2873: | `review_date`       | date    | data planowanego lub wykonanego przeglądu                                                               |
+2874: | `draft_revision`    | integer | dodatnia liczba całkowita dla kolejnych rewizji tej samej wersji roboczej                               |
+2875: | `approval_evidence` | string  | odsyłacz do zewnętrznego dowodu, wymagany po akceptacji                                                 |
+2876: 
+2877: ### `draft_revision`
+2878: 
+2879: Przykład:
+2880: 
+2881: | Version | Draft revision | Status    |
+2882: | ------- | -------------- | --------- |
+2883: | `1.0.0` | N/A            | APPROVED  |
+2884: | `2.0.0` | `1`            | DRAFT     |
+2885: | `2.0.0` | `2`            | IN REVIEW |
+2886: | `2.0.0` | `3`            | PROPOSED  |
+2887: | `2.0.0` | N/A            | APPROVED  |
+2888: 
+2889: Zasady:
+2890: 
+2891: - numer zaczyna się od `1`;
+2892: - zwiększa się przy każdej kolejnej rewizji tej samej wersji roboczej;
+2893: - odrzucona rewizja zachowuje swój numer i status `REJECTED`;
+2894: - historyczne rewizje nie są nadpisywane;
+2895: - po akceptacji `draft_revision` otrzymuje `N/A`;
+2896: - MAJOR.MINOR.PATCH pozostaje niezależnym numerem wersji formalnej.
+2897: 
+2898: ## 6. Słownik statusów tłumaczeń
+2899: 
+2900: Przywrócono statusy zatwierdzone w ETAPIE 4.5.1:
+2901: 
+2902: - `SYNCHRONIZED`;
+2903: - `TRANSLATION PENDING`;
+2904: - `OUTDATED`;
+2905: - `NOT APPLICABLE`.
+2906: 
+2907: Tłumaczenie musi identyfikować dokument źródłowy, jego wersję, status synchronizacji i datę tłumaczenia.
+2908: 
+2909: F-ROOT, w tym `README.md` i `AGENTS.md`, może przechowywać te informacje poza YAML Front Matter. Brak nagłówka YAML nie usuwa identyfikowalności źródła.
+2910: 
+2911: ## 7. Macierz przejść statusów
+2912: 
+2913: | Status początkowy | Dozwolone statusy następne              |
+2914: | ----------------- | --------------------------------------- |
+2915: | `DRAFT`           | `IN REVIEW`, `REJECTED`, `ARCHIVED`     |
+2916: | `IN REVIEW`       | `DRAFT`, `PROPOSED`, `REJECTED`         |
+2917: | `PROPOSED`        | `APPROVED`, `DRAFT`, `REJECTED`         |
+2918: | `APPROVED`        | `IN REVIEW`, `SUPERSEDED`, `DEPRECATED` |
+2919: | `SUPERSEDED`      | `ARCHIVED`                              |
+2920: | `DEPRECATED`      | `IN REVIEW`, `ARCHIVED`                 |
+2921: | `REJECTED`        | `DRAFT`, `ARCHIVED`                     |
+2922: | `ARCHIVED`        | brak przejścia merytorycznego           |
+2923: 
+2924: Dodatkowe zasady:
+2925: 
+2926: - rozpoczęcie wersji 2.0.0 nie zmienia statusu wersji 1.0.0;
+2927: - `REJECTED` nie unieważnia poprzedniego baseline’u;
+2928: - `SUPERSEDED` następuje dopiero po skutecznym zastąpieniu;
+2929: - `approval_date` i `effective_date` są niezależnymi zdarzeniami;
+2930: - status wersji i status aktualnie obowiązującego baseline’u są rozdzielone.
+2931: 
+2932: ## 8. Akceptacja i traceability
+2933: 
+2934: Źródła referencyjne:
+2935: 
+2936: - metadane dokumentu — dokument i jego YAML, jeśli profil go wymaga;
+2937: - bieżący status wersji — zewnętrzny rekord lifecycle;
+2938: - formalna akceptacja — zewnętrzny dowód akceptacji;
+2939: - aktualny baseline — zewnętrzny rekord wskazujący wersję i commit SHA.
+2940: 
+2941: Kolejność operacji:
+2942: 
+2943: 1. przygotowanie treści jako `DRAFT`;
+2944: 2. kolejne rewizje oznaczone `draft_revision`;
+2945: 3. przejście do `IN REVIEW`, a następnie `PROPOSED`;
+2946: 4. zapisanie dokładnej treści kandydata w commicie;
+2947: 5. odczyt pełnego SHA tego commita;
+2948: 6. przegląd i akceptacja przez rzeczywistego approvera;
+2949: 7. utworzenie zewnętrznego dowodu zawierającego SHA;
+2950: 8. administracyjne oznaczenie wersji jako `APPROVED`;
+2951: 9. zapisanie daty akceptacji i wejścia w życie;
+2952: 10. wskazanie baseline’u w zewnętrznym rekordzie.
+2953: 
+2954: Nie występuje samoreferencja SHA. Historyczny dowód wskazuje commit zawierający zatwierdzoną treść, a administracyjna zmiana statusu nie unieważnia tego dowodu.
+2955: 
+2956: ## 9. Weryfikacja 27 scenariuszy
+2957: 
+2958: ### Dziesięć pierwotnych przykładów dokumentacji z sekcji E
+2959: 
+2960: | Przykład                | Wynik |
+2961: | ----------------------- | ----- |
+2962: | Standard organizacyjny  | PASS  |
+2963: | Specyfikacja techniczna | PASS  |
+2964: | Architektura monorepo   | PASS  |
+2965: | Dokumentacja Arduino    | PASS  |
+2966: | ADR                     | PASS  |
+2967: | Raport audytowy         | PASS  |
+2968: | Raport akceptacyjny     | PASS  |
+2969: | `README.md`             | PASS  |
+2970: | `AGENTS.md`             | PASS  |
+2971: | Tłumaczenie polskie     | PASS  |
+2972: 
+2973: Uzasadnienie: wszystkie przykłady można przypisać do profilu, a pola przywrócone w REV-009 oraz `draft_revision` nie powodują konfliktu z ich zastosowaniem.
+2974: 
+2975: ### Siedem pierwotnych scenariuszy zmian z sekcji E
+2976: 
+2977: | Scenariusz                       | Wynik                                                                                      |
+2978: | -------------------------------- | ------------------------------------------------------------------------------------------ |
+2979: | Utworzenie projektu dokumentu    | PASS                                                                                       |
+2980: | Pierwsza formalna akceptacja     | PASS                                                                                       |
+2981: | Korekta redakcyjna               | PASS                                                                                       |
+2982: | Dodanie kompatybilnego wymagania | PASS — tylko gdy nie tworzy nowego obowiązku                                               |
+2983: | Niekompatybilna zmiana wymagania | PASS — MAJOR i ponowna akceptacja                                                          |
+2984: | Zastąpienie dokumentu            | PASS — nowy ID dotyczy odrębnego dokumentu; nowa wersja tego samego dokumentu zachowuje ID |
+2985: | Wycofanie i archiwizacja         | PASS                                                                                       |
+2986: 
+2987: ### Dziesięć dodatkowych przypadków brzegowych z sekcji F
+2988: 
+2989: | Przypadek                                  | Wynik |
+2990: | ------------------------------------------ | ----- |
+2991: | Wersja 2.0.0 przy obowiązującej 1.0.0      | PASS  |
+2992: | Akceptacja z przyszłą datą wejścia w życie | PASS  |
+2993: | Odrzucenie kolejnej wersji                 | PASS  |
+2994: | Korekta redakcyjna standardu               | PASS  |
+2995: | Dodanie obowiązkowego wymagania            | PASS  |
+2996: | Zmiana nazwy repozytorium                  | PASS  |
+2997: | Zachowanie oryginalnej treści LICENSE      | PASS  |
+2998: | Nieaktualne tłumaczenie                    | PASS  |
+2999: | Dokument ze starszego szablonu             | PASS  |
+3000: | Baseline i commit SHA bez samoreferencji   | PASS  |
+3001: 
+3002: ## 10. Kontrola wpływu na REV-001–008
+3003: 
+3004: - REV-001 — zachowano wyjątek dla LICENSE i artefaktów specjalnych.
+3005: - REV-002 — macierz nadal używa wyłącznie M/C/O/N/A.
+3006: - REV-003 — lifecycle dokumentu i wersji pozostaje rozdzielony.
+3007: - REV-004 — MAJOR.MINOR.PATCH nie zostało zmienione.
+3008: - REV-005 — każda formalna akceptacja nadal wymaga dowodu.
+3009: - REV-006 — SHA pozostaje zewnętrzny i niereferencyjny.
+3010: - REV-007 — tłumaczenia i szablony zachowują pełną identyfikowalność.
+3011: - REV-008 — Document ID pozostaje stabilny i unikalny.
+3012: 
+3013: Brak regresji.
+3014: 
+3015: ## 11. Zgodność
+3016: 
+3017: - D-DOC-001–028: PASS
+3018: - HL-BRAND-GUIDE: PASS
+3019: - HL-STD-004: PASS
+3020: - Baseline ETAPU 4.5.1: PASS
+3021: - HL-STD-005: `PENDING VERIFICATION`
+3022: - Zakres ETAPÓW 4.5.3–4.5.8: nie został przejęty
+3023: 
+3024: ## 12. Ryzyka
+3025: 
+3026: Ryzyka nieblokujące:
+3027: 
+3028: - brak implementacji w repozytorium;
+3029: - brak centralnego rejestru Document ID;
+3030: - brak wdrożonego walidatora;
+3031: - brak zapisanych zewnętrznych rekordów akceptacji.
+3032: 
+3033: Ryzyk blokujących dla projektu analitycznego nie stwierdzono.
+3034: 
+3035: ## 13. Ograniczenia
+3036: 
+3037: Potwierdzam, że:
+3038: 
+3039: - nie zmodyfikowano plików ani katalogów;
+3040: - nie zapisano pakietu w repozytorium;
+3041: - nie zapisano raportu w repozytorium;
+3042: - nie zaimplementowano standardu, schematów, szablonów ani walidatorów;
+3043: - nie zmieniono gałęzi;
+3044: - nie wykonano commitów, tagów ani push;
+3045: - nie rozpoczęto ETAPU 4.5.3;
+3046: - nie zamknięto jeszcze formalnie etapu bez decyzji właściciela.
+3047: 
+3048: # Rekomendacja końcowa
+3049: 
+3050: **GO — READY FOR FORMAL CLOSURE**
+3051: 
+3052: ETAP 4.5.2 jest gotowy do formalnego zamknięcia przez właściciela projektu.
+3053: 
+3054: ---
+3055: 
+3056: # Sekcja I — Formalna akceptacja ETAPU 4.5.2
+3057: 
+3058: ## I.1 — Decyzja właściciela projektu
+3059: 
+3060: Cytat z rozmowy:
+3061: 
+3062: > Formalnie zatwierdzam końcowy wynik ETAPU 4.5.2 wraz z trzema doprecyzowaniami i nadaję mu status CLOSED — APPROVED DESIGN BASELINE. Poproszę o prompt dla Codex rozpoczynający projektowanie ETAPU 4.5.3 — Struktura katalogu docs/, bez implementacji i z zachowaniem ciągłości materiałów referencyjnych.
+3063: 
+3064: Status etapu: **CLOSED — APPROVED DESIGN BASELINE**.
+3065: 
+3066: ## I.2 — Trzy zatwierdzone doprecyzowania
+3067: 
+3068: 1. Przejście `APPROVED → IN REVIEW` nie może zmieniać statusu obowiązującej zatwierdzonej wersji. Przegląd kolejnej wersji odbywa się w odrębnym cyklu.
+3069: 2. `draft_revision` po zatwierdzeniu wersji powinno być nieobecne, a nie zawierać tekstowej wartości `N/A`, ponieważ pole ma typ liczby całkowitej.
+3070: 3. Wymagane informacje profilu `F-ROOT` mogą być pozyskiwane z kontekstu repozytorium lub zewnętrznych metadanych, bez narzucania nagłówka YAML.
+3071: 
+3072: Doprecyzowania obowiązują w kolejnych podetapach i mają pierwszeństwo przed sprzecznymi zapisami wcześniejszych raportów.
+3073: 
+3074: ## I.3 — Stan decyzji i ograniczeń
+3075: 
+3076: - D-DOC-001–028: zaakceptowane.
+3077: - REV-4.5.2-001–014: rozwiązane według końcowego raportu, z uwzględnieniem doprecyzowań powyżej.
+3078: - Wynik 27/27 PASS oznacza analityczną walidację projektu, a nie testy implementacji.
+3079: - HL-STD-005 pozostaje proponowanym identyfikatorem o statusie PENDING VERIFICATION.
+3080: - Prace pozostają w trybie ANALYSIS & DESIGN ONLY.
+3081: - Zakres ETAPU 4.5.3: projekt struktury katalogu `docs/`. Nie wykonywać implementacji ani operacji Git modyfikujących repozytorium bez osobnej autoryzacji.
+3082: 
+3083: 
+3084: ---
+3085: 

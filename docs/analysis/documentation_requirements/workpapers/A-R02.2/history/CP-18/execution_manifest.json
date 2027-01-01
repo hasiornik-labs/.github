@@ -1,0 +1,9 @@
+{
+  "status": "IN_PROGRESS",
+  "groups_reviewed_against_profile_interface": 31,
+  "matrix_cells_verified": 155,
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "historical_register_sha256": "506738cf8549c739519c35eb5f19dbc2cada1a0b1401701dcd27dcb9663f9ad7",
+  "import_authorized": false,
+  "exhaustive_deduplication": false
+}

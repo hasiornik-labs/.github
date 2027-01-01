@@ -1,0 +1,54 @@
+name: Documentation Validator (Warning Mode)
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main, devel, 'feature/**']
+
+permissions:
+  contents: read
+
+jobs:
+  documentation-validation:
+    name: Read-only documentation validation
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Run validator in WARNING MODE
+        id: validate
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path validation-evidence | Out-Null
+          python -m src.documentation_validator.cli validate . --domain Organizational --topology single-component --visibility public --lifecycle active --warning-mode --output validation-evidence/validation-report.json 2> validation-evidence/stderr.txt
+          $exitCode = $LASTEXITCODE
+          $classification = switch ($exitCode) {
+            0 { 'PASS_OR_WARNING_ONLY' }
+            1 { 'UNRESOLVED_OR_MANUAL_FINDINGS' }
+            2 { 'DOCUMENTATION_NONCONFORMITIES' }
+            default { 'TECHNICAL_EXECUTION_ERROR' }
+          }
+          [ordered]@{
+            command = 'python -m src.documentation_validator.cli validate . --domain Organizational --topology single-component --visibility public --lifecycle active --warning-mode --output validation-evidence/validation-report.json'
+            exit_code = $exitCode
+            classification = $classification
+            enforcement_mode = 'DISABLED'
+          } | ConvertTo-Json | Set-Content validation-evidence/execution-result.json
+          if ($exitCode -eq 3) { exit 1 }
+          exit 0
+
+      - name: Upload structured validation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentation-validator-${{ github.run_id }}
+          path: validation-evidence/
+          if-no-files-found: error

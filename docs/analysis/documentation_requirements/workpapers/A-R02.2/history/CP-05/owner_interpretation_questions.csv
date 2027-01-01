@@ -1,0 +1,11 @@
+proposal_id,field,profile,question,source_lines,status,default
+EIP-013,document_type,F-USER,Under which explicit condition must document_type be provided for F-USER?,1960;2832;2868,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-033,owner,F-USER,Under which explicit condition must owner be provided for F-USER?,1963;2503;2836,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-037,author,F-TECHNICAL,Under which explicit condition must author be provided for F-TECHNICAL?,1964;2837;2869,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-042,reviewer,F-TECHNICAL,Under which explicit condition must reviewer be provided for F-TECHNICAL?,1965;2838;2870;2948,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-045,reviewer,F-TEMPLATE,Under which explicit condition must reviewer be provided for F-TEMPLATE?,1965;2838;2870;2948,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-052,created_date,F-TECHNICAL,Under which explicit condition must created_date be provided for F-TECHNICAL?,1967;2507;2840,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-058,last_updated_date,F-USER,Under which explicit condition must last_updated_date be provided for F-USER?,1968;2841;2872,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-077,language,F-TECHNICAL,Under which explicit condition must language be provided for F-TECHNICAL?,1972;2506;2845;3070,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-078,language,F-USER,Under which explicit condition must language be provided for F-USER?,1972;2506;2845;3070,OPEN,Preserve C; do not infer PASS or change designation.
+EIP-079,language,F-ROOT,Under which explicit condition must language be provided for F-ROOT?,1972;2506;2845;3070,OPEN,Preserve C; do not infer PASS or change designation.

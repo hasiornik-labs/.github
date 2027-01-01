@@ -1,0 +1,9 @@
+{
+  "status": "IN_PROGRESS",
+  "candidate_count": 223,
+  "corrected": 11,
+  "unchanged": 212,
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "import_authorized": false,
+  "repository_modified": false
+}

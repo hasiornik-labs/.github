@@ -1,0 +1,1191 @@
+﻿"block_id","source_range","heading","source_text","clause_type","source_grounded_decision","linked_records","verification_rule","disposition_reason","remaining_limitation"
+"EIB-001","1896-1899","# Sekcja E — ETAP 4.5.2 — pierwotny projekt metadanych, statusów i wersjonowania","# Sekcja E — ETAP 4.5.2 — pierwotny projekt metadanych, statusów i wersjonowania
+
+Oryginalny plik: `Wklejony Markdown(3).md`. Poniżej pełna treść pliku.
+","SOURCE_ORIENTATION","Historical source header and provenance; no operative obligation by itself.","","Record as source context; do not allocate candidate.","Introduces Section E and original-file provenance.","Independent re-review required; no canonical allocation or import"
+"EIB-002","1900-1901","# ETAP 4.5.2 — Documentation Metadata, Lifecycle Status and Versioning","# ETAP 4.5.2 — Documentation Metadata, Lifecycle Status and Versioning
+","DESIGN_SCOPE","Documentation metadata/lifecycle/versioning design scope.","","Use as scope boundary, not as independent requirement.","Section title establishes analytical subject.","Independent re-review required; no canonical allocation or import"
+"EIB-003","1902-1918","## 1. Stan repozytorium","## 1. Stan repozytorium
+
+- Repozytorium: `hasiornik-labs/.github`
+- Gałąź: `devel`
+- HEAD: `24dc0f26498b64d9e9346df6dd2188cd2efafa04`
+- Upstream: `origin/devel`
+- Status Git: czysty
+- Brak zmian staged, unstaged i untracked
+- Brak nowych plików i katalogów
+- Brak commitów, tagów, push i zmiany gałęzi
+
+ETAP 4.5.1 pozostaje zatwierdzonym baseline’em projektowym. `HL-STD-005` nadal ma status `PENDING VERIFICATION`.
+
+Istniejące dokumenty nie zostały zmodyfikowane.
+
+---
+","HISTORICAL_CONFIGURATION","Historical repository-state assertion; not current configuration evidence.","","Retain as historical evidence; compare against current execution state.","Lines state old branch/HEAD and clean status.","Independent re-review required; no canonical allocation or import"
+"EIB-004","1919-1930","## 2. Profile dokumentacji i metadanych","## 2. Profile dokumentacji i metadanych
+
+Zgodnie z `D-DOC-002` nie każdy Markdown wymaga formalnego nagłówka metadanych.
+
+| Profil        | Zakres                                                                                                                              | Poziom formalizacji                       |
+| ------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| `F-FORMAL`    | standardy, polityki, specyfikacje, wymagania, formalna architektura, ADR, raporty audytowe i akceptacyjne, `LICENSE`, `SECURITY.md` | pełny                                     |
+| `F-TECHNICAL` | techniczna dokumentacja komponentów i uproszczona architektura                                                                      | kontrolowany                              |
+| `F-USER`      | instrukcje użytkownika, `CHANGELOG.md`, `CONTRIBUTING.md`                                                                           | uproszczony                               |
+| `F-ROOT`      | `README.md`, `AGENTS.md`                                                                                                            | minimalny                                 |
+| `F-TEMPLATE`  | szablony wielokrotnego wykorzystania                                                                                                | pełny dla szablonu, zmienne dla instancji |
+","PROFILE_APPLICABILITY","Profile taxonomy and non-universal metadata applicability.","","Select profile before evaluating field obligations.","Profile table limits formal metadata to applicable profiles.","Independent re-review required; no canonical allocation or import"
+"EIB-005","1931-1953","### Przyporządkowanie kategorii","### Przyporządkowanie kategorii
+
+| Kategoria                 | Profil                                            |
+| ------------------------- | ------------------------------------------------- |
+| Standardy organizacyjne   | `F-FORMAL`                                        |
+| Polityki                  | `F-FORMAL`                                        |
+| Specyfikacje              | `F-FORMAL`                                        |
+| Wymagania                 | `F-FORMAL`                                        |
+| Dokumentacja architektury | `F-FORMAL` lub `F-TECHNICAL`, zależnie od poziomu |
+| ADR i rekordy decyzji     | `F-FORMAL`                                        |
+| Raporty audytowe          | `F-FORMAL`                                        |
+| Raporty akceptacyjne      | `F-FORMAL`                                        |
+| Instrukcje użytkownika    | `F-USER`                                          |
+| `README.md`               | `F-ROOT`                                          |
+| `AGENTS.md`               | `F-ROOT`                                          |
+| `CHANGELOG.md`            | `F-USER`                                          |
+| `CONTRIBUTING.md`         | `F-USER`                                          |
+| `SECURITY.md`             | `F-FORMAL`                                        |
+| `LICENSE`                 | `F-FORMAL`                                        |
+| Szablony dokumentacji     | `F-TEMPLATE`                                      |
+
+---
+","PROFILE_CATEGORY_MAPPING","Category-to-profile design mapping; no blanket obligation.","","Verify category/profile mapping and retain profile-specific scope.","Category table assigns examples to profiles.","Independent re-review required; no canonical allocation or import"
+"EIB-006","1954-1978","## 3. Słownik pól metadanych","## 3. Słownik pól metadanych
+
+| Pole                 | Typ i format                                            | Obowiązkowość                                                                | Walidacja / odpowiedzialność                         |
+| -------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------- |
+| `Document ID`        | stabilny tekst ASCII, format zależny od klasy dokumentu | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | unikalny; nadawany przez właściciela dokumentu       |
+| `Title`              | tekst UTF-8                                             | M dla wszystkich profili                                                     | zgodny z tytułem dokumentu; aktualizuje Author/Owner |
+| `Document Type`      | zamknięta wartość słownikowa                            | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | wartość z zatwierdzonego katalogu typów              |
+| `Version`            | `MAJOR.MINOR.PATCH`                                     | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | zgodna z polityką wersjonowania                      |
+| `Status`             | wartość z lifecycle dokumentu                           | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: N/A; `F-TEMPLATE`: M | tylko dozwolone przejścia                            |
+| `Owner`              | osoba lub stabilny zespół                               | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | właściciel odpowiada za aktualność                   |
+| `Author`             | osoba lub identyfikowalny autor                         | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-USER`: O; `F-ROOT`: O; `F-TEMPLATE`: M   | nie wolno używać fikcyjnych osób                     |
+| `Reviewer`           | osoba lub zespół                                        | `F-FORMAL`: M przed akceptacją; `F-TECHNICAL`: C; pozostałe: O/N/A           | musi istnieć przed formalnym zatwierdzeniem          |
+| `Approver`           | osoba uprawniona do akceptacji                          | `F-FORMAL`: M przy `APPROVED`; `F-TECHNICAL`: C; pozostałe: O/N/A            | może łączyć role w projekcie jednoosobowym           |
+| `Created Date`       | ISO 8601, `YYYY-MM-DD`                                  | `F-FORMAL`: M; `F-TECHNICAL`: C; `F-TEMPLATE`: M                             | niezmienna po utworzeniu                             |
+| `Last Updated Date`  | ISO 8601                                                | `F-FORMAL`: M; `F-TECHNICAL`: M; `F-USER`: C; `F-ROOT`: O; `F-TEMPLATE`: M   | aktualizuje Author/Owner                             |
+| `Approval Date`      | ISO 8601                                                | C — wymagane dla dokumentu zatwierdzonego                                    | nie może poprzedzać utworzenia                       |
+| `Effective Date`     | ISO 8601                                                | C — wymagane dla dokumentu normatywnego                                      | wymagane przed użyciem jako baseline                 |
+| `Review Date`        | ISO 8601                                                | C — dla dokumentów okresowo przeglądanych                                    | musi być późniejsza od `Effective Date`              |
+| `Language`           | kod ISO 639-1, np. `en`, `pl`                           | `F-FORMAL`: M; pozostałe: C/O                                                | `en` jest językiem referencyjnym                     |
+| `Reference Document` | Document ID i opcjonalnie ścieżka                       | C                                                                            | wymagane dla tłumaczeń i dokumentów zależnych        |
+| `Supersedes`         | Document ID + opcjonalnie wersja                        | C                                                                            | wskazuje bezpośrednio zastępowany dokument           |
+| `Superseded By`      | Document ID + wersja                                    | C                                                                            | uzupełniane po zastąpieniu dokumentu                 |
+
+Daty automatyczne raportów stosują UTC. Daty prezentowane użytkownikowi mogą dodatkowo zawierać czas lokalny `Europe/Warsaw`.
+","FIELD_DEFINITION","Field dictionary defines type, validation and responsible authority; each field is separately mapped in the effective 31-row register.","EIP-001–EIP-155; META-GROUP-01–31","Check each field against EIB-047/H.5 definition and evidence role; blank rule is not absence.","Dictionary is operative field-definition source.","Independent re-review required; no canonical allocation or import"
+"EIB-007","1979-1989","## 3.1. Redundancja pól","## 3.1. Redundancja pól
+
+- `Document ID` nie zastępuje nazwy pliku.
+- `Version` nie zastępuje numeru wersji produktu.
+- `Owner` nie zastępuje `Repository Maintainer`.
+- `Approval Date` nie zastępuje daty commita.
+- `Reference Document` nie zastępuje linku do źródła.
+- `Superseded By` można pominąć do czasu faktycznego zastąpienia dokumentu.
+
+---
+","NON_REDUNDANCY_CONTROL","Non-substitution rules keep identity, version, approval date, commit date and reference links distinct.","EIP-213;EIP-214;EIP-215;EIP-216;EIP-217;EIP-091..095","Test candidate claims against the stated non-substitution pairs.","Explicitly separates document ID, filename, version, product version and roles.","Independent re-review required; no canonical allocation or import"
+"EIB-008","1990-1991","## 4. Format metadanych","## 4. Format metadanych
+","FORMAT_OPTIONS","Markdown and YAML are alternative format designs, not coequal mandatory sources.","","Apply required artifact format before metadata validation.","Format section compares trade-offs.","Independent re-review required; no canonical allocation or import"
+"EIB-009","1992-2005","### Tabela Markdown","### Tabela Markdown
+
+Zalety:
+
+- zgodna z istniejącymi dokumentami organizacyjnymi;
+- czytelna dla człowieka;
+- nie wymaga dodatkowego parsera.
+
+Wady:
+
+- trudniejsza walidacja;
+- brak jednolitego typu wartości;
+- podatność na błędy redakcyjne.
+","FORMAT_OPTION","Markdown table is a human-readable option with weaker validation; not independently normative.","","Treat table as view only where hybrid model applies.","Advantages/disadvantages are design analysis.","Independent re-review required; no canonical allocation or import"
+"EIB-010","2006-2020","### YAML Front Matter","### YAML Front Matter
+
+Zalety:
+
+- dobry format maszynowy;
+- łatwa walidacja;
+- przyjazny agentom AI i narzędziom dokumentacyjnym;
+- wyraźne typy i pola.
+
+Wady:
+
+- istniejące dokumenty nie używają tego formatu;
+- wymaga migracji lub tolerowania starszych dokumentów;
+- niektóre proste przeglądarki Markdown prezentują go mniej wygodnie.
+","FORMAT_OPTION","YAML improves typed validation but requires migration; not universal.","","Require YAML only for applicable profile/format.","Explicitly records migration cost and existing-document limitation.","Independent re-review required; no canonical allocation or import"
+"EIB-011","2021-2051","### Model hybrydowy","### Model hybrydowy
+
+Rekomendacja:
+
+- YAML Front Matter jest canonical source metadanych formalnych;
+- tabela Markdown może być opcjonalnym widokiem dla człowieka;
+- tabela nie może być niezależnym drugim źródłem danych;
+- `F-ROOT` i proste dokumenty użytkowe nie wymagają YAML Front Matter;
+- istniejące dokumenty migrują stopniowo, bez automatycznego nadpisywania.
+
+Przykład projektowy:
+
+```
+---
+document_id: HL-STD-005
+title: HASIORNIK LABS Documentation Standard
+document_type: organizational_standard
+version: 0.1.0
+status: DRAFT
+owner: project-owner
+author: author-id
+language: en
+created_date: 2026-12-20
+last_updated_date: 2026-12-20
+---
+```
+
+To jest przykład projektowy, nie implementacja ani zatwierdzony szablon.
+
+---
+","CANONICAL_SOURCE_PRECEDENCE","YAML is canonical only where profile/artifact format requires it; no second source, gradual migration and no automatic overwrite; F-ROOT/simple user documents may omit YAML.","EIP-156;EIP-157;EIP-161;CAND-DOC-0022","If YAML required, compare YAML to artifact; if format exception applies, validate required artifact representation; never auto-overwrite.","Source lines 2025-2029 establish precedence, exceptions and migration boundary.","Independent re-review required; no canonical allocation or import"
+"EIB-012","2052-2071","## 5. Model identyfikatorów","## 5. Model identyfikatorów
+
+Document ID jest stabilny przy zmianie wersji, nazwy pliku i lokalizacji.
+
+| Klasa                  | Proponowany wzorzec                   | Przykład                     |
+| ---------------------- | ------------------------------------- | ---------------------------- |
+| Standard organizacyjny | `HL-STD-NNN`                          | `HL-STD-005`                 |
+| Dokument projektu      | `HL-DOC-<PROJECT>-<NNN>`              | `HL-DOC-DEVICE-MANAGER-001`  |
+| Specyfikacja           | `HL-SPEC-<PROJECT>-<NNN>`             | `HL-SPEC-DEVICE-MANAGER-001` |
+| Architektura           | `HL-ARCH-<PROJECT>-<NNN>`             | `HL-ARCH-DEVICE-MANAGER-001` |
+| Raport                 | `HL-RPT-<PROJECT>-<TYPE>-<NNN>`       | `HL-RPT-DEVICE-AUDIT-001`    |
+| Komponent              | `HL-COMP-<PROJECT>-<COMPONENT>-<NNN>` | `HL-COMP-DEVICE-SERIAL-001`  |
+| Decyzja                | istniejący system decyzji             | `D-DOC-*`, `ADR-*`           |
+
+Szczegółowa numeracja ADR i raportów pozostaje zakresem ETAPÓW 4.5.5 i 4.5.6.
+
+Nie nadano nowych formalnych identyfikatorów. `HL-STD-005` pozostaje `PENDING VERIFICATION`.
+
+---
+","DOCUMENT_ID","Document ID remains stable across name, location and version changes; examples are design/interface material, not new canonical IDs.","EIP-181–EIP-186;EIP-198;EIP-206","Validate ID syntax, uniqueness, owner assignment and lifecycle stability.","Identity model and class patterns.","Independent re-review required; no canonical allocation or import"
+"EIB-013","2072-2086","## 6. Statusy dokumentów formalnych","## 6. Statusy dokumentów formalnych
+
+| Status       | Definicja                         | Obowiązywanie                  | Odpowiedzialność  |
+| ------------ | --------------------------------- | ------------------------------ | ----------------- |
+| `DRAFT`      | dokument tworzony                 | nie obowiązuje                 | Author            |
+| `IN REVIEW`  | dokument podlega przeglądowi      | nie obowiązuje                 | Author / Reviewer |
+| `PROPOSED`   | propozycja gotowa do decyzji      | nie obowiązuje normatywnie     | Owner             |
+| `APPROVED`   | formalnie zatwierdzony dokument   | obowiązuje od `Effective Date` | Approver          |
+| `SUPERSEDED` | zastąpiony nowszym dokumentem     | historycznie obowiązywał       | Owner             |
+| `DEPRECATED` | wycofywany, ale jeszcze zachowany | ograniczone obowiązywanie      | Owner / Approver  |
+| `ARCHIVED`   | zachowany historycznie            | nie obowiązuje                 | Owner             |
+| `REJECTED`   | odrzucony projekt                 | nie obowiązuje                 | Approver / Owner  |
+
+Status dokumentu nie jest statusem repozytorium, decyzji, etapu, audytu ani publikacji.
+","FORMAL_STATUS","Formal document status is distinct from repository, decision, audit and publication status.","EIP-188–EIP-195","Validate enum and distinguish status from version.","Status model defines named states.","Independent re-review required; no canonical allocation or import"
+"EIB-014","2087-2103","## Dozwolone przejścia","## Dozwolone przejścia
+
+| Z            | Dozwolone                               |
+| ------------ | --------------------------------------- |
+| `DRAFT`      | `IN REVIEW`, `REJECTED`, `ARCHIVED`     |
+| `IN REVIEW`  | `DRAFT`, `PROPOSED`, `REJECTED`         |
+| `PROPOSED`   | `APPROVED`, `DRAFT`, `REJECTED`         |
+| `APPROVED`   | `IN REVIEW`, `SUPERSEDED`, `DEPRECATED` |
+| `SUPERSEDED` | `ARCHIVED`                              |
+| `DEPRECATED` | `IN REVIEW`, `ARCHIVED`                 |
+| `REJECTED`   | `DRAFT`, `ARCHIVED`                     |
+| `ARCHIVED`   | brak przejścia merytorycznego           |
+
+Reaktywacja dokumentu z `ARCHIVED` wymaga utworzenia nowego cyklu dokumentu lub formalnej decyzji właściciela.
+
+---
+","STATUS_TRANSITION","Allowed status transitions are explicit; ARCHIVED has no substantive transition and reactivation requires a new cycle or formal owner decision. I.2 preserves the approved version during a later review cycle.","EIP-188–EIP-195;EIP-159;EIP-191;I.2-1","Check source transition table and require formal decision for archive reactivation.","Lines 2089-2100 are explicit transition and exception rules.","Independent re-review required; no canonical allocation or import"
+"EIB-015","2104-2122","## 7. Cykl życia dokumentu","## 7. Cykl życia dokumentu
+
+1. Utworzenie `DRAFT`.
+2. Przegląd merytoryczny `IN REVIEW`.
+3. Obsługa uwag i powrót do `DRAFT`, jeśli wymagany.
+4. Przedstawienie propozycji `PROPOSED`.
+5. Akceptacja przez uprawnionego `Approver`.
+6. Ustanowienie `APPROVED`.
+7. Nadanie `Effective Date`.
+8. Publikacja w określonej lokalizacji.
+9. Przegląd okresowy.
+10. Aktualizacja i ponowna akceptacja.
+11. Zastąpienie przez nowszy dokument albo przejście do `DEPRECATED`.
+12. Archiwizacja.
+
+Zatwierdzona treść nie może być modyfikowana niejawnie. Każda zmiana zatwierdzonego dokumentu wymaga nowej wersji, wpisu rewizji i oceny potrzeby ponownej akceptacji.
+
+---
+","LIFECYCLE","Lifecycle proceeds DRAFT→review→PROPOSED→approval→APPROVED/effective/publication/review/replacement/archive; approved content cannot change silently.","EIP-159;EIP-169;EIP-170;EIP-177;EIP-201","Walk lifecycle event sequence and require new version/revision/reacceptance for approved-content changes.","Twelve-step lifecycle and no-silent-modification rule.","Independent re-review required; no canonical allocation or import"
+"EIB-016","2123-2130","## 8. Wersjonowanie","## 8. Wersjonowanie
+
+Rekomendowany schemat:
+
+```
+MAJOR.MINOR.PATCH
+```
+","VERSIONING","Formal versioning is MAJOR.MINOR.PATCH with distinct change meanings.","","Classify change impact before assigning version; no implementation test.","Version section establishes semantic force.","Independent re-review required; no canonical allocation or import"
+"EIB-017","2131-2142","### `MAJOR`","### `MAJOR`
+
+Stosować przy:
+
+- zmianie obowiązkowych wymagań;
+- zmianie zakresu normatywnego;
+- niekompatybilnej zmianie struktury;
+- usunięciu lub zmianie istniejącego obowiązku;
+- zmianie wpływającej na zgodność istniejących repozytoriów.
+
+Wymaga ponownej formalnej akceptacji.
+","VERSION_RULE","MAJOR applies to changed obligations, requirements or compliance criteria.","EIP-174","Compare changed clause to prior obligation; if mandatory meaning changes, expected result is MAJOR.","Explicit MAJOR definition.","Independent re-review required; no canonical allocation or import"
+"EIB-018","2143-2153","### `MINOR`","### `MINOR`
+
+Stosować przy:
+
+- dodaniu nowych, kompatybilnych reguł;
+- dodaniu opcjonalnych sekcji;
+- rozszerzeniu przykładów;
+- doprecyzowaniu bez zmiany obowiązków.
+
+Wymaga przeglądu właściciela; formalna akceptacja zależy od wpływu.
+","VERSION_RULE","MINOR applies to compatible extension without new or changed obligations.","EIP-175","Confirm no new obligation and record changed scope/impact.","Explicit MINOR definition.","Independent re-review required; no canonical allocation or import"
+"EIB-019","2154-2165","### `PATCH`","### `PATCH`
+
+Stosować przy:
+
+- korektach literówek;
+- poprawkach linków;
+- korektach formatowania;
+- zmianach metadanych bez zmiany znaczenia;
+- poprawkach technicznych bez zmiany wymagań.
+
+Jeśli korekta zmienia znaczenie normatywne, nie może być `PATCH`.
+","VERSION_RULE","PATCH applies only to correction without normative meaning change.","EIP-176","Compare normative meaning before/after; any meaning change fails PATCH classification.","Explicit PATCH definition.","Independent re-review required; no canonical allocation or import"
+"EIB-020","2166-2176","### Wersje początkowe","### Wersje początkowe
+
+- pierwszy projekt: `0.1.0`;
+- kolejne projekty przed akceptacją: `0.x.y`;
+- pierwsza formalnie zatwierdzona wersja: rekomendowane `1.0.0`;
+- istniejące dokumenty `1.0.0`, takie jak `HL-BRAND-GUIDE` i `HL-STD-004`, zachowują swoje wersje.
+
+Wersja dokumentu jest niezależna od wersji produktu, firmware, aplikacji i szablonu centralnego.
+
+---
+","INITIAL_VERSION","Initial version/draft treatment follows source examples; draft revision is separate from formal version.","EIP-162;EIP-163;EIP-164;EIP-165;EIP-166","Validate draft_revision sequence and preserve historical revisions.","Initial-version examples and version independence.","Independent re-review required; no canonical allocation or import"
+"EIB-021","2177-2202","## 9. Historia rewizji i identyfikowalność","## 9. Historia rewizji i identyfikowalność
+
+Minimalny rejestr rewizji dokumentu:
+
+| Pole              | Wymaganie                             |
+| ----------------- | ------------------------------------- |
+| Version           | M dla dokumentu formalnego            |
+| Date              | M, ISO 8601                           |
+| Author            | M                                     |
+| Description       | M                                     |
+| Related Decisions | C                                     |
+| Approval Status   | M dla zmian formalnych                |
+| Approval Evidence | C, wymagane przy formalnej akceptacji |
+| Repository Commit | M dla zatwierdzonego baseline’u       |
+
+Zatwierdzona wersja musi być możliwa do powiązania z:
+
+- konkretnym commit SHA;
+- opcjonalnym tagiem;
+- datą akceptacji;
+- decyzją lub rekordem zatwierdzenia.
+
+Historia Git pozostaje źródłem technicznej historii zmian. Rejestr rewizji dokumentu opisuje znaczenie zmian i nie powinien dublować całego logu Git.
+
+---
+","REVISION_TRACEABILITY","Revision register, Git history and external approval evidence are distinct; approved baselines require commit SHA, acceptance date and evidence linkage.","EIP-187;EIP-196;EIP-199;EIP-202;EIP-203","Check each revision/evidence field and external baseline record; distinguish revision, Git and approval histories.","Lines 2179-2199 define revision and baseline linkage.","Independent re-review required; no canonical allocation or import"
+"EIB-022","2203-2216","## 10. Odpowiedzialność i akceptacja","## 10. Odpowiedzialność i akceptacja
+
+| Rola                  | Odpowiedzialność                                                   |
+| --------------------- | ------------------------------------------------------------------ |
+| Document Owner        | zakres, aktualność, lifecycle i przeglądy                          |
+| Author                | przygotowanie i aktualizacja treści                                |
+| Reviewer              | przegląd merytoryczny i techniczny                                 |
+| Approver              | formalna akceptacja i zmiana statusu                               |
+| Repository Maintainer | przechowywanie dokumentu, PR, historia i integralność repozytorium |
+
+W projekcie jednoosobowym role mogą być połączone. Połączenie ról musi być jawne; nie należy tworzyć fikcyjnych recenzentów lub zatwierdzających.
+
+---
+","ROLE_AUTHORITY","Owner, author, reviewer, approver and maintainer have distinct responsibilities; one real person may combine roles explicitly; no fictional actors.","EIP-178;EIP-222;EIP-223","Verify actual actor identity/authority at the applicable lifecycle event; role combination must be explicit.","Responsibility table is authority evidence.","Independent re-review required; no canonical allocation or import"
+"EIB-023","2217-2231","# 11. Walidacja przykładów","# 11. Walidacja przykładów
+
+| Przykład                | Profil                       | Metadane                                   | Status początkowy         | Wersjonowanie                                         |
+| ----------------------- | ---------------------------- | ------------------------------------------ | ------------------------- | ----------------------------------------------------- |
+| Standard organizacyjny  | `F-FORMAL`                   | pełne                                      | `DRAFT`                   | `0.1.0`, potem `1.0.0`                                |
+| Specyfikacja techniczna | `F-FORMAL`                   | pełne                                      | `IN REVIEW`               | `MAJOR/MINOR/PATCH`                                   |
+| Architektura monorepo   | `F-FORMAL` lub `F-TECHNICAL` | pełne albo kontrolowane                    | `DRAFT`                   | zależnie od wpływu                                    |
+| Dokumentacja Arduino    | `F-TECHNICAL`                | kontrolowane                               | `APPROVED` po przeglądzie | opcjonalne, jeśli dokument jest formalnie utrzymywany |
+| ADR                     | `F-FORMAL`                   | pełne                                      | `PROPOSED`                | zmiana treści przez nową rewizję                      |
+| Raport audytowy         | `F-FORMAL`                   | pełne                                      | `IN REVIEW`               | wersja raportu niezależna od produktu                 |
+| Raport akceptacyjny     | `F-FORMAL`                   | pełne                                      | `APPROVED`                | baseline audytowy                                     |
+| `README.md`             | `F-ROOT`                     | minimalne lub brak formalnego front matter | użytkowy                  | zwykle bez wersji                                     |
+| `AGENTS.md`             | `F-ROOT`                     | minimalne                                  | obowiązujący instruktaż   | wersja opcjonalna                                     |
+| Tłumaczenie polskie     | profil źródła                | `Reference Document` obowiązkowe           | `DRAFT` lub `APPROVED`    | musi wskazywać wersję źródła                          |
+","HISTORICAL_EXAMPLES","Examples are historical analytical validation inputs, not implementation evidence.","","Map profile/status/version behavior; do not count PASS as execution.","Example table describes expected design behavior.","Independent re-review required; no canonical allocation or import"
+"EIB-024","2232-2245","## Scenariusze zmian","## Scenariusze zmian
+
+| Zmiana                           | Status / wersja                                |
+| -------------------------------- | ---------------------------------------------- |
+| Utworzenie projektu dokumentu    | `DRAFT`, `0.1.0`                               |
+| Pierwsza formalna akceptacja     | `APPROVED`, `1.0.0`                            |
+| Korekta redakcyjna               | `PATCH`, bez zmiany wymagań                    |
+| Dodanie kompatybilnego wymagania | `MINOR`, ocena akceptacji                      |
+| Niekompatybilna zmiana wymagania | `MAJOR`, ponowna akceptacja                    |
+| Zastąpienie dokumentu            | stary `SUPERSEDED`, nowy dokument z własnym ID |
+| Wycofanie i archiwizacja         | `DEPRECATED`, następnie `ARCHIVED`             |
+
+---
+","HISTORICAL_SCENARIOS","Scenario set is historical design validation; preserve expected profile and version behavior.","","Cross-reference scenario matrix and source line; no runtime test.","Change scenarios provide analytical cases.","Independent re-review required; no canonical allocation or import"
+"EIB-025","2246-2247","# 12. Nowe decyzje wymagające akceptacji","# 12. Nowe decyzje wymagające akceptacji
+","APPROVAL_GATE","D-DOC-022–028 require owner acceptance before implementation; this is design evidence, not current WP-01 acceptance.","D-DOC-022–028","Verify decision status and preserve owner boundary.","Explicit approval gate.","Independent re-review required; no canonical allocation or import"
+"EIB-026","2248-2257","## D-DOC-022 — format metadanych","## D-DOC-022 — format metadanych
+
+- **Kontekst:** potrzebny jest format czytelny i walidowalny.
+- **Warianty:** tabela Markdown, YAML Front Matter, model hybrydowy.
+- **Rekomendacja:** model hybrydowy z YAML jako źródłem canonical dla dokumentów formalnych.
+- **Uzasadnienie:** najlepsza walidacja przy zachowaniu czytelności.
+- **Konsekwencje:** migracja istniejących dokumentów będzie stopniowa.
+- **Wpływ:** zgodny z `D-DOC-002` i istniejącymi dokumentami.
+- **Prace bez decyzji:** projektowanie może być kontynuowane; implementacja nie.
+","APPROVED_DECISION","D-DOC-022 approved hybrid metadata format with special artifact exceptions.","D-DOC-022;EIP-156;EIP-157;EIP-161","Compare implementation/design proposal to exact decision and exception.","Final F/G/I decision text.","Independent re-review required; no canonical allocation or import"
+"EIB-027","2258-2267","## D-DOC-023 — profile metadanych","## D-DOC-023 — profile metadanych
+
+- **Kontekst:** różne dokumenty mają różny poziom formalności.
+- **Warianty:** jeden nagłówek dla wszystkich, profile, brak wspólnego modelu.
+- **Rekomendacja:** pięć profili: `F-FORMAL`, `F-TECHNICAL`, `F-USER`, `F-ROOT`, `F-TEMPLATE`.
+- **Uzasadnienie:** ogranicza formalizację bez utraty kontroli.
+- **Konsekwencje:** walidacja musi uwzględniać typ dokumentu.
+- **Wpływ:** zgodny z `D-DOC-002` i ETAPEM 4.5.1.
+- **Prace bez decyzji:** tak.
+","APPROVED_DECISION","D-DOC-023 approved five metadata profiles; H.4 provides field-level M/C/O/N/A.","D-DOC-023;META-GROUP-01..31","Verify profile selection and every matrix cell separately.","Profile decision and matrix.","Independent re-review required; no canonical allocation or import"
+"EIB-028","2268-2277","## D-DOC-024 — identyfikatory dokumentów","## D-DOC-024 — identyfikatory dokumentów
+
+- **Kontekst:** Document ID musi być stabilny względem nazwy i lokalizacji.
+- **Warianty:** identyfikatory oparte o ścieżkę, repozytorium albo niezależny klucz.
+- **Rekomendacja:** niezależny, jawny klucz z prefiksem klasy dokumentu.
+- **Uzasadnienie:** zmiana lokalizacji nie zmienia tożsamości dokumentu.
+- **Konsekwencje:** potrzebny będzie centralny rejestr kolizji.
+- **Wpływ:** zgodny z `HL-STD-004`.
+- **Prace bez decyzji:** tak, ale nie należy nadawać formalnych ID.
+","APPROVED_DECISION","D-DOC-024 approved stable organizational Document ID.","D-DOC-024;EIP-181;EIP-182;EIP-206","Check stability, class format, uniqueness and owner assignment.","Decision plus ID clauses.","Independent re-review required; no canonical allocation or import"
+"EIB-029","2278-2287","## D-DOC-025 — statusy formalne","## D-DOC-025 — statusy formalne
+
+- **Kontekst:** potrzebne jest rozróżnienie projektu, akceptacji, wycofania i archiwizacji.
+- **Warianty:** jeden status uniwersalny, statusy formalne i statusy domenowe, osobne systemy.
+- **Rekomendacja:** statusy formalne tylko dla dokumentów kontrolowanych; statusy decyzji i repozytoriów pozostają odrębne.
+- **Uzasadnienie:** zapobiega mieszaniu lifecycle dokumentu z lifecycle repozytorium.
+- **Konsekwencje:** różne artefakty mogą mieć różne statusy.
+- **Wpływ:** zgodny z ETAPEM 4.5.1.
+- **Prace bez decyzji:** tak.
+","APPROVED_DECISION","D-DOC-025 approved formal status independent from version lifecycle.","D-DOC-025;EIP-159;EIP-169;EIP-191;EIP-197","Check enum and transitions independently from version.","Decision and lifecycle clauses.","Independent re-review required; no canonical allocation or import"
+"EIB-030","2288-2297","## D-DOC-026 — wersjonowanie `MAJOR.MINOR.PATCH`","## D-DOC-026 — wersjonowanie `MAJOR.MINOR.PATCH`
+
+- **Kontekst:** wymagane są jednoznaczne reguły zmian.
+- **Warianty:** SemVer-like, data wydania, numer rewizji Git.
+- **Rekomendacja:** `MAJOR.MINOR.PATCH` dla dokumentów formalnych.
+- **Uzasadnienie:** rozróżnia wpływ normatywny zmian.
+- **Konsekwencje:** potrzebna będzie ocena, czy zmiana wymaga ponownej akceptacji.
+- **Wpływ:** zgodny z wersjami `1.0.0` istniejących baseline’ów.
+- **Prace bez decyzji:** tak.
+","APPROVED_DECISION","D-DOC-026 approved MAJOR.MINOR.PATCH semantics.","D-DOC-026;EIP-174;EIP-175;EIP-176","Classify changed meaning and acceptance evidence.","Decision and version rules.","Independent re-review required; no canonical allocation or import"
+"EIB-031","2298-2307","## D-DOC-027 — identyfikowalność baseline’u","## D-DOC-027 — identyfikowalność baseline’u
+
+- **Kontekst:** zatwierdzona wersja musi być odtwarzalna.
+- **Warianty:** commit SHA, tag, link do PR, kombinacja dowodów.
+- **Rekomendacja:** commit SHA obowiązkowy; tag i link do PR opcjonalne.
+- **Uzasadnienie:** SHA jest dostępny niezależnie od polityki tagowania.
+- **Konsekwencje:** raport akceptacyjny musi przechowywać SHA.
+- **Wpływ:** zgodny z zasadą traceability wcześniejszych baseline’ów.
+- **Prace bez decyzji:** tak.
+","APPROVED_DECISION","D-DOC-027 approved external baseline traceability with full commit SHA.","D-DOC-027;EIP-172;EIP-196;EIP-199;EIP-202;EIP-203","Verify external record fields and exact accepted commit; do not embed SHA in approved document.","Decision and baseline record sequence.","Independent re-review required; no canonical allocation or import"
+"EIB-032","2308-2319","## D-DOC-028 — łączenie ról w projektach jednoosobowych","## D-DOC-028 — łączenie ról w projektach jednoosobowych
+
+- **Kontekst:** organizacja może realizować projekty przez jedną osobę.
+- **Warianty:** wymagać rozdzielenia ról, dopuszczać łączenie, tworzyć role techniczne.
+- **Rekomendacja:** dopuszczać łączenie ról z jawnym zapisem.
+- **Uzasadnienie:** nie tworzy fikcyjnej kontroli.
+- **Konsekwencje:** niezależność review może być ograniczona i powinna być jawna.
+- **Wpływ:** zgodny z zasadą evidence-based i brakiem fikcyjnych osób.
+- **Prace bez decyzji:** tak.
+
+---
+","APPROVED_DECISION","D-DOC-028 approved explicit combination of roles in single-person projects.","D-DOC-028;EIP-178;EIP-222;EIP-223","Verify real actor and explicit role combination.","Decision and role authority clause.","Independent re-review required; no canonical allocation or import"
+"EIB-033","2320-2335","# 13. Rejestr ryzyk","# 13. Rejestr ryzyk
+
+| Ryzyko                                             | Status                        | Ograniczenie                                               |
+| -------------------------------------------------- | ----------------------------- | ---------------------------------------------------------- |
+| Nadmierna formalizacja README i prostych projektów | kontrolowane                  | profile `F-ROOT` i `F-USER`                                |
+| Niespójność wersji źródła i tłumaczenia            | otwarte                       | `Reference Document`, wersja źródła, status synchronizacji |
+| Niejawna zmiana zatwierdzonego dokumentu           | kontrolowane                  | nowa wersja, historia rewizji, commit SHA                  |
+| Duplikowanie tabeli i YAML                         | średnie                       | YAML jako jedno źródło canonical                           |
+| Kolizje Document ID                                | otwarte                       | późniejszy rejestr identyfikatorów                         |
+| Mieszanie statusów dokumentu i repozytorium        | kontrolowane                  | osobne słowniki statusów                                   |
+| Brak rozdzielenia autora i zatwierdzającego        | kontrolowane                  | jawne łączenie ról                                         |
+| Niespójne wersjonowanie istniejących dokumentów    | otwarte                       | migracja stopniowa                                         |
+| Brak dostępności `HL-STD-005`                      | otwarte, nieblokujące projekt | status `PENDING VERIFICATION`                              |
+
+---
+","RISK_REGISTER","Historical risk statements and mitigations; not new requirements unless separately approved.","","Retain risk owner, evidence and limitation; no requirement allocation.","Risk register section.","Independent re-review required; no canonical allocation or import"
+"EIB-034","2336-2358","# 14. Kryteria akceptacji ETAPU 4.5.2","# 14. Kryteria akceptacji ETAPU 4.5.2
+
+ETAP 4.5.2 będzie kompletny, gdy:
+
+1. zdefiniowano profile metadanych dla wszystkich kategorii dokumentacji;
+2. określono obowiązkowość i walidację każdego pola;
+3. rozdzielono dokumenty formalne, techniczne, użytkowe, root i szablony;
+4. wybrano canonical format metadanych;
+5. Document ID jest niezależny od nazwy i lokalizacji;
+6. statusy dokumentów są odrębne od statusów repozytoriów, decyzji i etapów;
+7. zdefiniowano dozwolone przejścia lifecycle;
+8. zdefiniowano `MAJOR`, `MINOR` i `PATCH`;
+9. zapisano zasady pierwszej akceptacji i ponownej akceptacji;
+10. zatwierdzony baseline można powiązać z commit SHA;
+11. określono odpowiedzialność Owner, Author, Reviewer, Approver i Maintainer;
+12. dopuszczono jawne łączenie ról;
+13. przeanalizowano wszystkie wymagane przykłady i scenariusze zmian;
+14. model pozostaje zgodny z ETAPEM 4.5.1;
+15. możliwa jest późniejsza automatyczna walidacja;
+16. nie naruszono istniejących standardów ani decyzji.
+
+---
+","ACCEPTANCE_CRITERIA","Historical design acceptance criteria; distinguish design validation from implementation evidence.","","Trace criterion to source and record status without claiming runtime execution.","Acceptance criteria section.","Independent re-review required; no canonical allocation or import"
+"EIB-035","2359-2373","# 15. Weryfikacja zgodności","# 15. Weryfikacja zgodności
+
+| Baseline / decyzje        | Wynik                                                        |
+| ------------------------- | ------------------------------------------------------------ |
+| `HL-BRAND-GUIDE`          | PASS — angielski pozostaje językiem referencyjnym            |
+| `HL-STD-004`              | PASS — zachowano nazewnictwo i stabilność identyfikatorów    |
+| `D-BRAND-001–013`         | PASS — brak zmian                                            |
+| `NC-001–013`              | PASS — brak konfliktu z konwencjami                          |
+| `D-DOC-001–021`           | PASS — zachowano język, traceability, migrację i wyjątki     |
+| `REV-4.5.1-001–011`       | PASS — profile i lifecycle są zgodne z zatwierdzonym modelem |
+| `HL-STD-005`              | PASS warunkowy — zachowano `PENDING VERIFICATION`            |
+| Zakres ETAPÓW 4.5.3–4.5.8 | PASS — nie przejęto ich szczegółowej implementacji           |
+
+---
+","CONFORMANCE_MODEL","Historical analytical conformance method and limitations.","","Use as verification design only; actual implementation result NOT RUN.","Verification section.","Independent re-review required; no canonical allocation or import"
+"EIB-036","2374-2385","# 16. Potwierdzenie ograniczeń","# 16. Potwierdzenie ograniczeń
+
+- Nie utworzono ani nie zmodyfikowano plików.
+- Nie utworzono katalogów.
+- Nie zaimplementowano schematów, szablonów ani walidatorów.
+- Nie zmodyfikowano istniejących standardów.
+- Nie zainstalowano zależności.
+- Nie zmieniono gałęzi.
+- Nie wykonano commitów, tagów ani push.
+- Nie rozpoczęto ETAPU 4.5.3.
+- ETAP 4.5.2 nie został formalnie zamknięty.
+","LIMITATIONS","Explicit evidence limitations govern interpretation and prevent overclaiming.","","Carry limitations to every affected candidate and report.","Limitations section.","Independent re-review required; no canonical allocation or import"
+"EIB-037","2386-2387","## Rekomendacja końcowa","## Rekomendacja końcowa
+","RECOMMENDATION","Historical recommendation; not an owner authorization for this WP.","","Retain as source context only.","Recommendation is not current acceptance.","Independent re-review required; no canonical allocation or import"
+"EIB-038","2388-2396","# ETAP 4.5.2 — DESIGN COMPLETE — PENDING REVIEW","# ETAP 4.5.2 — DESIGN COMPLETE — PENDING REVIEW
+
+Rekomendacja: **GO do formalnego przeglądu projektu ETAPU 4.5.2**.
+
+Decyzje `D-DOC-022–028` wymagają akceptacji właściciela przed implementacją.
+
+
+---
+","DESIGN_STATUS","Historical DESIGN COMPLETE / PENDING REVIEW status; not Stage 4.5.11 closure.","","Record historical state and current gate separately.","Source status statement.","Independent re-review required; no canonical allocation or import"
+"EIB-039","2397-2400","# Sekcja F — ETAP 4.5.2 — raport końcowy przeglądu projektu","# Sekcja F — ETAP 4.5.2 — raport końcowy przeglądu projektu
+
+Oryginalny plik: `Wklejony Markdown(4).md`. Poniżej pełna treść pliku.
+","REVIEW_CONTEXT","Final review report context; review conclusions are evidence, not new normative decisions.","","Preserve source/reviewer provenance and limitations.","Section F report header.","Independent re-review required; no canonical allocation or import"
+"EIB-040","2401-2402","# ETAP 4.5.2 — raport końcowy przeglądu projektu","# ETAP 4.5.2 — raport końcowy przeglądu projektu
+","REVIEW_CONTEXT","Final review report context; do not treat report assertions as live configuration.","","Compare to recovered source and current execution state.","Section F report.","Independent re-review required; no canonical allocation or import"
+"EIB-041","2403-2414","## 1. Stan repozytorium","## 1. Stan repozytorium
+
+- Repozytorium: `hasiornik-labs/.github`
+- Gałąź: `devel`
+- Stan: czysty, bez zmian roboczych
+- Synchronizacja: `devel...origin/devel`
+- HEAD: `24dc0f26498b64d9e9346df6dd2188cd2efafa04`
+- Commit: `docs(standards): define organization-wide naming conventions`
+- Weryfikacja po zakończeniu: stan niezmieniony
+
+Repozytorium nie zawiera materiałów ETAPU 4.5.1/4.5.2, wcześniejszych dziesięciu przykładów ani siedmiu scenariuszy. Poniższy raport jest zatem poprawionym projektem analitycznym, opartym na przekazanych decyzjach i istniejących baseline’ach.
+","HISTORICAL_CONFIGURATION","Historical repository state; not live verification.","","Keep as historical evidence only.","Old branch/HEAD/status assertions.","Independent re-review required; no canonical allocation or import"
+"EIB-042","2415-2426","## 2. Decyzje D-DOC-022–028","## 2. Decyzje D-DOC-022–028
+
+| ID        | Decyzja                                                                               | Status   |
+| --------- | ------------------------------------------------------------------------------------- | -------- |
+| D-DOC-022 | Hybrydowy model metadanych z YAML Front Matter i wyjątkami dla artefaktów specjalnych | APPROVED |
+| D-DOC-023 | Profile F-FORMAL, F-TECHNICAL, F-USER, F-ROOT, F-TEMPLATE                             | APPROVED |
+| D-DOC-024 | Organizacyjnie unikalne, trwałe Document ID                                           | APPROVED |
+| D-DOC-025 | Formalny status dokumentu niezależny od cyklu wersji                                  | APPROVED |
+| D-DOC-026 | Wersjonowanie MAJOR.MINOR.PATCH                                                       | APPROVED |
+| D-DOC-027 | Pełny commit SHA w zewnętrznym rekordzie baseline’u                                   | APPROVED |
+| D-DOC-028 | Jawne łączenie ról w projektach jednoosobowych                                        | APPROVED |
+","APPROVED_DECISION_CROSSWALK","D-DOC-022–028 status and wording are final design decisions; candidate links remain analytical.","D-DOC-022–028","Compare each decision line to final I.1/I.3 closure and preserve qualifications.","Decision table.","Independent re-review required; no canonical allocation or import"
+"EIB-043","2427-2441","## 3. Rozwiązanie REV-4.5.2-001–008","## 3. Rozwiązanie REV-4.5.2-001–008
+
+| ID      | Rozwiązanie                                                                               | Wynik    |
+| ------- | ----------------------------------------------------------------------------------------- | -------- |
+| REV-001 | LICENSE i podobne artefakty zachowują oryginalny format; metadane zarządcze są zewnętrzne | RESOLVED |
+| REV-002 | Każde pole macierzy ma dokładnie M, C, O albo N/A; warunki C są zdefiniowane              | RESOLVED |
+| REV-003 | Tożsamość dokumentu, wersja, baseline i publikacja są rozdzielone                         | RESOLVED |
+| REV-004 | MAJOR/MINOR/PATCH mają jednoznaczne kryteria i odrębne oznaczenie wersji roboczych        | RESOLVED |
+| REV-005 | Każda nowa formalna wersja wymaga udokumentowanej akceptacji                              | RESOLVED |
+| REV-006 | Commit SHA jest wyłącznie w zewnętrznym rekordzie, bez samoreferencji                     | RESOLVED |
+| REV-007 | Tłumaczenia i instancje szablonów mają identyfikowalne źródła                             | RESOLVED |
+| REV-008 | Document ID jest stabilny i unikalny w całej organizacji                                  | RESOLVED |
+
+„RESOLVED” oznacza kompletność projektu normatywnego. Nie oznacza jeszcze wdrożenia ani formalnego zamknięcia etapu.
+","REVISION_CROSSWALK","REV-4.5.2-001–008 are resolved historical design corrections; not implementation tests or new decisions.","REV-4.5.2-001–008","Verify each resolution and affected candidate/interface without reopening accepted design.","REV resolution table.","Independent re-review required; no canonical allocation or import"
+"EIB-044","2442-2443","## 4. Profile i macierz metadanych","## 4. Profile i macierz metadanych
+","PROFILE_MATRIX","Final profile/matrix authority; H.4 supersedes older conflicting matrices.","META-GROUP-01..31","Use H.4 designations as presence classification only; evaluate triggers/value separately.","Final profile and matrix section.","Independent re-review required; no canonical allocation or import"
+"EIB-045","2444-2453","### Profile","### Profile
+
+- **F-FORMAL** — standardy, polityki, procedury, decyzje i formalne wytyczne.
+- **F-TECHNICAL** — architektury, instrukcje techniczne, dokumentacja inżynierska.
+- **F-USER** — instrukcje użytkownika, przewodniki i materiały operacyjne.
+- **F-ROOT** — README i dokumenty wejściowe katalogów/repozytoriów.
+- **F-TEMPLATE** — centralne szablony dokumentów.
+
+`LICENSE`, wymagane pliki platformowe i inne artefakty specjalnego przeznaczenia korzystają z wyjątku formatu. Nie otrzymują wymuszonego YAML Front Matter.
+","PROFILE_DEFINITION","Five profiles have distinct intended document classes.","D-DOC-023","Classify document before field evaluation.","Profile definitions.","Independent re-review required; no canonical allocation or import"
+"EIB-046","2454-2493","### Macierz","### Macierz
+
+| Pole                  | F-FORMAL | F-TECHNICAL | F-USER | F-ROOT | F-TEMPLATE |
+| --------------------- | -------- | ----------- | ------ | ------ | ---------- |
+| `document_id`         | M        | C           | C      | C      | M          |
+| `title`               | M        | M           | M      | M      | M          |
+| `version`             | M        | C           | C      | N/A    | M          |
+| `document_status`     | M        | C           | C      | N/A    | M          |
+| `profile`             | M        | M           | M      | M      | M          |
+| `owner`               | M        | M           | M      | C      | M          |
+| `project_code`        | C        | C           | C      | C      | C          |
+| `component_code`      | C        | C           | C      | C      | C          |
+| `language`            | M        | M           | M      | C      | M          |
+| `created_date`        | M        | M           | M      | N/A    | M          |
+| `approval_date`       | C        | C           | C      | N/A    | C          |
+| `effective_date`      | C        | C           | C      | N/A    | C          |
+| `repository`          | M        | M           | M      | M      | M          |
+| `path`                | M        | M           | M      | M      | M          |
+| `supersedes`          | C        | C           | C      | N/A    | C          |
+| `translation_of`      | C        | C           | C      | N/A    | C          |
+| `translation_version` | C        | C           | C      | N/A    | C          |
+| `translation_status`  | C        | C           | C      | N/A    | C          |
+| `translation_date`    | C        | C           | C      | N/A    | C          |
+| `template_id`         | C        | C           | C      | N/A    | C          |
+| `template_version`    | C        | C           | C      | N/A    | C          |
+| `approval_evidence`   | M        | C           | C      | N/A    | M          |
+
+Warunki pól `C`:
+
+- `document_id`, `version`, status, akceptacja i wejście w życie: wymagane, gdy dokument jest formalnie zarządzany.
+- `project_code`, `component_code`: wymagane, gdy dokument dotyczy konkretnego projektu lub komponentu.
+- `approval_date`: wymagane po akceptacji formalnej.
+- `effective_date`: wymagane, gdy dokument ma określony termin wejścia w życie.
+- `supersedes`: wymagane przy zastępowaniu poprzedniej wersji.
+- pola tłumaczeniowe: wymagane wyłącznie dla tłumaczenia lub synchronizowanej lokalizacji.
+- pola szablonu: wymagane dla dokumentu utworzonego z centralnego szablonu.
+- `approval_evidence`: wymagane dla zatwierdzonych formalnych wersji.
+
+Wartości komórek są jednoznaczne: `M` Mandatory, `C` Conditional, `O` Optional, `N/A` Not Applicable. Nie stosuje się kombinacji typu `O/N/A` ani `C/O`.
+","METADATA_MATRIX","155 H.4 cells are controlling M/C/O/N/A designations; no composite designation.","META-GROUP-01..31","Compare every cell and preserve C unknown behavior.","H.4 matrix and cell semantics.","Independent re-review required; no canonical allocation or import"
+"EIB-047","2494-2522","## 5. Słownik pól","## 5. Słownik pól
+
+| Klucz                 | Typ / format  | Walidacja                                                                        | Odpowiedzialność       |
+| --------------------- | ------------- | -------------------------------------------------------------------------------- | ---------------------- |
+| `document_id`         | string        | stabilny, unikalny organizacyjnie                                                | właściciel dokumentu   |
+| `title`               | string        | opisowy, zgodny z HL-STD-004                                                     | autor                  |
+| `version`             | string        | `MAJOR.MINOR.PATCH`                                                              | właściciel wersji      |
+| `document_status`     | enum          | DRAFT, IN REVIEW, PROPOSED, APPROVED, REJECTED, SUPERSEDED, DEPRECATED, ARCHIVED | właściciel             |
+| `profile`             | enum          | jeden z pięciu profili                                                           | autor/właściciel       |
+| `owner`               | string        | rzeczywista osoba lub organizacja                                                | właściciel             |
+| `project_code`        | string        | stabilny kod projektu                                                            | właściciel projektu    |
+| `component_code`      | string        | stabilny kod komponentu                                                          | właściciel komponentu  |
+| `language`            | BCP 47 string | np. `en`, `pl-PL`                                                                | autor                  |
+| `created_date`        | date          | ISO 8601                                                                         | autor                  |
+| `approval_date`       | date          | ISO 8601; tylko po akceptacji                                                    | zatwierdzający         |
+| `effective_date`      | date          | ISO 8601; może być przyszła                                                      | właściciel/akceptujący |
+| `repository`          | string        | identyfikator repozytorium                                                       | właściciel             |
+| `path`                | string        | ścieżka w zatwierdzonym repozytorium                                             | autor                  |
+| `supersedes`          | string        | istniejący Document ID i wersja                                                  | właściciel             |
+| `translation_of`      | string        | źródłowy Document ID                                                             | tłumacz                |
+| `translation_version` | string        | wersja źródła                                                                    | tłumacz                |
+| `translation_status`  | enum          | CURRENT, OUTDATED, REVIEW REQUIRED                                               | tłumacz/właściciel     |
+| `translation_date`    | date          | ISO 8601                                                                         | tłumacz                |
+| `template_id`         | string        | źródłowy identyfikator szablonu                                                  | autor                  |
+| `template_version`    | string        | wersja szablonu                                                                  | autor                  |
+| `approval_evidence`   | string        | odsyłacz do zewnętrznego dowodu                                                  | zatwierdzający         |
+
+YAML jest źródłem referencyjnym formalnych metadanych tylko tam, gdzie profil i format dokumentu tego wymagają. W przypadku konfliktu pierwszeństwo ma wymagany format artefaktu.
+","FIELD_DICTIONARY","31 field definitions require type/value rule/authority mapping; definition is separate from presence cell.","EIP-001..EIP-155;META-GROUP-01..31","Use field-definition register; validate type/value/authority independently from M/C/O/N/A.","H.5 field dictionary.","Independent re-review required; no canonical allocation or import"
+"EIB-048","2523-2550","## 6. Cykl życia dokumentu i wersji","## 6. Cykl życia dokumentu i wersji
+
+Tożsamość dokumentu jest stała:
+
+```
+Document ID
+ ├── wersja 1.0.0 — APPROVED — aktualny baseline
+ ├── wersja 2.0.0 — DRAFT — następna wersja
+ └── wersja 1.1.0 — REJECTED — projekt odrzucony
+```
+
+Przygotowanie wersji 2.0.0 nie zmienia statusu wersji 1.0.0.
+
+Statusy:
+
+- `DRAFT` — opracowanie.
+- `IN REVIEW` — trwa przegląd.
+- `PROPOSED` — wersja gotowa do formalnej decyzji.
+- `APPROVED` — formalnie zatwierdzona.
+- `REJECTED` — odrzucony projekt; nie unieważnia poprzedniego baseline’u.
+- `SUPERSEDED` — zastąpiona przez skutecznie obowiązującą nowszą wersję.
+- `DEPRECATED` — nadal dostępna, ale niezalecana do nowych zastosowań.
+- `ARCHIVED` — zachowana historycznie, bez bieżącego zastosowania.
+
+`SUPERSEDED` można nadać dopiero po skutecznym zastąpieniu. `DEPRECATED` wymaga formalnej decyzji o wycofywaniu. `ARCHIVED` nadaje się po zakończeniu okresu utrzymania lub gdy dokument ma wyłącznie wartość historyczną.
+
+Data akceptacji i data wejścia w życie są niezależne.
+","LIFECYCLE_EXCEPTION","Lifecycle stability: preparing a new version does not change current approved status; SUPERSEDED requires effective replacement; DEPRECATED formal withdrawal; ARCHIVED history; approval/effective dates independent.","EIP-159;EIP-169;EIP-170;EIP-197;EIP-201","Verify state transition, effective date and predecessor/current baseline separately.","F.6 lifecycle and explicit 2547/2549 clauses.","Independent re-review required; no canonical allocation or import"
+"EIB-049","2551-2579","## 7. Wersjonowanie i akceptacja","## 7. Wersjonowanie i akceptacja
+
+- **MAJOR** — zmiana obowiązków, wymagań lub kryteriów zgodności; także dodanie, usunięcie albo zmiana wymagania obowiązkowego.
+- **MINOR** — rozszerzenie bez nowych obowiązków i bez zmiany istniejących wymagań.
+- **PATCH** — korekta bez zmiany znaczenia normatywnego.
+
+Przykłady:
+
+| Zmiana                                 | Wersja               |
+| -------------------------------------- | -------------------- |
+| Pierwszy projekt                       | `0.1.0` + `DRAFT`    |
+| Korekta projektu przed akceptacją      | `0.1.1` + `DRAFT`    |
+| Pierwszy zatwierdzony baseline         | `1.0.0` + `APPROVED` |
+| Dodanie przykładu bez nowego obowiązku | `1.1.0`              |
+| Korekta literówki                      | `1.0.1`              |
+| Dodanie obowiązkowego pola             | `2.0.0`              |
+| Projekt kolejnej wersji                | `2.0.0` + `DRAFT`    |
+| Kolejny zatwierdzony baseline          | `2.0.0` + `APPROVED` |
+
+Każda formalna wersja wymaga dowodu akceptacji:
+
+- MAJOR — pełny przegląd, zakres zmian, wpływ, wynik zgodności i formalna akceptacja.
+- MINOR — przegląd zmienionego zakresu, wpływ i formalna akceptacja.
+- PATCH — uproszczony przegląd, opis korekty i udokumentowana akceptacja.
+
+W projekcie jednoosobowym jedna rzeczywista osoba może jawnie pełnić kilka ról. Nie wolno tworzyć fikcyjnych recenzentów.
+
+Administracyjna aktualizacja statusu, np. `SUPERSEDED`, nie jest zmianą treści zatwierdzonej wersji i nie tworzy nowej wersji merytorycznej.
+","VERSION_ACCEPTANCE","MAJOR/MINOR/PATCH and acceptance evidence rules are distinct; one-person role combination explicit.","EIP-173;EIP-174;EIP-175;EIP-176;EIP-178;EIP-200","Check change class, review scope, impact, compliance result and acceptance evidence.","F.7/F.8 clauses 2553-2578.","Independent re-review required; no canonical allocation or import"
+"EIB-050","2580-2609","## 8. Identyfikowalność baseline’u","## 8. Identyfikowalność baseline’u
+
+Commit SHA nie jest umieszczany w zatwierdzanym dokumencie.
+
+Po zapisaniu treści dokumentu wykonywana jest kolejność:
+
+1. przygotowanie i przegląd treści;
+2. commit dokładnej treści dokumentu;
+3. odczyt pełnego SHA tego commita;
+4. formalna akceptacja treści wskazanej przez ten SHA;
+5. utworzenie zewnętrznego rekordu traceability;
+6. publikacja lub oznaczenie baseline’u.
+
+Minimalny rekord zewnętrzny zawiera:
+
+- Document ID;
+- wersję;
+- identyfikację repozytorium;
+- ścieżkę;
+- pełny commit SHA;
+- datę akceptacji;
+- rzeczywistą osobę zatwierdzającą;
+- odniesienie do dowodu akceptacji.
+
+Rozróżnia się:
+
+- historię rewizji dokumentu;
+- historię Git;
+- zewnętrzny dowód akceptacji.
+","EXTERNAL_BASELINE_EVIDENCE","Commit SHA stays outside approved document; external record must carry ID, version, repo, path, SHA, approval date, real approver and evidence reference; revision/Git/approval histories remain distinct.","EIP-172;EIP-196;EIP-199;EIP-202;EIP-203","Verify eight external-record fields and exact content/SHA relationship.","F.8 lines 2580-2608.","Independent re-review required; no canonical allocation or import"
+"EIB-051","2610-2627","## 9. Tłumaczenia i szablony","## 9. Tłumaczenia i szablony
+
+Tłumaczenie musi wskazywać:
+
+- `translation_of`;
+- `translation_version`;
+- `translation_status`;
+- `translation_date`.
+
+Status `OUTDATED` jest wymagany, gdy wersja tłumaczenia nie odpowiada aktualnej wersji dokumentu źródłowego.
+
+Instancja szablonu musi wskazywać:
+
+- `template_id`;
+- `template_version`.
+
+Informacje te mogą być przechowywane poza YAML, gdy profil dokumentu nie wymaga nagłówka YAML.
+","TRANSLATION_TEMPLATE","Translation and template metadata are conditional and may be outside YAML when format/profile does not require YAML; approved translation vocabulary applies.","EIP-158;EIP-168;EIP-179;EIP-180;EIP-204","Verify translation source/version/status/date and template ID/version only when applicable.","F.9 and H.6 clauses.","Independent re-review required; no canonical allocation or import"
+"EIB-052","2628-2643","## 10. Document ID","## 10. Document ID
+
+Document ID:
+
+- jest nadawany raz;
+- pozostaje niezmienny przez cały cykl życia dokumentu;
+- jest unikalny w HASIORNIK LABS;
+- nie zmienia się przy zmianie nazwy repozytorium;
+- nie zmienia się przy przeniesieniu katalogu lub repozytorium;
+- nie jest automatycznie wyprowadzany z nazwy projektu;
+- zachowuje powiązanie z projektem i komponentem przez stabilne kody.
+
+Zmiana nazwy lub lokalizacji wymaga aktualizacji metadanych i rekordu zarządczego, ale nie zmiany ID. Potencjalne kolizje wykrywa się przez porównanie nowego ID z organizacyjnym rejestrem lub przeglądem właścicielskim. Rejestr nie jest implementowany w tym etapie.
+
+`HL-STD-005` pozostaje `PENDING VERIFICATION`.
+","DOCUMENT_ID_DETAIL","Document ID is stable ASCII, class-dependent, organizationally unique and owner-assigned.","EIP-181;EIP-182;EIP-183;EIP-184;EIP-185;EIP-186;EIP-206","Check syntax, stability, uniqueness, collision review and owner assignment.","F.10 ID clause.","Independent re-review required; no canonical allocation or import"
+"EIB-053","2644-2647","## 11. Walidacja scenariuszy","## 11. Walidacja scenariuszy
+
+Ponieważ wcześniejsze scenariusze nie znajdują się w repozytorium, poniższy zestaw jest rekonstrukcją walidacyjną.
+","SCENARIO_VALIDATION","Seven scenario results are historical analytical validation.","REVIEW-SC-11..17","Verify expected lifecycle/version result against source; no implementation test.","Scenario table.","Independent re-review required; no canonical allocation or import"
+"EIB-054","2648-2659","### Siedem scenariuszy zmian","### Siedem scenariuszy zmian
+
+| Scenariusz                        | Oczekiwany wynik                            | Status |
+| --------------------------------- | ------------------------------------------- | ------ |
+| Korekta literówki                 | PATCH, bez zmiany wymagań                   | PASS   |
+| Dodanie przykładu                 | MINOR, jeśli nie tworzy obowiązku           | PASS   |
+| Dodanie obowiązkowego wymagania   | MAJOR i pełna akceptacja                    | PASS   |
+| Usunięcie obowiązkowego wymagania | MAJOR i pełna akceptacja                    | PASS   |
+| Przygotowanie nowej wersji        | poprzedni baseline pozostaje APPROVED       | PASS   |
+| Aktualizacja tłumaczenia          | źródło i wersja są identyfikowalne          | PASS   |
+| Aktualizacja instancji szablonu   | zapisany `template_id` i `template_version` | PASS   |
+","HISTORICAL_SCENARIO_SET","Seven source-change scenarios retain expected behavior and version impact.","REVIEW-SC-11..17","Cross-reference exact source lines and preserve qualifications.","F.11 scenario table.","Independent re-review required; no canonical allocation or import"
+"EIB-055","2660-2674","### Dziesięć przypadków brzegowych","### Dziesięć przypadków brzegowych
+
+| Przypadek                                  | Oczekiwany wynik                                                            | Status |
+| ------------------------------------------ | --------------------------------------------------------------------------- | ------ |
+| Wersja 2.0.0 przy obowiązującej 1.0.0      | obie istnieją; 1.0.0 pozostaje baseline’em                                  | PASS   |
+| Akceptacja z przyszłą datą wejścia w życie | `APPROVED`, ale publikacja obowiązuje od `effective_date`                   | PASS   |
+| Odrzucenie kolejnej wersji                 | `REJECTED`; poprzedni baseline bez zmian                                    | PASS   |
+| Korekta redakcyjna standardu               | PATCH i udokumentowana akceptacja                                           | PASS   |
+| Dodanie obowiązkowego wymagania            | MAJOR i pełny przegląd                                                      | PASS   |
+| Zmiana nazwy repozytorium                  | Document ID pozostaje bez zmian                                             | PASS   |
+| LICENSE                                    | treść i format pozostają oryginalne                                         | PASS   |
+| Nieaktualne tłumaczenie                    | `translation_status: OUTDATED`                                              | PASS   |
+| Dokument ze starszego szablonu             | zachowuje `template_id` i starą wersję                                      | PASS   |
+| Baseline i commit SHA                      | zewnętrzny rekord wskazuje commit zawierający dokument; brak samoreferencji | PASS   |
+","HISTORICAL_EDGE_CASES","Ten edge cases include LICENSE/special-artifact and older-template qualifications.","REVIEW-SC-18..27","Evaluate exception and version behavior per source; do not generalize LICENSE.","F.11 edge cases.","Independent re-review required; no canonical allocation or import"
+"EIB-056","2675-2695","## 12. Audyt końcowy","## 12. Audyt końcowy
+
+| Obszar                          | Wynik                                |
+| ------------------------------- | ------------------------------------ |
+| Macierz metadanych              | PASS projektowy                      |
+| Słownik pól                     | PASS projektowy                      |
+| Warunki pól C                   | PASS                                 |
+| Artefakty specjalne             | PASS                                 |
+| Niezależność cyklu wersji       | PASS                                 |
+| MAJOR.MINOR.PATCH               | PASS                                 |
+| Obowiązek akceptacji            | PASS                                 |
+| Odtwarzalność baseline’u        | PASS projektowy                      |
+| Tłumaczenia i szablony          | PASS                                 |
+| Stabilność Document ID          | PASS                                 |
+| D-DOC-001–028                   | PASS na poziomie projektu            |
+| HL-BRAND-GUIDE                  | PASS — zachowano istniejący baseline |
+| HL-STD-004                      | PASS — zachowano istniejący baseline |
+| Dowody wdrożenia w repozytorium | UNRESOLVED                           |
+
+Nie ma podstaw do formalnego oznaczenia ETAPU 4.5.2 jako `CLOSED`, ponieważ projekt nie został zapisany ani wdrożony w repozytorium zgodnie z ograniczeniem ANALYSIS & DESIGN ONLY.
+","AUDIT_RESULT","Audit conclusions and reviewer limitations are historical evidence.","","Record provenance and do not convert historical PASS into current acceptance.","Audit section.","Independent re-review required; no canonical allocation or import"
+"EIB-057","2696-2712","## 13. Kryteria akceptacji","## 13. Kryteria akceptacji
+
+Etap może zostać zaakceptowany, gdy:
+
+1. pięć profili i macierz zostaną zatwierdzone;
+2. każde pole będzie miało dokładnie jeden status M/C/O/N/A;
+3. warunki wszystkich pól C zostaną zachowane;
+4. słownik, macierz i przykłady będą zgodne;
+5. cykl życia dokumentu i wersji będzie rozdzielony;
+6. MAJOR/MINOR/PATCH będą stosowane zgodnie z kryteriami;
+7. każda nowa wersja formalna będzie miała dowód akceptacji;
+8. baseline będzie odtwarzalny z zewnętrznego rekordu i pełnego SHA;
+9. tłumaczenia i szablony będą identyfikowalne;
+10. Document ID pozostanie stabilny i unikalny;
+11. nie zostanie zmodyfikowany LICENSE ani inny artefakt specjalny;
+12. właściciel formalnie zaakceptuje wynik.
+","ACCEPTANCE_GATE","Historical Stage 4.5.2 acceptance criteria; separate from current WP-01 acceptance.","","Trace design criteria and preserve gate boundary.","Criteria section.","Independent re-review required; no canonical allocation or import"
+"EIB-058","2713-2724","## 14. Ryzyka i nowe decyzje","## 14. Ryzyka i nowe decyzje
+
+Pozostają następujące ryzyka:
+
+- brak materiałów ETAPU 4.5.1/4.5.2 w repozytorium;
+- brak rzeczywistego rejestru Document ID;
+- brak zewnętrznych rekordów akceptacji;
+- brak dowodu akceptacji konkretnych baseline’ów;
+- brak potwierdzenia, że wcześniejsze dziesięć przykładów i siedem scenariuszy zostało faktycznie zaktualizowanych.
+
+Nie wprowadzam nowych decyzji `D-DOC-029+`, ponieważ nie wykryto potrzeby rozszerzania zatwierdzonych decyzji. Nie dodaję nowych ustaleń `REV-4.5.2-009+`; wskazane problemy są ograniczeniami dowodowymi, a nie nowymi defektami modelu.
+","RISK_DECISION","Historical risks and decisions; no new normative decision allocated.","","Preserve risk and owner provenance.","Risk/new decision section.","Independent re-review required; no canonical allocation or import"
+"EIB-059","2725-2739","## 15. Ograniczenia","## 15. Ograniczenia
+
+Potwierdzam zachowanie wszystkich ograniczeń:
+
+- nie zmodyfikowano plików ani katalogów;
+- nie zapisano raportu w repozytorium;
+- nie zaimplementowano schematu, walidatora ani szablonów;
+- nie utworzono rejestru identyfikatorów;
+- nie zmodyfikowano istniejących standardów;
+- nie instalowano zależności;
+- nie zmieniono gałęzi;
+- nie wykonano commitów, tagów ani push;
+- nie rozpoczęto ETAPU 4.5.3;
+- nie zamknięto formalnie ETAPU 4.5.2.
+","LIMITATION","Explicit limitations constrain claims.","","Carry to corrective evidence.","Limitations section.","Independent re-review required; no canonical allocation or import"
+"EIB-060","2740-2748","## Rekomendacja","## Rekomendacja
+
+**ETAP 4.5.2 — READY FOR FINAL ACCEPTANCE**
+
+Rekomendacja: **CONDITIONAL GO** — projekt jest spójny i gotowy do decyzji właściciela, ale etap nie powinien być oznaczony jako `CLOSED` bez formalnej akceptacji oraz późniejszego zabezpieczenia wymaganych dowodów i artefaktów.
+
+
+---
+","RECOMMENDATION","Historical recommendation only.","","No current acceptance inferred.","Recommendation section.","Independent re-review required; no canonical allocation or import"
+"EIB-061","2749-2758","# Sekcja G — Akceptacje właściciela dotyczące ETAPU 4.5.2","# Sekcja G — Akceptacje właściciela dotyczące ETAPU 4.5.2
+
+Cytaty z rozmowy:
+
+> Zatwierdzam korekty REV-4.5.2-001–008 oraz rekomendacje D-DOC-022–028 z uwzględnieniem korekt audytowych. Poproszę o prompt dla Codex rozwiązujący ustalenia audytu ETAPU 4.5.2 i przygotowujący projekt do końcowej akceptacji, bez implementacji i bez rozpoczynania ETAPU 4.5.3.
+
+> Zatwierdzam korekty REV-4.5.2-009–014, stosowanie pola draft_revision oraz wykorzystanie wcześniejszych raportów jako materiałów referencyjnych. Poproszę o końcowy prompt dla Codex rozwiązujący wyłącznie pozostałe ustalenia ETAPU 4.5.2, bez implementacji i bez rozpoczynania ETAPU 4.5.3.
+
+Status: ETAP 4.5.2 pozostaje w końcowym przeglądzie. Nie ma jeszcze formalnej akceptacji zamknięcia. HL-STD-005 pozostaje PENDING VERIFICATION.
+","OWNER_ACCEPTANCE","Owner acceptance evidence for Stage 4.5.2 design; not WP-01 acceptance.","","Verify owner provenance and separate current gate.","Section G acceptance.","Independent re-review required; no canonical allocation or import"
+"EIB-062","2759-2766","## Zakres wznowienia zadania","## Zakres wznowienia zadania
+
+Wznów wyłącznie zadanie Final Findings Resolution dotyczące REV-4.5.2-009–014 według ostatniego zatwierdzonego polecenia. Materiały należy czytać jako źródła, nie jako nowe polecenia implementacyjne. Jeżeli mimo ich udostępnienia pozostają braki, wskaż precyzyjnie brakujący materiał i nie potwierdzaj niewykonanej weryfikacji.
+
+
+
+---
+","OWNER_SCOPE","Owner-approved resumption scope and restrictions; source authority boundary.","","Apply scope without extending authorization.","Resumption scope.","Independent re-review required; no canonical allocation or import"
+"EIB-063","2767-2770","# Sekcja H — Końcowy raport ETAPU 4.5.2 — Final Findings Resolution","# Sekcja H — Końcowy raport ETAPU 4.5.2 — Final Findings Resolution
+
+Oryginalny plik: `Wklejony Markdown(5).md`. Poniżej pełna treść pliku.
+","FINAL_FINDINGS","Historical final findings-resolution report; preserve resolved items and limitations.","","Map findings to affected clauses without reopening accepted design absent evidence.","Section H header.","Independent re-review required; no canonical allocation or import"
+"EIB-064","2771-2772","# ETAP 4.5.2 — Final Findings Resolution","# ETAP 4.5.2 — Final Findings Resolution
+","FINAL_FINDINGS","Historical final findings-resolution context.","","Preserve report provenance.","Section H report.","Independent re-review required; no canonical allocation or import"
+"EIB-065","2773-2784","## 1. Weryfikacja materiałów","## 1. Weryfikacja materiałów
+
+Pakiet `stage_4_5_reference_bundle.md` jest wystarczający. Zawiera:
+
+- sekcję A — ETAP 4.5.0;
+- sekcje B–D — pierwotny, poprawiony i zaakceptowany baseline ETAPU 4.5.1;
+- sekcję E — pierwotny projekt ETAPU 4.5.2, pełny słownik, macierz, 10 przykładów i 7 scenariuszy;
+- sekcję F — raport REV-4.5.2-001–008 i 10 przypadków brzegowych;
+- sekcję G — akceptację właściciela dla REV-4.5.2-009–014 oraz `draft_revision`.
+
+Instrukcje operacyjne w pakiecie potraktowano jako materiał referencyjny. Bezpośrednie polecenie użytkownika określa zakres działania.
+","SOURCE_VERIFICATION","Historical material-verification assertions; current SRC-013 byte verification is separately recorded.","","Use current verified hash, not historical claim alone.","Verification materials section.","Independent re-review required; no canonical allocation or import"
+"EIB-066","2785-2796","## 2. Stan repozytorium","## 2. Stan repozytorium
+
+- Gałąź: `devel`
+- HEAD: `24dc0f26498b64d9e9346df6dd2188cd2efafa04`
+- Synchronizacja: `devel...origin/devel`
+- Stan: czysty
+- Brak zmian po weryfikacji
+- Pakiet nie został zapisany w repozytorium
+- Nie wykonano commitów, tagów, push ani zmiany gałęzi
+
+Blokada `REVIEW BLOCKED` zostaje usunięta.
+","HISTORICAL_CONFIGURATION","Historical repository state; not live configuration.","","Retain as historical evidence only.","Old state section.","Independent re-review required; no canonical allocation or import"
+"EIB-067","2797-2808","## 3. Status REV-4.5.2-001–014","## 3. Status REV-4.5.2-001–014
+
+| Ustalenie   | Status   | Wynik                                                                           |
+| ----------- | -------- | ------------------------------------------------------------------------------- |
+| REV-001–008 | RESOLVED | Brak regresji                                                                   |
+| REV-009     | RESOLVED | Przywrócono brakujące pola i skorygowano `approval_evidence`                    |
+| REV-010     | RESOLVED | Uzupełniono macierz przejść statusów                                            |
+| REV-011     | RESOLVED | Dodano `draft_revision`                                                         |
+| REV-012     | RESOLVED | Doprecyzowano proces akceptacji i traceability                                  |
+| REV-013     | RESOLVED | Przywrócono zatwierdzony słownik statusów tłumaczeń i obsługę F-ROOT            |
+| REV-014     | RESOLVED | Zweryfikowano pierwotne 10 przykładów, 7 scenariuszy i 10 przypadków brzegowych |
+","REVISION_STATUS","REV-4.5.2-001–014 status is RESOLVED in final design, with qualifications.","REV-4.5.2-001..014","Preserve each status and affected clause; no implementation conclusion.","Final REV status table.","Independent re-review required; no canonical allocation or import"
+"EIB-068","2809-2825","## 4. Korekta słownika i macierzy","## 4. Korekta słownika i macierzy
+
+Przywrócono pola:
+
+- `document_type`;
+- `author`;
+- `reviewer`;
+- `approver`;
+- `last_updated_date`;
+- `review_date`.
+
+Dodano zatwierdzone pole:
+
+- `draft_revision`.
+
+`approval_evidence` ma status `C`, nie `M`: jest wymagane tylko wtedy, gdy wersja została formalnie zaakceptowana.
+","CORRECTED_DICTIONARY","Corrected H.4/H.5 matrix/dictionary is controlling final design evidence.","EIP-001..EIP-155;META-GROUP-01..31","Compare field definitions and presence independently.","Final corrections section.","Independent re-review required; no canonical allocation or import"
+"EIB-069","2826-2863","### Zaktualizowana macierz pól","### Zaktualizowana macierz pól
+
+| Pole                  | F-FORMAL | F-TECHNICAL | F-USER | F-ROOT | F-TEMPLATE |
+| --------------------- | -------- | ----------- | ------ | ------ | ---------- |
+| `document_id`         | M        | C           | O      | N/A    | M          |
+| `title`               | M        | M           | M      | M      | M          |
+| `document_type`       | M        | M           | C      | O      | M          |
+| `version`             | M        | C           | O      | N/A    | M          |
+| `document_status`     | M        | C           | O      | N/A    | M          |
+| `profile`             | M        | M           | M      | M      | M          |
+| `owner`               | M        | M           | C      | O      | M          |
+| `author`              | M        | C           | O      | O      | M          |
+| `reviewer`            | M        | C           | O      | O      | C          |
+| `approver`            | M        | C           | C      | N/A    | C          |
+| `created_date`        | M        | C           | O      | N/A    | M          |
+| `last_updated_date`   | M        | M           | C      | O      | M          |
+| `approval_date`       | C        | C           | C      | N/A    | C          |
+| `effective_date`      | C        | C           | C      | N/A    | C          |
+| `review_date`         | C        | C           | C      | N/A    | C          |
+| `language`            | M        | C           | C      | C      | M          |
+| `reference_document`  | C        | C           | C      | C      | C          |
+| `supersedes`          | C        | C           | C      | N/A    | C          |
+| `superseded_by`       | C        | C           | C      | N/A    | C          |
+| `draft_revision`      | C        | C           | C      | N/A    | C          |
+| `translation_of`      | C        | C           | C      | C      | C          |
+| `translation_version` | C        | C           | C      | C      | C          |
+| `translation_status`  | C        | C           | C      | C      | C          |
+| `translation_date`    | C        | C           | C      | C      | C          |
+| `template_id`         | C        | C           | C      | C      | C          |
+| `template_version`    | C        | C           | C      | C      | C          |
+| `repository`          | M        | M           | M      | M      | M          |
+| `path`                | M        | M           | M      | M      | M          |
+| `approval_evidence`   | C        | C           | C      | C      | C          |
+| `project_code`        | C        | C           | C      | C      | C          |
+| `component_code`      | C        | C           | C      | C      | C          |
+
+Każda komórka ma dokładnie jedno oznaczenie: `M`, `C`, `O` albo `N/A`.
+","CORRECTED_MATRIX","Updated 155-cell matrix preserves exact designations and modifiers.","META-GROUP-01..31","Check all cells and unknown behavior.","H.4 updated matrix.","Independent re-review required; no canonical allocation or import"
+"EIB-070","2864-2876","## 5. Przywrócone i skorygowane pola","## 5. Przywrócone i skorygowane pola
+
+| Pole                | Typ     | Reguła                                                                                                  |
+| ------------------- | ------- | ------------------------------------------------------------------------------------------------------- |
+| `document_type`     | enum    | np. `organizational_standard`, `technical_specification`, `architecture`, `audit_report`, `translation` |
+| `author`            | string  | rzeczywista, identyfikowalna osoba lub organizacja                                                      |
+| `reviewer`          | string  | rzeczywista osoba lub zespół; może być połączona z inną rolą                                            |
+| `approver`          | string  | rzeczywista osoba uprawniona do akceptacji                                                              |
+| `last_updated_date` | date    | data ostatniej aktualizacji treści lub metadanych                                                       |
+| `review_date`       | date    | data planowanego lub wykonanego przeglądu                                                               |
+| `draft_revision`    | integer | dodatnia liczba całkowita dla kolejnych rewizji tej samej wersji roboczej                               |
+| `approval_evidence` | string  | odsyłacz do zewnętrznego dowodu, wymagany po akceptacji                                                 |
+","CORRECTED_FIELDS","Restored/corrected field definitions and types are evidence for value checks, not presence expansion.","EIP-187;EIP-206..EIP-212;EIP-222;EIP-223","Compare field type/value/actor to field mapping.","H.5 field corrections.","Independent re-review required; no canonical allocation or import"
+"EIB-071","2877-2897","### `draft_revision`","### `draft_revision`
+
+Przykład:
+
+| Version | Draft revision | Status    |
+| ------- | -------------- | --------- |
+| `1.0.0` | N/A            | APPROVED  |
+| `2.0.0` | `1`            | DRAFT     |
+| `2.0.0` | `2`            | IN REVIEW |
+| `2.0.0` | `3`            | PROPOSED  |
+| `2.0.0` | N/A            | APPROVED  |
+
+Zasady:
+
+- numer zaczyna się od `1`;
+- zwiększa się przy każdej kolejnej rewizji tej samej wersji roboczej;
+- odrzucona rewizja zachowuje swój numer i status `REJECTED`;
+- historyczne rewizje nie są nadpisywane;
+- po akceptacji `draft_revision` otrzymuje `N/A`;
+- MAJOR.MINOR.PATCH pozostaje niezależnym numerem wersji formalnej.
+","DRAFT_REVISION","draft_revision is positive integer during draft lifecycle, historical, and absent/N/A after approval per I.2.","EIP-096..EIP-100;EIP-160;EIP-162..EIP-166","Check sequence, preservation of rejected/history and absence after approval; unknown applicability -> INSUFFICIENT_EVIDENCE.","H.5 and I.2 precedence.","Independent re-review required; no canonical allocation or import"
+"EIB-072","2898-2910","## 6. Słownik statusów tłumaczeń","## 6. Słownik statusów tłumaczeń
+
+Przywrócono statusy zatwierdzone w ETAPIE 4.5.1:
+
+- `SYNCHRONIZED`;
+- `TRANSLATION PENDING`;
+- `OUTDATED`;
+- `NOT APPLICABLE`.
+
+Tłumaczenie musi identyfikować dokument źródłowy, jego wersję, status synchronizacji i datę tłumaczenia.
+
+F-ROOT, w tym `README.md` i `AGENTS.md`, może przechowywać te informacje poza YAML Front Matter. Brak nagłówka YAML nie usuwa identyfikowalności źródła.
+","TRANSLATION_STATUS","Translation status vocabulary is SYNCHRONIZED, TRANSLATION PENDING, OUTDATED, NOT APPLICABLE.","EIP-179;EIP-204","Validate enum and source-version comparison.","H.6 status dictionary.","Independent re-review required; no canonical allocation or import"
+"EIB-073","2911-2931","## 7. Macierz przejść statusów","## 7. Macierz przejść statusów
+
+| Status początkowy | Dozwolone statusy następne              |
+| ----------------- | --------------------------------------- |
+| `DRAFT`           | `IN REVIEW`, `REJECTED`, `ARCHIVED`     |
+| `IN REVIEW`       | `DRAFT`, `PROPOSED`, `REJECTED`         |
+| `PROPOSED`        | `APPROVED`, `DRAFT`, `REJECTED`         |
+| `APPROVED`        | `IN REVIEW`, `SUPERSEDED`, `DEPRECATED` |
+| `SUPERSEDED`      | `ARCHIVED`                              |
+| `DEPRECATED`      | `IN REVIEW`, `ARCHIVED`                 |
+| `REJECTED`        | `DRAFT`, `ARCHIVED`                     |
+| `ARCHIVED`        | brak przejścia merytorycznego           |
+
+Dodatkowe zasady:
+
+- rozpoczęcie wersji 2.0.0 nie zmienia statusu wersji 1.0.0;
+- `REJECTED` nie unieważnia poprzedniego baseline’u;
+- `SUPERSEDED` następuje dopiero po skutecznym zastąpieniu;
+- `approval_date` i `effective_date` są niezależnymi zdarzeniami;
+- status wersji i status aktualnie obowiązującego baseline’u są rozdzielone.
+","STATUS_TRANSITION","This is the document/version status-transition matrix, not a translation-status table. It preserves the separate later-version cycle, independent approval/effective dates and ARCHIVED reactivation qualification.","EIP-188–EIP-195;EIP-159;EIP-169–EIP-171;EIP-201","Check allowed transition and source-version state.","H.7 transition matrix.","Independent re-review required; no canonical allocation or import"
+"EIB-074","2932-2955","## 8. Akceptacja i traceability","## 8. Akceptacja i traceability
+
+Źródła referencyjne:
+
+- metadane dokumentu — dokument i jego YAML, jeśli profil go wymaga;
+- bieżący status wersji — zewnętrzny rekord lifecycle;
+- formalna akceptacja — zewnętrzny dowód akceptacji;
+- aktualny baseline — zewnętrzny rekord wskazujący wersję i commit SHA.
+
+Kolejność operacji:
+
+1. przygotowanie treści jako `DRAFT`;
+2. kolejne rewizje oznaczone `draft_revision`;
+3. przejście do `IN REVIEW`, a następnie `PROPOSED`;
+4. zapisanie dokładnej treści kandydata w commicie;
+5. odczyt pełnego SHA tego commita;
+6. przegląd i akceptacja przez rzeczywistego approvera;
+7. utworzenie zewnętrznego dowodu zawierającego SHA;
+8. administracyjne oznaczenie wersji jako `APPROVED`;
+9. zapisanie daty akceptacji i wejścia w życie;
+10. wskazanie baseline’u w zewnętrznym rekordzie.
+
+Nie występuje samoreferencja SHA. Historyczny dowód wskazuje commit zawierający zatwierdzoną treść, a administracyjna zmiana statusu nie unieważnia tego dowodu.
+","ACCEPTANCE_TRACEABILITY","Acceptance traceability uses external evidence and full commit SHA without self-reference.","EIP-172;EIP-196;EIP-199;EIP-202;EIP-203","Verify ordered workflow and external record.","H.8 acceptance section.","Independent re-review required; no canonical allocation or import"
+"EIB-075","2956-2957","## 9. Weryfikacja 27 scenariuszy","## 9. Weryfikacja 27 scenariuszy
+","HISTORICAL_SCENARIO_VALIDATION","27 scenarios are historical analytical validation with PASS preserved, not implementation execution.","REVIEW-SC-01..27","Map each scenario to profile/rule/condition and source line.","H.9 scenario verification.","Independent re-review required; no canonical allocation or import"
+"EIB-076","2958-2974","### Dziesięć pierwotnych przykładów dokumentacji z sekcji E","### Dziesięć pierwotnych przykładów dokumentacji z sekcji E
+
+| Przykład                | Wynik |
+| ----------------------- | ----- |
+| Standard organizacyjny  | PASS  |
+| Specyfikacja techniczna | PASS  |
+| Architektura monorepo   | PASS  |
+| Dokumentacja Arduino    | PASS  |
+| ADR                     | PASS  |
+| Raport audytowy         | PASS  |
+| Raport akceptacyjny     | PASS  |
+| `README.md`             | PASS  |
+| `AGENTS.md`             | PASS  |
+| Tłumaczenie polskie     | PASS  |
+
+Uzasadnienie: wszystkie przykłady można przypisać do profilu, a pola przywrócone w REV-009 oraz `draft_revision` nie powodują konfliktu z ich zastosowaniem.
+","HISTORICAL_EXAMPLE","Ten original documentation examples preserve profile, metadata and expected status/version behavior.","REVIEW-SC-01..10","Validate profile and expected design state.","H.9 examples.","Independent re-review required; no canonical allocation or import"
+"EIB-077","2975-2986","### Siedem pierwotnych scenariuszy zmian z sekcji E","### Siedem pierwotnych scenariuszy zmian z sekcji E
+
+| Scenariusz                       | Wynik                                                                                      |
+| -------------------------------- | ------------------------------------------------------------------------------------------ |
+| Utworzenie projektu dokumentu    | PASS                                                                                       |
+| Pierwsza formalna akceptacja     | PASS                                                                                       |
+| Korekta redakcyjna               | PASS                                                                                       |
+| Dodanie kompatybilnego wymagania | PASS — tylko gdy nie tworzy nowego obowiązku                                               |
+| Niekompatybilna zmiana wymagania | PASS — MAJOR i ponowna akceptacja                                                          |
+| Zastąpienie dokumentu            | PASS — nowy ID dotyczy odrębnego dokumentu; nowa wersja tego samego dokumentu zachowuje ID |
+| Wycofanie i archiwizacja         | PASS                                                                                       |
+","HISTORICAL_SCENARIO","Seven change scenarios preserve historical expected lifecycle/version result.","REVIEW-SC-11..17","Validate change class and status transition.","H.9 scenarios.","Independent re-review required; no canonical allocation or import"
+"EIB-078","2987-3001","### Dziesięć dodatkowych przypadków brzegowych z sekcji F","### Dziesięć dodatkowych przypadków brzegowych z sekcji F
+
+| Przypadek                                  | Wynik |
+| ------------------------------------------ | ----- |
+| Wersja 2.0.0 przy obowiązującej 1.0.0      | PASS  |
+| Akceptacja z przyszłą datą wejścia w życie | PASS  |
+| Odrzucenie kolejnej wersji                 | PASS  |
+| Korekta redakcyjna standardu               | PASS  |
+| Dodanie obowiązkowego wymagania            | PASS  |
+| Zmiana nazwy repozytorium                  | PASS  |
+| Zachowanie oryginalnej treści LICENSE      | PASS  |
+| Nieaktualne tłumaczenie                    | PASS  |
+| Dokument ze starszego szablonu             | PASS  |
+| Baseline i commit SHA bez samoreferencji   | PASS  |
+","HISTORICAL_EDGE_CASE","Ten edge cases preserve special-artifact, translation, template and baseline qualifications.","REVIEW-SC-18..27","Apply exact exception; do not generalize.","H.9 cases.","Independent re-review required; no canonical allocation or import"
+"EIB-079","3002-3014","## 10. Kontrola wpływu na REV-001–008","## 10. Kontrola wpływu na REV-001–008
+
+- REV-001 — zachowano wyjątek dla LICENSE i artefaktów specjalnych.
+- REV-002 — macierz nadal używa wyłącznie M/C/O/N/A.
+- REV-003 — lifecycle dokumentu i wersji pozostaje rozdzielony.
+- REV-004 — MAJOR.MINOR.PATCH nie zostało zmienione.
+- REV-005 — każda formalna akceptacja nadal wymaga dowodu.
+- REV-006 — SHA pozostaje zewnętrzny i niereferencyjny.
+- REV-007 — tłumaczenia i szablony zachowują pełną identyfikowalność.
+- REV-008 — Document ID pozostaje stabilny i unikalny.
+
+Brak regresji.
+","REV_IMPACT","Final impact on REV-001–008; not new decisions.","REV-4.5.2-001..008","Verify no accepted design clause is silently changed.","Impact-control section.","Independent re-review required; no canonical allocation or import"
+"EIB-080","3015-3023","## 11. Zgodność","## 11. Zgodność
+
+- D-DOC-001–028: PASS
+- HL-BRAND-GUIDE: PASS
+- HL-STD-004: PASS
+- Baseline ETAPU 4.5.1: PASS
+- HL-STD-005: `PENDING VERIFICATION`
+- Zakres ETAPÓW 4.5.3–4.5.8: nie został przejęty
+","CONFORMANCE","Final design conformance statement; implementation remains untested.","","Record historical design result separately from runtime result.","Conformance section.","Independent re-review required; no canonical allocation or import"
+"EIB-081","3024-3034","## 12. Ryzyka","## 12. Ryzyka
+
+Ryzyka nieblokujące:
+
+- brak implementacji w repozytorium;
+- brak centralnego rejestru Document ID;
+- brak wdrożonego walidatora;
+- brak zapisanych zewnętrznych rekordów akceptacji.
+
+Ryzyk blokujących dla projektu analitycznego nie stwierdzono.
+","RISK","Final risk state; preserve open limitations.","","Do not close EXP-004 or historical baseline risk.","Risk section.","Independent re-review required; no canonical allocation or import"
+"EIB-082","3035-3047","## 13. Ograniczenia","## 13. Ograniczenia
+
+Potwierdzam, że:
+
+- nie zmodyfikowano plików ani katalogów;
+- nie zapisano pakietu w repozytorium;
+- nie zapisano raportu w repozytorium;
+- nie zaimplementowano standardu, schematów, szablonów ani walidatorów;
+- nie zmieniono gałęzi;
+- nie wykonano commitów, tagów ani push;
+- nie rozpoczęto ETAPU 4.5.3;
+- nie zamknięto jeszcze formalnie etapu bez decyzji właściciela.
+","LIMITATION","Final limitations remain binding on interpretation.","","Carry limitations into package.","Limitations section.","Independent re-review required; no canonical allocation or import"
+"EIB-083","3048-3055","# Rekomendacja końcowa","# Rekomendacja końcowa
+
+**GO — READY FOR FORMAL CLOSURE**
+
+ETAP 4.5.2 jest gotowy do formalnego zamknięcia przez właściciela projektu.
+
+---
+","FINAL_RECOMMENDATION","Historical recommendation and design status; not WP-01 acceptance.","","Keep current gate separate.","Final recommendation.","Independent re-review required; no canonical allocation or import"
+"EIB-084","3056-3057","# Sekcja I — Formalna akceptacja ETAPU 4.5.2","# Sekcja I — Formalna akceptacja ETAPU 4.5.2
+","FORMAL_ACCEPTANCE","Section I formal acceptance boundary for Stage 4.5.2 design.","","Verify owner decision and separate WP-01/G1 gate.","Section I header.","Independent re-review required; no canonical allocation or import"
+"EIB-085","3058-3065","## I.1 — Decyzja właściciela projektu","## I.1 — Decyzja właściciela projektu
+
+Cytat z rozmowy:
+
+> Formalnie zatwierdzam końcowy wynik ETAPU 4.5.2 wraz z trzema doprecyzowaniami i nadaję mu status CLOSED — APPROVED DESIGN BASELINE. Poproszę o prompt dla Codex rozpoczynający projektowanie ETAPU 4.5.3 — Struktura katalogu docs/, bez implementacji i z zachowaniem ciągłości materiałów referencyjnych.
+
+Status etapu: **CLOSED — APPROVED DESIGN BASELINE**.
+","OWNER_DECISION","I.1 owner decision accepts final design with stated limits; not A-R02.2 acceptance.","D-DOC-022..028;REV-4.5.2-001..014","Preserve owner provenance and limitations.","I.1 decision.","Independent re-review required; no canonical allocation or import"
+"EIB-086","3066-3073","## I.2 — Trzy zatwierdzone doprecyzowania","## I.2 — Trzy zatwierdzone doprecyzowania
+
+1. Przejście `APPROVED → IN REVIEW` nie może zmieniać statusu obowiązującej zatwierdzonej wersji. Przegląd kolejnej wersji odbywa się w odrębnym cyklu.
+2. `draft_revision` po zatwierdzeniu wersji powinno być nieobecne, a nie zawierać tekstowej wartości `N/A`, ponieważ pole ma typ liczby całkowitej.
+3. Wymagane informacje profilu `F-ROOT` mogą być pozyskiwane z kontekstu repozytorium lub zewnętrznych metadanych, bez narzucania nagłówka YAML.
+
+Doprecyzowania obowiązują w kolejnych podetapach i mają pierwszeństwo przed sprzecznymi zapisami wcześniejszych raportów.
+","FINAL_PRECEDENCE","Final I.2 precedence controls approved-version stability, physical absence of draft_revision after approval and F-ROOT context/external metadata representation.","I.2-1;I.2-2;I.2-3;EIP-159;EIP-160;EIP-161","Apply precedence to all affected candidate/field/transition evaluations.","Direct final qualification.","Independent re-review required; no canonical allocation or import"
+"EIB-087","3074-3085","## I.3 — Stan decyzji i ograniczeń","## I.3 — Stan decyzji i ograniczeń
+
+- D-DOC-001–028: zaakceptowane.
+- REV-4.5.2-001–014: rozwiązane według końcowego raportu, z uwzględnieniem doprecyzowań powyżej.
+- Wynik 27/27 PASS oznacza analityczną walidację projektu, a nie testy implementacji.
+- HL-STD-005 pozostaje proponowanym identyfikatorem o statusie PENDING VERIFICATION.
+- Prace pozostają w trybie ANALYSIS & DESIGN ONLY.
+- Zakres ETAPU 4.5.3: projekt struktury katalogu `docs/`. Nie wykonywać implementacji ani operacji Git modyfikujących repozytorium bez osobnej autoryzacji.
+
+
+---
+","FINAL_STATUS","I.3 records decisions and limitations; HL-STD-005 remains pending and design PASS is not implementation.","EXP-004;HL-STD-005;G1;G2","Preserve open statuses and gate boundaries.","Final status and limitation section.","Independent re-review required; no canonical allocation or import"
