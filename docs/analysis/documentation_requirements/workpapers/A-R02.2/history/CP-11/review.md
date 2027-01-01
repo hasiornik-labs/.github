@@ -1,0 +1,3 @@
+# WP-01 checkpoint 11
+
+All 223 original excerpts match SRC-013 after whitespace normalization. Four checkpoint 10 checksums pass. 6 primary references expanded to include supporting lists or context; additional references recorded separately. No proposal text or canonical repository record changed. EIP-158 requires qualification: line 2626 explicitly addresses template instances; translation representation needs separate support. EIP-191 must be read with binding clarification I.2. EIP-222/223 retain lifecycle timing qualifications. Full semantic coverage, profile predicates, deduplication and owner decisions remain open. No live HEAD check.

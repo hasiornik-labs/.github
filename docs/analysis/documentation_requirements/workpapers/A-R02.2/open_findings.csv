@@ -1,0 +1,7 @@
+id,scope,status
+INT-01,Full E-I semantic coverage,OPEN
+INT-02,Consolidation clause preservation and cross-register equivalence,OPEN
+INT-03,Ten unresolved conditional cells under Option B,OPEN
+INT-04,Independent review,OPEN
+INT-05,Controlled import authorization,NOT_AUTHORIZED
+INT-06,EXP004 independent source verification,OPEN

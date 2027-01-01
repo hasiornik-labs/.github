@@ -22,3 +22,7 @@ This public `.github` repository is the central home for organization-wide docum
 ## Resource status
 
 Refer to the directory documentation above for the status of each resource. The [Naming Convention](docs/standards/naming_convention.md) is the accepted Stage 4.4 naming baseline; its approval status is recorded in the standards index.
+
+The organization foundation is ready for controlled initial adoption by new HASIORNIK LABS projects. Operational pilot acceptance, formal HL-STD-005 publication and enforcement activation remain separate deferred activities.
+
+See the [pending v0.1.0 changelog](CHANGELOG.md) and the [first ESP32 project onboarding checklist](docs/onboarding/first-esp32-project.md).

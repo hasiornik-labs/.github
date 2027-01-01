@@ -1,0 +1,11 @@
+{
+  "checkpoint": 2,
+  "source_sha256": "689fec1d4460571889e1d4760587eaf57212a6af32c7bbe34699f587f06181c0",
+  "predicate_counts": {
+    "FIELD_TRIGGER_SUPPORTED_PROFILE_REVIEW_PENDING": 73,
+    "OPEN_TRIGGER_UNSPECIFIED": 10,
+    "OPEN_QUALIFICATION": 7
+  },
+  "status": "IN_PROGRESS",
+  "import": "NOT_AUTHORIZED"
+}

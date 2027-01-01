@@ -1,6 +1,6 @@
 # HASIORNIK LABS Organization Standards Register
 
-This register distinguishes approved standards, existing approved organizational baselines, approved identifier allocations, and planned standards. Portfolio entries do not create normative requirements or replace an approved source.
+This register distinguishes approved standards, existing approved organizational baselines, approved identifier allocations, and planned or unpublished standards. Portfolio entries do not create normative requirements or replace an approved source.
 
 ## Approved standards
 
@@ -11,7 +11,7 @@ This register distinguishes approved standards, existing approved organizational
 | 4.3 | [Repository Governance Standard](repository_governance.md) | HL-STD-003 | 1.0.0 | APPROVED | Repository and shared-resource governance, classification/lifecycle, ownership, visibility, change/release, security, maintenance, retirement, compliance, exceptions and enforcement governance. | [HL-STD-003](repository_governance.md) and its approved Stage 4.3.1–4.3.8 source models |
 | 4.4 | [Naming Convention](naming_convention.md) | HL-STD-004 | 1.0.0 | APPROVED — ACCEPTED NAMING CONVENTION BASELINE | Names, identifiers, repository/project naming, classification taxonomy and technology-specific naming conventions. | [HL-STD-004](naming_convention.md) |
 
-All eight HL-STD-001–008 identifier allocations are formally approved in the acceptance record below. HL-STD-001–004 are approved standard documents; HL-STD-005–008 remain allocated, PLANNED and uncreated. Their approved ownership boundaries remain authoritative.
+All eight HL-STD-001–008 identifier allocations are formally approved in the acceptance record below. HL-STD-001–004 are approved standard documents. HL-STD-005 has an approved design baseline and local implementation artifacts but remains planned, unpublished and not effective; HL-STD-006–008 remain planned and uncreated. Their approved ownership boundaries remain authoritative.
 
 ## Existing approved organizational baselines
 
@@ -28,7 +28,7 @@ The Organization Owner approved these identifier allocations on 2026-12-23. Allo
 
 | Document ID | Standard title | Identifier allocation | Standard status | Responsibility boundary | Existing authoritative relationship |
 |---|---|---|---|---|---|
-| HL-STD-005 | Documentation Standards | APPROVED | PLANNED | Documentation structure, documentation types, authoring requirements, required documentation content, organization and templates. | No standard document exists; future detailed ownership remains planned. |
+| HL-STD-005 | Documentation Standards | APPROVED | PLANNED / UNPUBLISHED | Documentation structure, documentation types, authoring requirements, required documentation content, organization and templates. | Approved design baseline and local implementation artifacts exist; formal publication, effectiveness and normative approval remain pending. |
 | HL-STD-006 | Terminology, Metadata and Versioning Standard | APPROVED | PLANNED | Terminology, controlled vocabulary, metadata, and document/artifact versioning. | No standard document exists; future detailed ownership remains planned. |
 | HL-STD-007 | Review, Maintenance and Publication Standard | APPROVED | PLANNED | Review, approval, maintenance, publication and document lifecycle responsibilities. | No standard document exists; future detailed ownership remains planned. |
 | HL-STD-008 | Resource Consistency Standard | APPROVED | PLANNED | Cross-resource consistency, consistency validation and compliance-verification interfaces. | No standard document exists; future detailed ownership remains planned. |
@@ -41,10 +41,10 @@ These portfolio boundaries do not create normative requirements, transfer approv
 - Stage 4.2 remains DECLARED CLOSED — APPROVED with local evidence PARTIALLY VERIFIED; D-ORG-006 remains unavailable locally.
 - Stage 4.3 remains CLOSED — APPROVED AND PUBLISHED; HL-STD-003 v1.0.0 remains the approved repository governance standard baseline.
 - Stage 4.4 remains CLOSED — APPROVED; HL-STD-004 v1.0.0 remains the naming baseline.
-- Stages 4.5–4.8 retain their recorded planned status; no analytical work is treated as an approved or effective standard.
+- Stage 4.5 foundation preparation is ready for controlled initial adoption; operational pilot acceptance and formal standard publication remain deferred. Stages 4.6–4.8 retain their recorded planned status; no analytical work is treated as an effective standard.
 - Enforcing Mode remains DISABLED.
 
-HL-STD-001 and HL-STD-002 are APPROVED and their publication/effectiveness conditions are recorded in the approved standards table. HL-STD-005–008 remain planned and require separate formal approval of their actual documents and normative content. HL-STD-001 publication metadata is reconciled to merge `8f71b0dcd1733994f588510e4447648b4235ad51`.
+HL-STD-001 and HL-STD-002 are APPROVED and their publication/effectiveness conditions are recorded in the approved standards table. HL-STD-005–008 remain planned and require separate formal approval of their actual documents and normative content; HL-STD-005 has a design baseline but is not formally published or effective. HL-STD-001 publication metadata is reconciled to merge `8f71b0dcd1733994f588510e4447648b4235ad51`.
 
 ## Formal identifier allocation acceptance
 
