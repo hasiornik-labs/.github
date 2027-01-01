@@ -39,6 +39,8 @@ class ValidationResult:
     finding: str
     evidence: list[str]
     manual_route: bool = False
+    applicability_reason: str = ""
+    manual_instructions: list[str] | None = None
 
 
 def _read_csv(name: str, directory: Path = CATALOG_DIR) -> list[dict[str, str]]:
@@ -106,20 +108,61 @@ def _local_links(path: Path, repository: Path) -> tuple[str, list[str]]:
     return ("FAIL" if broken else "PASS"), broken
 
 
-def _evaluate(row: dict[str, str], app: dict[str, str], rule: dict[str, str], repository: Path, files: set[str]) -> ValidationResult:
-    family = rule.get("rule_family", "MANUAL-*")
+def resolve_profile(repository: Path, *, domain: str | None = None, topology: str = "single-component",
+                    visibility: str = "unknown", lifecycle: str = "active",
+                    optional_documents: set[str] | None = None) -> dict[str, Any]:
+    """Resolve explicit profile facts without guessing unknown predicates."""
+
+    resolved_domain = domain or ("Organizational" if repository.name == ".github" else "unknown")
+    return {
+        "domains": {resolved_domain} if resolved_domain != "unknown" else set(),
+        "topology": topology,
+        "visibility": visibility,
+        "lifecycle": lifecycle,
+        "optional_documents": optional_documents or set(),
+        "profile_source": "explicit" if domain else "repository-name inference or unknown",
+    }
+
+
+def _applicability(app: dict[str, str], profile: dict[str, Any]) -> tuple[str, str, str]:
+    """Return status, reason and normalized file name for an applicability row."""
+
     file_value = app.get("file", "")
-    # O.3 applicability rows encode the repository domain after the file name.
-    file_name = file_value.split("/", 1)[0] if file_value else ""
+    parts = file_value.split("/", 1)
+    file_name = parts[0] if parts else ""
+    required_domain = parts[1] if len(parts) == 2 else None
+    designation = app.get("normative_level", "").split(";", 1)[0].strip()
+    if required_domain and required_domain not in profile["domains"]:
+        return "NOT_APPLICABLE", f"repository domain {profile['domains'] or 'unknown'} does not match {required_domain}", file_name
+    if designation == "N/A":
+        return "NOT_APPLICABLE", "source matrix designation is N/A", file_name
+    if designation == "O" and file_name not in profile["optional_documents"]:
+        return "NOT_APPLICABLE", "optional document is not selected by the repository profile", file_name
+    if designation == "C":
+        return "UNKNOWN", "conditional predicate requires repository facts or an explicit profile condition", file_name
+    if designation == "M":
+        return "APPLICABLE", "mandatory designation applies to the resolved profile", file_name
+    return "UNKNOWN", "normative designation or predicate is not resolved", file_name
+
+
+def _evaluate(row: dict[str, str], app: dict[str, str], rule: dict[str, str], repository: Path, files: set[str], profile: dict[str, Any]) -> ValidationResult:
+    family = rule.get("rule_family", "MANUAL-*")
+    applicability, applicability_reason, file_name = _applicability(app, profile)
     evidence = [app.get("evidence_requirement", ""), row.get("source_atom_ids", "")]
     exception_status = "NOT_EVALUATED"
     enforcement_status = "DISABLED"
-    if file_name in KNOWN_FILES:
-        applicability = "APPLICABLE" if app.get("normative_level", "").find("M") >= 0 else "CONDITIONAL"
-        file_path = repository / file_name
-    else:
-        applicability = "CONDITIONAL_OR_UNKNOWN"
-        file_path = repository / "README.md"
+    file_path = repository / file_name if file_name in KNOWN_FILES else repository / "README.md"
+
+    if applicability == "NOT_APPLICABLE":
+        return ValidationResult(row["requirement_id"], family, applicability, "NOT_APPLICABLE", "LOCAL_SCAN_COMPLETED",
+                                exception_status, "NOT_APPLICABLE", enforcement_status, applicability_reason, evidence,
+                                False, applicability_reason, [])
+    if applicability == "UNKNOWN":
+        return ValidationResult(row["requirement_id"], family, applicability, "UNRESOLVED", "LOCAL_SCAN_COMPLETED",
+                                exception_status, "NOT_EVALUATED", enforcement_status, applicability_reason, evidence,
+                                True, applicability_reason,
+                                ["Resolve the repository domain/profile predicate.", app.get("conditional_trigger", ""),
+                                 "Record the supporting repository fact or approved exception."])
 
     if family in {"BASE-*", "TEMPLATE-*", "ARCH-*", "NAME-*"} and file_name in KNOWN_FILES:
         compliance = "PASS" if file_name in files else "FAIL"
@@ -149,6 +192,12 @@ def _evaluate(row: dict[str, str], app: dict[str, str], rule: dict[str, str], re
         finding = f"{family} requires the documented manual or semi-automatic verification route"
         manual = True
 
+    instructions = [] if not manual else [
+        f"Review {row['requirement_id']} against source atom(s) {row.get('source_atom_ids', '')}.",
+        f"Apply the predicate: {app.get('conditional_trigger', 'profile and source applicability')}.",
+        f"Collect evidence {app.get('evidence_requirement', 'identified in the evidence catalog')} and record PASS, FAIL or INSUFFICIENT_EVIDENCE.",
+    ]
+
     return ValidationResult(
         requirement_id=row["requirement_id"],
         rule_family=family,
@@ -161,15 +210,19 @@ def _evaluate(row: dict[str, str], app: dict[str, str], rule: dict[str, str], re
         finding=finding,
         evidence=[item for item in evidence if item],
         manual_route=manual,
+        applicability_reason=applicability_reason,
+        manual_instructions=instructions,
     )
 
 
-def validate_repository(repository: Path, baseline: dict[str, list[dict[str, str]]] | None = None) -> list[ValidationResult]:
+def validate_repository(repository: Path, baseline: dict[str, list[dict[str, str]]] | None = None,
+                        profile: dict[str, Any] | None = None) -> list[ValidationResult]:
     baseline = baseline or load_baseline()
+    profile = profile or resolve_profile(repository)
     app_by_id = {row["requirement_id"]: row for row in baseline["applicability"]}
     rules_by_id = {row["requirement_id"]: row for row in baseline["rules"]}
     files = _files_in_repo(repository)
-    return [_evaluate(row, app_by_id[row["requirement_id"]], rules_by_id[row["requirement_id"]], repository, files) for row in baseline["requirements"]]
+    return [_evaluate(row, app_by_id[row["requirement_id"]], rules_by_id[row["requirement_id"]], repository, files, profile) for row in baseline["requirements"]]
 
 
 def result_document(results: Iterable[ValidationResult], profile: str = "auto") -> dict[str, Any]:
