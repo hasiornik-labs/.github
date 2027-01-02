@@ -1,0 +1,25 @@
+capability_id,capability,platform,client_surface,subscription,documented_support,entitlement_status,local_verification,source_id,limitations,verification_stage
+CAP-001,AGENTS.md,GitHub Copilot,VS Code,Copilot Pro,SUPPORTED,NOT VERIFIED,DETECTED,SRC-AI-005;SRC-AI-006,"Support varies by Copilot feature and client; local file presence does not prove ingestion",AI.0
+CAP-002,AGENTS.md,OpenAI Codex,VS Code,ChatGPT Plus,SUPPORTED,NOT VERIFIED,DETECTED,SRC-AI-008;SRC-AI-009,"Codex discovery is documented; signed-in behavior and account rollout were not tested",AI.0
+CAP-003,AGENTS.md,GitHub Copilot,CLI,Copilot Pro,SUPPORTED,NOT VERIFIED,DETECTED,SRC-AI-005,"Copilot shim exists; CLI policy and functional operation were not verified",AI.0
+CAP-004,AGENTS.md,OpenAI Codex,CLI,ChatGPT Plus,SUPPORTED,NOT VERIFIED,DETECTED,SRC-AI-010,"Executable is present through the VS Code extension path; no functional probe",AI.0
+CAP-005,Repository custom instructions,GitHub Copilot,VS Code,Copilot Pro,SUPPORTED,NOT VERIFIED,NOT VERIFIED,SRC-AI-005;SRC-AI-006,"Copilot instruction file support is surface-dependent",AI.0
+CAP-006,Path-specific instructions,GitHub Copilot,VS Code,Copilot Pro,SUPPORTED,NOT VERIFIED,NOT VERIFIED,SRC-AI-006,"No local .github/instructions files were created or tested",AI.0
+CAP-007,Custom agents,GitHub Copilot,VS Code,Copilot Pro,SUPPORTED,NOT VERIFIED,NOT VERIFIED,SRC-AI-007,"Profiles and agent dropdown support depend on client and plan",AI.0
+CAP-008,Custom agents,GitHub Copilot,CLI,Copilot Pro,CONDITIONAL,NOT VERIFIED,DETECTED,SRC-AI-003;SRC-AI-007,"CLI shim detected; organization policy and invocation were not verified",AI.0
+CAP-009,Agent skills,GitHub Copilot,VS Code,Copilot Pro,SUPPORTED,NOT VERIFIED,NOT VERIFIED,SRC-AI-005,"Relevant skill loading is documented; no skill was installed or invoked",AI.0
+CAP-010,Prompt files,GitHub Copilot,VS Code,Copilot Pro,SUPPORTED,NOT VERIFIED,NOT VERIFIED,SRC-AI-005,"Manual prompt-file selection was not tested",AI.0
+CAP-011,Organization configuration,GitHub Copilot,GitHub website,Copilot Pro,CONDITIONAL,NOT VERIFIED,NOT VERIFIED,SRC-AI-006,"Organization instructions require eligible Business/Enterprise and supported surfaces; Pro entitlement is not assumed",AI.0
+CAP-012,Model selection,GitHub Copilot,VS Code,Copilot Pro,CONDITIONAL,NOT VERIFIED,NOT VERIFIED,SRC-AI-005,"Available models depend on client, account and rollout",AI.0
+CAP-013,Usage accounting,GitHub Copilot,VS Code,Copilot Pro,CONDITIONAL,NOT VERIFIED,NOT VERIFIED,SRC-AI-005,"Plan balance and request accounting were not inspected",AI.0
+CAP-014,Repository instructions,OpenAI Codex,VS Code,ChatGPT Plus,SUPPORTED,NOT VERIFIED,DETECTED,SRC-AI-008;SRC-AI-009,"Root and nested discovery is documented; global AGENTS.md is empty locally",AI.0
+CAP-015,Instruction precedence,OpenAI Codex,VS Code,ChatGPT Plus,SUPPORTED,NOT VERIFIED,NOT VERIFIED,SRC-AI-008;SRC-AI-009,"More-specific repository instructions override broader instructions per documented hierarchy",AI.0
+CAP-016,Skills,OpenAI Codex,VS Code,ChatGPT Plus,SUPPORTED,NOT VERIFIED,NOT VERIFIED,SRC-AI-020,"Official Skills documentation supports reusable workflow instructions/resources and metadata-triggered loading; this repository has no Codex project skill, and entitlement/runtime activation were not verified",AI.0
+CAP-017,Custom agent roles,OpenAI Codex,VS Code,ChatGPT Plus,CONDITIONAL,NOT VERIFIED,NOT VERIFIED,SRC-AI-010,"Codex clients support agent workflows, but a Copilot-style custom-agent profile equivalent was not established",AI.0
+CAP-018,Configuration,OpenAI Codex,VS Code,ChatGPT Plus,CONDITIONAL,NOT VERIFIED,DETECTED,SRC-AI-010;SRC-AI-013,"Global config.toml exists but was not inspected or copied",AI.0
+CAP-019,Model selection,OpenAI Codex,VS Code,ChatGPT Plus,CONDITIONAL,NOT VERIFIED,NOT VERIFIED,SRC-AI-010;SRC-AI-011,"Model availability and limits vary by plan, rollout and client",AI.0
+CAP-020,Usage accounting,OpenAI Codex,VS Code,ChatGPT Plus,SUPPORTED,NOT VERIFIED,NOT VERIFIED,SRC-AI-010;SRC-AI-011,"Official docs describe shared allowance and Settings > Usage; account values not inspected",AI.0
+CAP-021,Organization-wide distribution,GitHub Copilot,VS Code,Copilot Pro,NOT VERIFIED,NOT VERIFIED,NOT VERIFIED,SRC-AI-006,"No automatic distribution is inferred; organization settings unavailable",AI.0
+CAP-022,Organization-wide distribution,OpenAI Codex,VS Code,ChatGPT Plus,NOT VERIFIED,NOT VERIFIED,NOT VERIFIED,SRC-AI-010,"No Plus organization distribution capability was verified",AI.0
+CAP-023,Version-pinned synchronization,Both,VS Code,Both,NOT APPLICABLE,NOT APPLICABLE,NOT APPLICABLE,SRC-AI-014,"Governance design control, not a native platform capability",AI.1
+CAP-024,Enforcement from instructions,Both,VS Code,Both,UNSUPPORTED,NOT APPLICABLE,NOT APPLICABLE,SRC-AI-001;SRC-AI-002,"Instructions do not replace repository policy, permissions or enforcement",AI.0
